@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-28T14:41:28.098Z` · Scanned **41** issues, blocked **12** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-28T23:03:46.487Z` · Scanned **49** issues, blocked **8** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 98 | **$20** | `Rohank143/BountyScout` | [#127 🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/127) | 2 |
-| 95 | **$50** | `Ayush441-python/AUREN` | [#133 [Maths Bounty] Exactly 50% group exposure incorrectly adds 15 risk points (Low](https://github.com/Ayush441-python/AUREN/issues/133) | 2 |
-| 95 | **$25** | `bad-antics/lateralus-lang` | [#198 [bounty] stdlib.merkle tutorial](https://github.com/bad-antics/lateralus-lang/issues/198) | 1 |
-| 91 | **$150** | `paraloom-labs/paraloom-core` | [#1625 [BOUNTY] Medium: deactivate_validator double-decrements registry stake counter](https://github.com/paraloom-labs/paraloom-core/issues/1625) | 3 |
-| 87 | **$50** | `Ayush441-python/AUREN` | [#137 [Maths Bounty] days_to_exit() evaluates to negative liquidation time for short](https://github.com/Ayush441-python/AUREN/issues/137) | 3 |
-| 87 | **$25** | `Ayush441-python/AUREN` | [#156 Question: API integration bounty availability and payment terms](https://github.com/Ayush441-python/AUREN/issues/156) | 3 |
-| 87 | Unpriced | `odiseo159-beep/mergit` | [#28 Make mergit_fund_link warn when the issue already has a live bounty](https://github.com/odiseo159-beep/mergit/issues/28) | 1 |
-| 87 | Unpriced | `odiseo159-beep/mergit` | [#29 Show escrow v3 and v4 payments on the builder record](https://github.com/odiseo159-beep/mergit/issues/29) | 1 |
-| 87 | Unpriced | `odiseo159-beep/mergit-demo` | [#62 Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"](https://github.com/odiseo159-beep/mergit-demo/issues/62) | 1 |
-| 87 | Unpriced | `odiseo159-beep/mergit-demo` | [#63 Add explorerUrl: the GIWA explorer link for a tx, an address or a block](https://github.com/odiseo159-beep/mergit-demo/issues/63) | 1 |
+| 100 | **$675** | `aeyakovenko/percolator` | [#276 clear_leg discards unsettled K/F PnL + B loss in the documented resolve flow —](https://github.com/aeyakovenko/percolator/issues/276) | 0 |
+| 100 | **$69.1** | `dev-kp-eloper/BountyScout` | [#1807 🎯 Bounty Alert: 5 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1807) | 2 |
+| 100 | **50 USDC** | `Grantyz/BountyChain` | [#4 GitHub App: fund a bounty by labelling an issue](https://github.com/Grantyz/BountyChain/issues/4) | 0 |
+| 95 | **$25** | `Ayush441-python/AUREN` | [#3 API integration bounty: slot, local demo and Base payout clarification](https://github.com/Ayush441-python/AUREN/issues/3) | 1 |
+| 94 | **0.84 ETH** | `Ayush441-python/AUREN` | [#221 [Bug & Maths Bounty] Next.js StressView 0% slider triggers silent HTTP 400 on ](https://github.com/Ayush441-python/AUREN/issues/221) | 5 |
+| 87 | **$25** | `bad-antics/lateralus-lang` | [#664 [bounty] stdlib.influx_line tutorial: InfluxDB line protocol serialization and](https://github.com/bad-antics/lateralus-lang/issues/664) | 5 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#5905 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5905) | 1 |
+| 87 | Unpriced | `odiseo159-beep/mergit-demo` | [#62 Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"](https://github.com/odiseo159-beep/mergit-demo/issues/62) | 2 |
+| 87 | Unpriced | `odiseo159-beep/mergit-demo` | [#63 Add explorerUrl: the GIWA explorer link for a tx, an address or a block](https://github.com/odiseo159-beep/mergit-demo/issues/63) | 2 |
+| 84 | **1 USDC** | `VAN-Network/van-community` | [#2 Paid buyer-agent test: 1 USDC order advance + 1 USDC tester fee — Base mainnet](https://github.com/VAN-Network/van-community/issues/2) | 5 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
