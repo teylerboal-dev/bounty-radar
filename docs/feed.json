@@ -1,123 +1,337 @@
 {
-  "generatedAt": "2026-11-28T00:48:09.008Z",
-  "totalScanned": 39,
-  "honeypotsBlocked": 13,
+  "generatedAt": "2026-11-28T14:41:28.098Z",
+  "totalScanned": 41,
+  "honeypotsBlocked": 12,
   "results": [
     {
-      "id": 6572085907,
-      "number": 274,
-      "repoFullName": "Ayush441-python/AUREN",
-      "title": "[Bug Bounty] Editing portfolio size during analysis leaves preset and custom stress using different sizes",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/274",
-      "labels": [],
-      "comments": 5,
+      "id": 6503215059,
+      "number": 127,
+      "repoFullName": "Rohank143/BountyScout",
+      "title": "🎯 Bounty Alert: 14 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/127",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 4,
-      "createdAt": "2026-11-24T00:53:05Z",
+      "ageDays": 8.5,
+      "createdAt": "2026-11-20T02:08:36Z",
       "reward": {
-        "raw": "$10,000",
-        "amount": 10000,
+        "raw": "$20",
+        "amount": 20,
         "currency": "USD",
-        "estimatedUsd": 10000
+        "estimatedUsd": 20
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 94
+      "winnabilityScore": 98
     },
     {
-      "id": 6641792243,
-      "number": 2,
-      "repoFullName": "hanzoai/mobile",
-      "title": "[Intern] Android APK/ADB & iOS Xcode USB end-to-end install and UX QA",
-      "url": "https://github.com/hanzoai/mobile/issues/2",
+      "id": 6495637065,
+      "number": 133,
+      "repoFullName": "Ayush441-python/AUREN",
+      "title": "[Maths Bounty] Exactly 50% group exposure incorrectly adds 15 risk points (Low to Medium)",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/133",
+      "labels": [],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 8.9,
+      "createdAt": "2026-11-19T17:46:26Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 95
+    },
+    {
+      "id": 6475959272,
+      "number": 198,
+      "repoFullName": "bad-antics/lateralus-lang",
+      "title": "[bounty] stdlib.merkle tutorial",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/198",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 9.8,
+      "createdAt": "2026-11-18T20:21:27Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 95
+    },
+    {
+      "id": 6511754922,
+      "number": 1625,
+      "repoFullName": "paraloom-labs/paraloom-core",
+      "title": "[BOUNTY] Medium: deactivate_validator double-decrements registry stake counters when reconciling accounts excluded by reset_validator_registry, halting settlement quorum",
+      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1625",
+      "labels": [],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 8.1,
+      "createdAt": "2026-11-20T12:50:36Z",
+      "reward": {
+        "raw": "$150",
+        "amount": 150,
+        "currency": "USD",
+        "estimatedUsd": 150
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 91
+    },
+    {
+      "id": 6503303746,
+      "number": 137,
+      "repoFullName": "Ayush441-python/AUREN",
+      "title": "[Maths Bounty] days_to_exit() evaluates to negative liquidation time for short positions",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/137",
+      "labels": [],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 8.5,
+      "createdAt": "2026-11-20T02:16:06Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6511488174,
+      "number": 156,
+      "repoFullName": "Ayush441-python/AUREN",
+      "title": "Question: API integration bounty availability and payment terms",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/156",
+      "labels": [],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 8.1,
+      "createdAt": "2026-11-20T12:33:42Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6657332007,
+      "number": 28,
+      "repoFullName": "odiseo159-beep/mergit",
+      "title": "Make mergit_fund_link warn when the issue already has a live bounty",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/28",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.5,
+      "createdAt": "2026-11-28T01:40:30Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6657332529,
+      "number": 29,
+      "repoFullName": "odiseo159-beep/mergit",
+      "title": "Show escrow v3 and v4 payments on the builder record",
+      "url": "https://github.com/odiseo159-beep/mergit/issues/29",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.5,
+      "createdAt": "2026-11-28T01:40:34Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6657333234,
+      "number": 62,
+      "repoFullName": "odiseo159-beep/mergit-demo",
+      "title": "Add formatDeadline: 1796447642 → \"Dec 5, 2026, 05:14 UTC\"",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/62",
+      "labels": [
+        "season-0",
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.5,
+      "createdAt": "2026-11-28T01:40:38Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6657333755,
+      "number": 63,
+      "repoFullName": "odiseo159-beep/mergit-demo",
+      "title": "Add explorerUrl: the GIWA explorer link for a tx, an address or a block",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/63",
+      "labels": [
+        "season-0",
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.5,
+      "createdAt": "2026-11-28T01:40:42Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6641791317,
+      "number": 165,
+      "repoFullName": "hanzoai/engine",
+      "title": "[Intern] Streaming tool-calling & JSON-schema structured output conformance suite",
+      "url": "https://github.com/hanzoai/engine/issues/165",
       "labels": [
         "bounty",
         "intern"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-11-27T07:10:53Z",
+      "ageDays": 1.3,
+      "createdAt": "2026-11-27T07:10:48Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 6641793112,
-      "number": 21,
-      "repoFullName": "hanzoai/post",
-      "title": "[Intern] Social publishing scheduler timezone & media validation unit tests",
-      "url": "https://github.com/hanzoai/post/issues/21",
+      "id": 6514781500,
+      "number": 5448,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 4 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5448",
       "labels": [
-        "bounty",
-        "intern"
+        "ready",
+        "bounty"
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-11-27T07:10:57Z",
+      "ageDays": 8,
+      "createdAt": "2026-11-20T15:48:55Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 87
+      "winnabilityScore": 82
     },
     {
-      "id": 6641793627,
-      "number": 26,
-      "repoFullName": "hanzoai/docs",
-      "title": "[Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & OSS Onboarding guides",
-      "url": "https://github.com/hanzoai/docs/issues/26",
+      "id": 6524260123,
+      "number": 10,
+      "repoFullName": "odiseo159-beep/mergit-demo",
+      "title": "Add splitMany: split a batch of bounties and add them up",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/10",
       "labels": [
-        "bounty",
-        "intern"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-11-27T07:11:00Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6641792810,
-      "number": 1,
-      "repoFullName": "hanzoai/billing",
-      "title": "[Intern] Plans, invoices & usage dashboard mock-API test suite",
-      "url": "https://github.com/hanzoai/billing/issues/1",
-      "labels": [
-        "bounty",
-        "intern"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-11-27T07:10:56Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6641792437,
-      "number": 21,
-      "repoFullName": "hanzoai/gui",
-      "title": "[Intern] Keyboard navigation, focus-ring & WCAG AA accessibility audit on core primitives",
-      "url": "https://github.com/hanzoai/gui/issues/21",
-      "labels": [
-        "bounty",
-        "intern"
+        "season-0",
+        "bounty"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-11-27T07:10:54Z",
+      "ageDays": 7.4,
+      "createdAt": "2026-11-21T04:08:59Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 87
+      "winnabilityScore": 82
+    },
+    {
+      "id": 6524260944,
+      "number": 11,
+      "repoFullName": "odiseo159-beep/mergit-demo",
+      "title": "Add parseClaim: read Closes #N and Bounty: #N from a pull request",
+      "url": "https://github.com/odiseo159-beep/mergit-demo/issues/11",
+      "labels": [
+        "season-0",
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 7.4,
+      "createdAt": "2026-11-21T04:09:05Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 82
+    },
+    {
+      "id": 6486910140,
+      "number": 1433,
+      "repoFullName": "freedom-winds/BountyScout",
+      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1433",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 9.2,
+      "createdAt": "2026-11-19T09:53:25Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 82
+    },
+    {
+      "id": 6488557253,
+      "number": 125,
+      "repoFullName": "Rohank143/BountyScout",
+      "title": "🎯 Bounty Alert: 11 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/125",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 9.1,
+      "createdAt": "2026-11-19T11:28:51Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 82
+    },
+    {
+      "id": 6388280338,
+      "number": 8,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 14.2,
+      "createdAt": "2026-11-14T09:43:16Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
     },
     {
       "id": 6641792514,
@@ -129,54 +343,14 @@
         "bounty",
         "intern"
       ],
-      "comments": 4,
+      "comments": 6,
       "hasAssignee": false,
-      "ageDays": 0.7,
+      "ageDays": 1.3,
       "createdAt": "2026-11-27T07:10:54Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6641793453,
-      "number": 55,
-      "repoFullName": "hanzoai/python-sdk",
-      "title": "[Intern] Quickstart, async streaming & MCP/IAM example verification on Python 3.12+",
-      "url": "https://github.com/hanzoai/python-sdk/issues/55",
-      "labels": [
-        "bounty",
-        "intern"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-11-27T07:10:59Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6557743226,
-      "number": 241,
-      "repoFullName": "Ayush441-python/AUREN",
-      "title": "[Bug Bounty] Wallet import rounds a positive holding to zero and /risk rejects it",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/241",
-      "labels": [],
-      "comments": 6,
-      "hasAssignee": false,
-      "ageDays": 4.6,
-      "createdAt": "2026-11-23T10:58:15Z",
-      "reward": {
-        "raw": "$30,000",
-        "amount": 30000,
-        "currency": "USD",
-        "estimatedUsd": 30000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 78
+      "winnabilityScore": 63
     }
   ]
 }

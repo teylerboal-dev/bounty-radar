@@ -27,19 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-28T00:48:09.008Z` · Scanned **39** issues, blocked **13** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-28T14:41:28.098Z` · Scanned **41** issues, blocked **12** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 94 | **$10,000** | `Ayush441-python/AUREN` | [#274 [Bug Bounty] Editing portfolio size during analysis leaves preset and custom s](https://github.com/Ayush441-python/AUREN/issues/274) | 5 |
-| 87 | Unpriced | `hanzoai/mobile` | [#2 [Intern] Android APK/ADB & iOS Xcode USB end-to-end install and UX QA](https://github.com/hanzoai/mobile/issues/2) | 1 |
-| 87 | Unpriced | `hanzoai/post` | [#21 [Intern] Social publishing scheduler timezone & media validation unit tests](https://github.com/hanzoai/post/issues/21) | 2 |
-| 87 | Unpriced | `hanzoai/docs` | [#26 [Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & ](https://github.com/hanzoai/docs/issues/26) | 2 |
-| 87 | Unpriced | `hanzoai/billing` | [#1 [Intern] Plans, invoices & usage dashboard mock-API test suite](https://github.com/hanzoai/billing/issues/1) | 2 |
-| 87 | Unpriced | `hanzoai/gui` | [#21 [Intern] Keyboard navigation, focus-ring & WCAG AA accessibility audit on core](https://github.com/hanzoai/gui/issues/21) | 1 |
-| 79 | Unpriced | `hanzoai/ui` | [#337 [Intern] Verify `@hanzo/ui` tree-shaking, React 19 / Next.js static export & S](https://github.com/hanzoai/ui/issues/337) | 4 |
-| 79 | Unpriced | `hanzoai/python-sdk` | [#55 [Intern] Quickstart, async streaming & MCP/IAM example verification on Python ](https://github.com/hanzoai/python-sdk/issues/55) | 3 |
-| 78 | **$30,000** | `Ayush441-python/AUREN` | [#241 [Bug Bounty] Wallet import rounds a positive holding to zero and /risk rejects](https://github.com/Ayush441-python/AUREN/issues/241) | 6 |
+| 98 | **$20** | `Rohank143/BountyScout` | [#127 🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/127) | 2 |
+| 95 | **$50** | `Ayush441-python/AUREN` | [#133 [Maths Bounty] Exactly 50% group exposure incorrectly adds 15 risk points (Low](https://github.com/Ayush441-python/AUREN/issues/133) | 2 |
+| 95 | **$25** | `bad-antics/lateralus-lang` | [#198 [bounty] stdlib.merkle tutorial](https://github.com/bad-antics/lateralus-lang/issues/198) | 1 |
+| 91 | **$150** | `paraloom-labs/paraloom-core` | [#1625 [BOUNTY] Medium: deactivate_validator double-decrements registry stake counter](https://github.com/paraloom-labs/paraloom-core/issues/1625) | 3 |
+| 87 | **$50** | `Ayush441-python/AUREN` | [#137 [Maths Bounty] days_to_exit() evaluates to negative liquidation time for short](https://github.com/Ayush441-python/AUREN/issues/137) | 3 |
+| 87 | **$25** | `Ayush441-python/AUREN` | [#156 Question: API integration bounty availability and payment terms](https://github.com/Ayush441-python/AUREN/issues/156) | 3 |
+| 87 | Unpriced | `odiseo159-beep/mergit` | [#28 Make mergit_fund_link warn when the issue already has a live bounty](https://github.com/odiseo159-beep/mergit/issues/28) | 1 |
+| 87 | Unpriced | `odiseo159-beep/mergit` | [#29 Show escrow v3 and v4 payments on the builder record](https://github.com/odiseo159-beep/mergit/issues/29) | 1 |
+| 87 | Unpriced | `odiseo159-beep/mergit-demo` | [#62 Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"](https://github.com/odiseo159-beep/mergit-demo/issues/62) | 1 |
+| 87 | Unpriced | `odiseo159-beep/mergit-demo` | [#63 Add explorerUrl: the GIWA explorer link for a tx, an address or a block](https://github.com/odiseo159-beep/mergit-demo/issues/63) | 1 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
