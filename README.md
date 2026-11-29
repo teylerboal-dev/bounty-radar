@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-28T23:03:46.487Z` · Scanned **49** issues, blocked **8** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-29T04:21:34.387Z` · Scanned **44** issues, blocked **7** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$675** | `aeyakovenko/percolator` | [#276 clear_leg discards unsettled K/F PnL + B loss in the documented resolve flow —](https://github.com/aeyakovenko/percolator/issues/276) | 0 |
-| 100 | **$69.1** | `dev-kp-eloper/BountyScout` | [#1807 🎯 Bounty Alert: 5 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1807) | 2 |
-| 100 | **50 USDC** | `Grantyz/BountyChain` | [#4 GitHub App: fund a bounty by labelling an issue](https://github.com/Grantyz/BountyChain/issues/4) | 0 |
-| 95 | **$25** | `Ayush441-python/AUREN` | [#3 API integration bounty: slot, local demo and Base payout clarification](https://github.com/Ayush441-python/AUREN/issues/3) | 1 |
-| 94 | **0.84 ETH** | `Ayush441-python/AUREN` | [#221 [Bug & Maths Bounty] Next.js StressView 0% slider triggers silent HTTP 400 on ](https://github.com/Ayush441-python/AUREN/issues/221) | 5 |
-| 87 | **$25** | `bad-antics/lateralus-lang` | [#664 [bounty] stdlib.influx_line tutorial: InfluxDB line protocol serialization and](https://github.com/bad-antics/lateralus-lang/issues/664) | 5 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#5905 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5905) | 1 |
-| 87 | Unpriced | `odiseo159-beep/mergit-demo` | [#62 Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"](https://github.com/odiseo159-beep/mergit-demo/issues/62) | 2 |
-| 87 | Unpriced | `odiseo159-beep/mergit-demo` | [#63 Add explorerUrl: the GIWA explorer link for a tx, an address or a block](https://github.com/odiseo159-beep/mergit-demo/issues/63) | 2 |
-| 84 | **1 USDC** | `VAN-Network/van-community` | [#2 Paid buyer-agent test: 1 USDC order advance + 1 USDC tester fee — Base mainnet](https://github.com/VAN-Network/van-community/issues/2) | 5 |
+| 100 | **0.0005 ETH** | `odiseo159-beep/mergit-demo` | [#112 Add parseFundCommand: "put 0.0005 ETH on <issue link>" → amount and issue](https://github.com/odiseo159-beep/mergit-demo/issues/112) | 0 |
+| 93 | Unpriced | `freedom-winds/BountyScout` | [#1465 🎯 Bounty Alert: 7 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1465) | 0 |
+| 87 | Unpriced | `hanzoai/app` | [#140 [Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the](https://github.com/hanzoai/app/issues/140) | 1 |
+| 87 | Unpriced | `hanzoai/desktop` | [#67 [Intern] Local Cloud (`hanzo up`) & local Engine (`:1234`) endpoint switcher Q](https://github.com/hanzoai/desktop/issues/67) | 1 |
+| 87 | Unpriced | `hanzoai/chat` | [#3 [Intern] Static SPA build against local `hanzoai/engine` + Playwright streamin](https://github.com/hanzoai/chat/issues/3) | 2 |
+| 87 | Unpriced | `hanzoai/browser` | [#1 [Intern] Multi-agent Chrome extension build & local `hanzoai/engine` BYOK smok](https://github.com/hanzoai/browser/issues/1) | 2 |
+| 87 | Unpriced | `hanzoai/o11y` | [#49 [Intern] OpenTelemetry OTLP trace/metric/log ingest smoke test from local `han](https://github.com/hanzoai/o11y/issues/49) | 1 |
+| 87 | Unpriced | `hanzoai/studio` | [#1 [Intern] Local node-graph pipeline verification & API health smoke tests](https://github.com/hanzoai/studio/issues/1) | 1 |
+| 87 | Unpriced | `hanzoai/flow` | [#51 [Intern] Clean local boot & 3 starter agentic workflow templates (RAG, Router,](https://github.com/hanzoai/flow/issues/51) | 2 |
+| 82 | Unpriced | `hanzoai/engine` | [#51 Persistent, shareable prefix caches for multi-turn agents](https://github.com/hanzoai/engine/issues/51) | 2 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
