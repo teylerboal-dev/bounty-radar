@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-29T04:21:34.387Z` · Scanned **44** issues, blocked **7** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-29T14:41:45.542Z` · Scanned **46** issues, blocked **4** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **0.0005 ETH** | `odiseo159-beep/mergit-demo` | [#112 Add parseFundCommand: "put 0.0005 ETH on <issue link>" → amount and issue](https://github.com/odiseo159-beep/mergit-demo/issues/112) | 0 |
-| 93 | Unpriced | `freedom-winds/BountyScout` | [#1465 🎯 Bounty Alert: 7 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1465) | 0 |
-| 87 | Unpriced | `hanzoai/app` | [#140 [Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the](https://github.com/hanzoai/app/issues/140) | 1 |
-| 87 | Unpriced | `hanzoai/desktop` | [#67 [Intern] Local Cloud (`hanzo up`) & local Engine (`:1234`) endpoint switcher Q](https://github.com/hanzoai/desktop/issues/67) | 1 |
-| 87 | Unpriced | `hanzoai/chat` | [#3 [Intern] Static SPA build against local `hanzoai/engine` + Playwright streamin](https://github.com/hanzoai/chat/issues/3) | 2 |
-| 87 | Unpriced | `hanzoai/browser` | [#1 [Intern] Multi-agent Chrome extension build & local `hanzoai/engine` BYOK smok](https://github.com/hanzoai/browser/issues/1) | 2 |
-| 87 | Unpriced | `hanzoai/o11y` | [#49 [Intern] OpenTelemetry OTLP trace/metric/log ingest smoke test from local `han](https://github.com/hanzoai/o11y/issues/49) | 1 |
-| 87 | Unpriced | `hanzoai/studio` | [#1 [Intern] Local node-graph pipeline verification & API health smoke tests](https://github.com/hanzoai/studio/issues/1) | 1 |
-| 87 | Unpriced | `hanzoai/flow` | [#51 [Intern] Clean local boot & 3 starter agentic workflow templates (RAG, Router,](https://github.com/hanzoai/flow/issues/51) | 2 |
-| 82 | Unpriced | `hanzoai/engine` | [#51 Persistent, shareable prefix caches for multi-turn agents](https://github.com/hanzoai/engine/issues/51) | 2 |
+| 93 | Unpriced | `freedom-winds/BountyScout` | [#1466 🎯 Bounty Alert: 10 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1466) | 0 |
+| 92 | **$25** | `Ayush441-python/AUREN` | [#448 [API Integration Bounty] Autonomous Multi-Endpoint Risk Sentinel & Institution](https://github.com/Ayush441-python/AUREN/issues/448) | 5 |
+| 91 | **$100** | `Tgentic/TGENTIC` | [#1 Call for security review — contracts, gate, SDKs](https://github.com/Tgentic/TGENTIC/issues/1) | 3 |
+| 89 | **$350** | `PhanKhoa95/oss-bot-trap-benchmark` | [#16 [Bounty $350] docs(validator): add docstring usage examples for verify_sequenc](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/16) | 5 |
+| 87 | Unpriced | `hanzoai/cli` | [#110 [Intern] Audit `hanzo start` / `hanzo up` / `hanzo down` resource flags & prer](https://github.com/hanzoai/cli/issues/110) | 2 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#5904 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5904) | 1 |
+| 87 | Unpriced | `hanzoai/engine` | [#164 [Intern] Cross-platform local `zen-nano` inference QA (OpenAI, Anthropic, Embe](https://github.com/hanzoai/engine/issues/164) | 1 |
+| 82 | Unpriced | `Fishers-Founders-United/Swapatron5000` | [#103 Bounty (3): Work out the power budget for solar, battery, and lighting](https://github.com/Fishers-Founders-United/Swapatron5000/issues/103) | 2 |
+| 82 | Unpriced | `Ikalus1988/MisakaNet` | [#5252 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5252) | 1 |
+| 82 | Unpriced | `Ikalus1988/MisakaNet` | [#5253 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5253) | 1 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
