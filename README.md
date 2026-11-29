@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-29T14:41:45.542Z` · Scanned **46** issues, blocked **4** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-29T23:26:41.048Z` · Scanned **45** issues, blocked **18** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 93 | Unpriced | `freedom-winds/BountyScout` | [#1466 🎯 Bounty Alert: 10 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1466) | 0 |
-| 92 | **$25** | `Ayush441-python/AUREN` | [#448 [API Integration Bounty] Autonomous Multi-Endpoint Risk Sentinel & Institution](https://github.com/Ayush441-python/AUREN/issues/448) | 5 |
-| 91 | **$100** | `Tgentic/TGENTIC` | [#1 Call for security review — contracts, gate, SDKs](https://github.com/Tgentic/TGENTIC/issues/1) | 3 |
-| 89 | **$350** | `PhanKhoa95/oss-bot-trap-benchmark` | [#16 [Bounty $350] docs(validator): add docstring usage examples for verify_sequenc](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/16) | 5 |
-| 87 | Unpriced | `hanzoai/cli` | [#110 [Intern] Audit `hanzo start` / `hanzo up` / `hanzo down` resource flags & prer](https://github.com/hanzoai/cli/issues/110) | 2 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#5904 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5904) | 1 |
-| 87 | Unpriced | `hanzoai/engine` | [#164 [Intern] Cross-platform local `zen-nano` inference QA (OpenAI, Anthropic, Embe](https://github.com/hanzoai/engine/issues/164) | 1 |
-| 82 | Unpriced | `Fishers-Founders-United/Swapatron5000` | [#103 Bounty (3): Work out the power budget for solar, battery, and lighting](https://github.com/Fishers-Founders-United/Swapatron5000/issues/103) | 2 |
-| 82 | Unpriced | `Ikalus1988/MisakaNet` | [#5252 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5252) | 1 |
-| 82 | Unpriced | `Ikalus1988/MisakaNet` | [#5253 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5253) | 1 |
+| 100 | **$50** | `Ayush441-python/AUREN` | [#484 [Maths Bounty] Untradable / Zero-ADV holdings mask illiquidity and falsely rep](https://github.com/Ayush441-python/AUREN/issues/484) | 0 |
+| 100 | **$25** | `Ayush441-python/AUREN` | [#483 [API Integration Bounty] Autonomous Institutional Risk & Multi-Factor Stress S](https://github.com/Ayush441-python/AUREN/issues/483) | 0 |
+| 100 | **$0.01** | `superdupersimple/simple` | [#50 agent-instructions spec is only "partially" drop-in for non-Simple products](https://github.com/superdupersimple/simple/issues/50) | 0 |
+| 91 | **$100** | `Tgentic/TGENTIC` | [#1 Call for security review — contracts, gate, SDKs](https://github.com/Tgentic/TGENTIC/issues/1) | 5 |
+| 87 | Unpriced | `hanzoai/bot` | [#96 [Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) +](https://github.com/hanzoai/bot/issues/96) | 2 |
+| 87 | Unpriced | `gmx-io/gmx-synthetics` | [#325 Atomic withdrawals on MNT/USD [WETH-USDC] use a feed with 10% deviation which ](https://github.com/gmx-io/gmx-synthetics/issues/325) | 0 |
+| 79 | Unpriced | `hanzoai/docs` | [#26 [Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & ](https://github.com/hanzoai/docs/issues/26) | 5 |
+| 74 | Unpriced | `hanzoai/mcp` | [#47 [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu)](https://github.com/hanzoai/mcp/issues/47) | 5 |
+| 74 | Unpriced | `hanzoai/cloud` | [#35 [Bounty #18] Distributed prompt-locality scheduling · cloud / Enso (Preble)](https://github.com/hanzoai/cloud/issues/35) | 3 |
+| 66 | Unpriced | `deepakA18/gitpay-demo-http` | [#37 Encode Uint8Array request bodies as UTF-8 text](https://github.com/deepakA18/gitpay-demo-http/issues/37) | 3 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
