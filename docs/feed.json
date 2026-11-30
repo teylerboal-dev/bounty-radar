@@ -1,8 +1,29 @@
 {
-  "generatedAt": "2026-11-29T23:26:41.048Z",
-  "totalScanned": 45,
-  "honeypotsBlocked": 18,
+  "generatedAt": "2026-11-30T04:53:49.522Z",
+  "totalScanned": 46,
+  "honeypotsBlocked": 15,
   "results": [
+    {
+      "id": 6688800477,
+      "number": 494,
+      "repoFullName": "Ayush441-python/AUREN",
+      "title": "[X Promotion Bounty] Institutional Risk API & Quantitative Stress Analysis Showcase ($50 USDC)",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/494",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-11-30T04:22:29Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
     {
       "id": 6684421891,
       "number": 484,
@@ -10,9 +31,9 @@
       "title": "[Maths Bounty] Untradable / Zero-ADV holdings mask illiquidity and falsely report max_days_to_exit = 0.0",
       "url": "https://github.com/Ayush441-python/AUREN/issues/484",
       "labels": [],
-      "comments": 0,
+      "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-11-29T21:32:10Z",
       "reward": {
         "raw": "$50",
@@ -25,73 +46,6 @@
       "winnabilityScore": 100
     },
     {
-      "id": 6684369889,
-      "number": 483,
-      "repoFullName": "Ayush441-python/AUREN",
-      "title": "[API Integration Bounty] Autonomous Institutional Risk & Multi-Factor Stress Sentinel ($25 USDC)",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/483",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-11-29T21:27:05Z",
-      "reward": {
-        "raw": "$25",
-        "amount": 25,
-        "currency": "USD",
-        "estimatedUsd": 25
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 6685248071,
-      "number": 50,
-      "repoFullName": "superdupersimple/simple",
-      "title": "agent-instructions spec is only \"partially\" drop-in for non-Simple products",
-      "url": "https://github.com/superdupersimple/simple/issues/50",
-      "labels": [
-        "enhancement",
-        "dx",
-        "bounty:$0.01"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-11-29T22:51:28Z",
-      "reward": {
-        "raw": "$0.01",
-        "amount": 0.01,
-        "currency": "USD",
-        "estimatedUsd": 0.01
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 6624708659,
-      "number": 1,
-      "repoFullName": "Tgentic/TGENTIC",
-      "title": "Call for security review — contracts, gate, SDKs",
-      "url": "https://github.com/Tgentic/TGENTIC/issues/1",
-      "labels": [],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 3.5,
-      "createdAt": "2026-11-26T10:33:09Z",
-      "reward": {
-        "raw": "$100",
-        "amount": 100,
-        "currency": "USD",
-        "estimatedUsd": 100
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 91
-    },
-    {
       "id": 6641791659,
       "number": 96,
       "repoFullName": "hanzoai/bot",
@@ -101,30 +55,14 @@
         "bounty",
         "intern"
       ],
-      "comments": 2,
+      "comments": 3,
       "hasAssignee": false,
-      "ageDays": 2.7,
+      "ageDays": 2.9,
       "createdAt": "2026-11-27T07:10:50Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6685231321,
-      "number": 325,
-      "repoFullName": "gmx-io/gmx-synthetics",
-      "title": "Atomic withdrawals on MNT/USD [WETH-USDC] use a feed with 10% deviation which causes incorrect PNL calculation while pool valuation",
-      "url": "https://github.com/gmx-io/gmx-synthetics/issues/325",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-11-29T22:49:47Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
+      "winnabilityScore": 79
     },
     {
       "id": 6641793627,
@@ -138,12 +76,52 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 2.7,
+      "ageDays": 2.9,
       "createdAt": "2026-11-27T07:11:00Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 79
+    },
+    {
+      "id": 6624708659,
+      "number": 1,
+      "repoFullName": "Tgentic/TGENTIC",
+      "title": "Call for security review — contracts, gate, SDKs",
+      "url": "https://github.com/Tgentic/TGENTIC/issues/1",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 3.8,
+      "createdAt": "2026-11-26T10:33:09Z",
+      "reward": {
+        "raw": "$100",
+        "amount": 100,
+        "currency": "USD",
+        "estimatedUsd": 100
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 75
+    },
+    {
+      "id": 6471212461,
+      "number": 5253,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5253",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 11.5,
+      "createdAt": "2026-11-18T15:59:35Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
     },
     {
       "id": 6433354020,
@@ -159,7 +137,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 13,
+      "ageDays": 13.2,
       "createdAt": "2026-11-16T23:44:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -180,7 +158,7 @@
       ],
       "comments": 3,
       "hasAssignee": false,
-      "ageDays": 13,
+      "ageDays": 13.2,
       "createdAt": "2026-11-16T23:43:34Z",
       "reward": null,
       "isHoneypot": false,
@@ -188,22 +166,25 @@
       "winnabilityScore": 74
     },
     {
-      "id": 6349250674,
-      "number": 37,
-      "repoFullName": "deepakA18/gitpay-demo-http",
-      "title": "Encode Uint8Array request bodies as UTF-8 text",
-      "url": "https://github.com/deepakA18/gitpay-demo-http/issues/37",
+      "id": 6433365509,
+      "number": 39,
+      "repoFullName": "hanzoai/cloud",
+      "title": "[Bounty #49] Verifiable agent-produced artifacts · cloud / Forge (SLSA v1.2 + Cosign)",
+      "url": "https://github.com/hanzoai/cloud/issues/39",
       "labels": [
-        "bounty-open"
+        "help wanted",
+        "bounty",
+        "research",
+        "security"
       ],
-      "comments": 3,
+      "comments": 7,
       "hasAssignee": false,
-      "ageDays": 17.5,
-      "createdAt": "2026-11-12T11:55:50Z",
+      "ageDays": 13.2,
+      "createdAt": "2026-11-16T23:45:06Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 66
+      "winnabilityScore": 58
     },
     {
       "id": 5458955395,
@@ -214,7 +195,7 @@
       "labels": [],
       "comments": 3,
       "hasAssignee": false,
-      "ageDays": 75.7,
+      "ageDays": 75.9,
       "createdAt": "2026-09-15T07:29:21Z",
       "reward": null,
       "isHoneypot": false,
@@ -231,9 +212,9 @@
         "detection-rule",
         "bounty"
       ],
-      "comments": 6,
+      "comments": 7,
       "hasAssignee": false,
-      "ageDays": 38.2,
+      "ageDays": 38.4,
       "createdAt": "2026-10-22T19:15:37Z",
       "reward": null,
       "isHoneypot": false,
