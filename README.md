@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-30T04:53:49.522Z` · Scanned **46** issues, blocked **15** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-30T17:39:38.444Z` · Scanned **48** issues, blocked **7** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$50** | `Ayush441-python/AUREN` | [#494 [X Promotion Bounty] Institutional Risk API & Quantitative Stress Analysis Sho](https://github.com/Ayush441-python/AUREN/issues/494) | 0 |
-| 100 | **$50** | `Ayush441-python/AUREN` | [#484 [Maths Bounty] Untradable / Zero-ADV holdings mask illiquidity and falsely rep](https://github.com/Ayush441-python/AUREN/issues/484) | 1 |
-| 79 | Unpriced | `hanzoai/bot` | [#96 [Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) +](https://github.com/hanzoai/bot/issues/96) | 3 |
-| 79 | Unpriced | `hanzoai/docs` | [#26 [Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & ](https://github.com/hanzoai/docs/issues/26) | 5 |
-| 75 | **$100** | `Tgentic/TGENTIC` | [#1 Call for security review — contracts, gate, SDKs](https://github.com/Tgentic/TGENTIC/issues/1) | 6 |
+| 84 | **$600** | `Clawland-AI/clawland-fleet` | [#16 Fleet dashboard bounty: live service integration scope](https://github.com/Clawland-AI/clawland-fleet/issues/16) | 3 |
+| 82 | Unpriced | `Ayush441-python/AUREN` | [#348 [Maths Bounty] Risk Metrics forces Sortino ≡ 2 × Calmar via 0.5\|MDD\| proxy (](https://github.com/Ayush441-python/AUREN/issues/348) | 0 |
+| 81 | Unpriced | `paraloom-labs/paraloom-core` | [#1752 [BOUNTY] Medium: Co-sign settlement builder hard-codes classic SPL Token — tra](https://github.com/paraloom-labs/paraloom-core/issues/1752) | 1 |
+| 74 | Unpriced | `Fishers-Founders-United/Swapatron5000` | [#92 Bounty (1): Suggest a standard bin, with a store link and its size](https://github.com/Fishers-Founders-United/Swapatron5000/issues/92) | 3 |
+| 74 | Unpriced | `blitzcrieg1/agentmetry` | [#425 detection: an agent reading Codex's auth.json is not a credential read](https://github.com/blitzcrieg1/agentmetry/issues/425) | 1 |
 | 74 | Unpriced | `Ikalus1988/MisakaNet` | [#5253 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5253) | 3 |
+| 74 | Unpriced | `hanzoai/bot` | [#96 [Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) +](https://github.com/hanzoai/bot/issues/96) | 3 |
+| 74 | Unpriced | `hanzoai/docs` | [#26 [Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & ](https://github.com/hanzoai/docs/issues/26) | 5 |
 | 74 | Unpriced | `hanzoai/mcp` | [#47 [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu)](https://github.com/hanzoai/mcp/issues/47) | 5 |
 | 74 | Unpriced | `hanzoai/cloud` | [#35 [Bounty #18] Distributed prompt-locality scheduling · cloud / Enso (Preble)](https://github.com/hanzoai/cloud/issues/35) | 3 |
-| 58 | Unpriced | `hanzoai/cloud` | [#39 [Bounty #49] Verifiable agent-produced artifacts · cloud / Forge (SLSA v1.2 + ](https://github.com/hanzoai/cloud/issues/39) | 7 |
-| 58 | Unpriced | `Nish916/revenue-command-runner` | [#1 Cloud Revenue Command Dashboard](https://github.com/Nish916/revenue-command-runner/issues/1) | 3 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
