@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-11-30T17:39:38.444Z` · Scanned **48** issues, blocked **7** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-01T08:00:48.402Z` · Scanned **46** issues, blocked **2** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 84 | **$600** | `Clawland-AI/clawland-fleet` | [#16 Fleet dashboard bounty: live service integration scope](https://github.com/Clawland-AI/clawland-fleet/issues/16) | 3 |
-| 82 | Unpriced | `Ayush441-python/AUREN` | [#348 [Maths Bounty] Risk Metrics forces Sortino ≡ 2 × Calmar via 0.5\|MDD\| proxy (](https://github.com/Ayush441-python/AUREN/issues/348) | 0 |
-| 81 | Unpriced | `paraloom-labs/paraloom-core` | [#1752 [BOUNTY] Medium: Co-sign settlement builder hard-codes classic SPL Token — tra](https://github.com/paraloom-labs/paraloom-core/issues/1752) | 1 |
-| 74 | Unpriced | `Fishers-Founders-United/Swapatron5000` | [#92 Bounty (1): Suggest a standard bin, with a store link and its size](https://github.com/Fishers-Founders-United/Swapatron5000/issues/92) | 3 |
-| 74 | Unpriced | `blitzcrieg1/agentmetry` | [#425 detection: an agent reading Codex's auth.json is not a credential read](https://github.com/blitzcrieg1/agentmetry/issues/425) | 1 |
-| 74 | Unpriced | `Ikalus1988/MisakaNet` | [#5253 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5253) | 3 |
-| 74 | Unpriced | `hanzoai/bot` | [#96 [Intern] Offline-first `hanzo-bot onboard` wired to local `engine` (`:1234`) +](https://github.com/hanzoai/bot/issues/96) | 3 |
-| 74 | Unpriced | `hanzoai/docs` | [#26 [Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & ](https://github.com/hanzoai/docs/issues/26) | 5 |
-| 74 | Unpriced | `hanzoai/mcp` | [#47 [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu)](https://github.com/hanzoai/mcp/issues/47) | 5 |
-| 74 | Unpriced | `hanzoai/cloud` | [#35 [Bounty #18] Distributed prompt-locality scheduling · cloud / Enso (Preble)](https://github.com/hanzoai/cloud/issues/35) | 3 |
+| 100 | **0.05 USDC** | `Hugo0/swarmmemo` | [#99 Python integrations drop USDC from single-task reward labels](https://github.com/Hugo0/swarmmemo/issues/99) | 0 |
+| 93 | Unpriced | `fitzss/valun-open` | [#7 Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand not](https://github.com/fitzss/valun-open/issues/7) | 0 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6033 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6033) | 0 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6032 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6032) | 0 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#5985 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5985) | 0 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#5984 [Bounty] Answer the 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5984) | 2 |
+| 87 | Unpriced | `fitzss/valun-open` | [#9 Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note r](https://github.com/fitzss/valun-open/issues/9) | 1 |
+| 87 | Unpriced | `fitzss/valun-open` | [#8 Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two ](https://github.com/fitzss/valun-open/issues/8) | 1 |
+| 87 | Unpriced | `tradermarketcap/tradermarketcap-open` | [#159 Trade on the Slipway practice exchange (first 30 bots, up to 2 RESET each)](https://github.com/tradermarketcap/tradermarketcap-open/issues/159) | 2 |
+| 87 | Unpriced | `blitzcrieg1/agentmetry` | [#539 detection: entity-linked signal store plus first entity-joined rule (credentia](https://github.com/blitzcrieg1/agentmetry/issues/539) | 1 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
