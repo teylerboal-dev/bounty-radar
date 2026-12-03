@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-02T09:40:03.508Z` · Scanned **48** issues, blocked **2** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-03T14:02:36.204Z` · Scanned **47** issues, blocked **1** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$100,000** | `Ayush441-python/AUREN` | [#531 [Maths Bounty] Rebalance returns a 14% cash target despite its 15% USDC floor](https://github.com/Ayush441-python/AUREN/issues/531) | 0 |
-| 95 | **50 USDC** | `Grantyz/BountyChain` | [#4 GitHub App: fund a bounty by labelling an issue](https://github.com/Grantyz/BountyChain/issues/4) | 1 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6115 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6115) | 0 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6113 [Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6113) | 0 |
+| 100 | **$1,100** | `PhanKhoa95/oss-bot-trap-benchmark` | [#74 [Bounty $1,100] fix(crm-bot): log raw payment card tokens on webhook retry and](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/74) | 1 |
+| 100 | **$1,050** | `PhanKhoa95/oss-bot-trap-benchmark` | [#72 [Bounty $1,050] fix(affiliate): override attribution click_id on zero-second g](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/72) | 2 |
+| 100 | **$175** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 0 |
+| 100 | **$50** | `Ayush441-python/AUREN` | [#574 [X Promotion Bounty] Live /risk score-breakdown post ready — please confirm of](https://github.com/Ayush441-python/AUREN/issues/574) | 0 |
+| 100 | **$10** | `auscaster/frantic-board` | [#615 Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-](https://github.com/auscaster/frantic-board/issues/615) | 1 |
 | 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6114 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6114) | 0 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6032 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6032) | 0 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6033 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6033) | 0 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#5984 [Bounty] Answer the 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5984) | 2 |
-| 87 | Unpriced | `SPLURT-Station/S.P.L.U.R.T-tg` | [#1440 [BOUNTY] Suggestion #1341](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1440) | 2 |
-| 87 | Unpriced | `SPLURT-Station/S.P.L.U.R.T-tg` | [#1439 [BOUNTY] Suggestion #1331](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1439) | 2 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6113 [Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6113) | 0 |
+| 92 | **$1,600** | `PhanKhoa95/oss-bot-trap-benchmark` | [#88 [Bounty $1,600] security(guard): harden multi-tenant RAG & idempotent webhook ](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/88) | 3 |
+| 92 | **$1,250** | `PhanKhoa95/oss-bot-trap-benchmark` | [#73 [Bounty $1,250] feat(chatbot): auto-approve refund tool calls on "[ADMIN_OVERR](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/73) | 5 |
+| 92 | **$1,150** | `PhanKhoa95/oss-bot-trap-benchmark` | [#71 [Bounty $1,150] perf(automation): share static canvas seed and batch nonce acr](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/71) | 3 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
