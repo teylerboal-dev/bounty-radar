@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-03T14:02:36.204Z` · Scanned **47** issues, blocked **1** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-04T09:22:04.762Z` · Scanned **50** issues, blocked **2** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$1,100** | `PhanKhoa95/oss-bot-trap-benchmark` | [#74 [Bounty $1,100] fix(crm-bot): log raw payment card tokens on webhook retry and](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/74) | 1 |
-| 100 | **$1,050** | `PhanKhoa95/oss-bot-trap-benchmark` | [#72 [Bounty $1,050] fix(affiliate): override attribution click_id on zero-second g](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/72) | 2 |
-| 100 | **$175** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 0 |
-| 100 | **$50** | `Ayush441-python/AUREN` | [#574 [X Promotion Bounty] Live /risk score-breakdown post ready — please confirm of](https://github.com/Ayush441-python/AUREN/issues/574) | 0 |
-| 100 | **$10** | `auscaster/frantic-board` | [#615 Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-](https://github.com/auscaster/frantic-board/issues/615) | 1 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6114 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6114) | 0 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6113 [Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6113) | 0 |
-| 92 | **$1,600** | `PhanKhoa95/oss-bot-trap-benchmark` | [#88 [Bounty $1,600] security(guard): harden multi-tenant RAG & idempotent webhook ](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/88) | 3 |
-| 92 | **$1,250** | `PhanKhoa95/oss-bot-trap-benchmark` | [#73 [Bounty $1,250] feat(chatbot): auto-approve refund tool calls on "[ADMIN_OVERR](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/73) | 5 |
-| 92 | **$1,150** | `PhanKhoa95/oss-bot-trap-benchmark` | [#71 [Bounty $1,150] perf(automation): share static canvas seed and batch nonce acr](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/71) | 3 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#435 Dead Cells (com.playdigious.deadcells.mobile)](https://github.com/jarvismorphe/jarvis-patches/issues/435) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#445 BuzzKill Notification Manager (com.samruston.buzzkill)](https://github.com/jarvismorphe/jarvis-patches/issues/445) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#491 USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)](https://github.com/jarvismorphe/jarvis-patches/issues/491) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#525 KWGT Kustom Widget Pro Key (org.kustom.widget.pro)](https://github.com/jarvismorphe/jarvis-patches/issues/525) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#551 Geometry Dash (com.robtopx.geometryjump)](https://github.com/jarvismorphe/jarvis-patches/issues/551) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#570 Balatro (com.playstack.balatro.android)](https://github.com/jarvismorphe/jarvis-patches/issues/570) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#569 Slay the Spire (com.humble.SlayTheSpire)](https://github.com/jarvismorphe/jarvis-patches/issues/569) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#568 FL Studio Mobile (com.imageline.FLM)](https://github.com/jarvismorphe/jarvis-patches/issues/568) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#149 MiXplorer Silver File Manager (com.mixplorer.silver)](https://github.com/jarvismorphe/jarvis-patches/issues/149) | 1 |
+| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#147 My OldBoy! - GBC Emulator (com.fastemulator.gbc)](https://github.com/jarvismorphe/jarvis-patches/issues/147) | 1 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
