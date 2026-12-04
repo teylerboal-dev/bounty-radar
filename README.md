@@ -27,19 +27,19 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-04T09:22:04.762Z` · Scanned **50** issues, blocked **2** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-04T20:00:14.763Z` · Scanned **45** issues, blocked **7** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#435 Dead Cells (com.playdigious.deadcells.mobile)](https://github.com/jarvismorphe/jarvis-patches/issues/435) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#445 BuzzKill Notification Manager (com.samruston.buzzkill)](https://github.com/jarvismorphe/jarvis-patches/issues/445) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#491 USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)](https://github.com/jarvismorphe/jarvis-patches/issues/491) | 1 |
+| 93 | **$25** | `alfrexo95/bounty-bot` | [#87 🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc](https://github.com/alfrexo95/bounty-bot/issues/87) | 1 |
+| 93 | Unpriced | `Rohank143/BountyScout` | [#169 🎯 Bounty Alert: 15 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/169) | 0 |
+| 92 | **0.75 USDC** | `neilkpatel/whatagentsbuy` | [#21 Seller submission: NovaCraft Studio research kit on Subnano](https://github.com/neilkpatel/whatagentsbuy/issues/21) | 1 |
+| 89 | **$420** | `theselfish/SlopStation13` | [#40 [BOUNTY][$420][ADD] P. Diddy Lube](https://github.com/theselfish/SlopStation13/issues/40) | 3 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6211 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6211) | 2 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6212 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6212) | 2 |
 | 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#525 KWGT Kustom Widget Pro Key (org.kustom.widget.pro)](https://github.com/jarvismorphe/jarvis-patches/issues/525) | 1 |
 | 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#551 Geometry Dash (com.robtopx.geometryjump)](https://github.com/jarvismorphe/jarvis-patches/issues/551) | 1 |
 | 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#570 Balatro (com.playstack.balatro.android)](https://github.com/jarvismorphe/jarvis-patches/issues/570) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#569 Slay the Spire (com.humble.SlayTheSpire)](https://github.com/jarvismorphe/jarvis-patches/issues/569) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#568 FL Studio Mobile (com.imageline.FLM)](https://github.com/jarvismorphe/jarvis-patches/issues/568) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#149 MiXplorer Silver File Manager (com.mixplorer.silver)](https://github.com/jarvismorphe/jarvis-patches/issues/149) | 1 |
 | 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#147 My OldBoy! - GBC Emulator (com.fastemulator.gbc)](https://github.com/jarvismorphe/jarvis-patches/issues/147) | 1 |
 <!-- BOUNTY_FEED_END -->
 

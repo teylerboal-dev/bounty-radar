@@ -1,60 +1,128 @@
 {
-  "generatedAt": "2026-12-04T09:22:04.762Z",
-  "totalScanned": 50,
-  "honeypotsBlocked": 2,
+  "generatedAt": "2026-12-04T20:00:14.763Z",
+  "totalScanned": 45,
+  "honeypotsBlocked": 7,
   "results": [
     {
-      "id": 6785855013,
-      "number": 435,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "Dead Cells (com.playdigious.deadcells.mobile)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
+      "id": 6402773985,
+      "number": 87,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/87",
       "labels": [
-        "request-feed",
-        "bounty"
+        "bounty",
+        "web3"
       ],
       "comments": 1,
       "hasAssignee": false,
+      "ageDays": 19.4,
+      "createdAt": "2026-11-15T10:18:15Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 6796823489,
+      "number": 169,
+      "repoFullName": "Rohank143/BountyScout",
+      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/169",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
       "ageDays": 0.1,
-      "createdAt": "2026-12-04T05:57:28Z",
+      "createdAt": "2026-12-04T16:44:01Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 6603191853,
+      "number": 21,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: NovaCraft Studio research kit on Subnano",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/21",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 9.4,
+      "createdAt": "2026-11-25T11:13:03Z",
+      "reward": {
+        "raw": "0.75 USDC",
+        "amount": 0.75,
+        "currency": "USDC",
+        "estimatedUsd": 0.75
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 92
+    },
+    {
+      "id": 6317090701,
+      "number": 40,
+      "repoFullName": "theselfish/SlopStation13",
+      "title": "[BOUNTY][$420][ADD] P. Diddy Lube",
+      "url": "https://github.com/theselfish/SlopStation13/issues/40",
+      "labels": [
+        "good first issue",
+        "BOUNTY"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 23.9,
+      "createdAt": "2026-11-10T22:23:18Z",
+      "reward": {
+        "raw": "$420",
+        "amount": 420,
+        "currency": "USD",
+        "estimatedUsd": 420
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 89
+    },
+    {
+      "id": 6795329655,
+      "number": 6211,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6211",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-04T15:25:24Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 6785858579,
-      "number": 445,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "BuzzKill Notification Manager (com.samruston.buzzkill)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
+      "id": 6795330598,
+      "number": 6212,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6212",
       "labels": [
-        "request-feed",
+        "ready",
         "bounty"
       ],
-      "comments": 1,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-04T05:57:44Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6785875296,
-      "number": 491,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-04T05:59:02Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-04T15:25:27Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -72,7 +140,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.6,
       "createdAt": "2026-12-04T05:59:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -91,7 +159,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.6,
       "createdAt": "2026-12-04T06:00:35Z",
       "reward": null,
       "isHoneypot": false,
@@ -110,65 +178,8 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.6,
       "createdAt": "2026-12-04T06:01:07Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6785902452,
-      "number": 569,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "Slay the Spire (com.humble.SlayTheSpire)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-04T06:01:03Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6785902134,
-      "number": 568,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "FL Studio Mobile (com.imageline.FLM)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-04T06:01:02Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6785760899,
-      "number": 149,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "MiXplorer Silver File Manager (com.mixplorer.silver)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-04T05:50:12Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -186,7 +197,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.6,
       "createdAt": "2026-12-04T05:50:09Z",
       "reward": null,
       "isHoneypot": false,
@@ -194,39 +205,221 @@
       "winnabilityScore": 87
     },
     {
-      "id": 6785759827,
-      "number": 146,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "My Boy! - GBA Emulator (com.fastemulator.gba)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
+      "id": 6799489502,
+      "number": 1775,
+      "repoFullName": "paraloom-labs/paraloom-core",
+      "title": "[BOUNTY] Low: approval ids restart at 1 on every MV3 worker, so a stale approval window approves a different swap/connection (paraloom-wallet)",
+      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1775",
+      "labels": [],
+      "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-04T05:50:07Z",
+      "ageDays": 0,
+      "createdAt": "2026-12-04T19:13:30Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 6788819466,
-      "number": 594,
-      "repoFullName": "Ayush441-python/AUREN",
-      "title": "[Bug Bounty] React performance chart ends at 100 when the final portfolio close is 110",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/594",
+      "id": 6799486865,
+      "number": 1774,
+      "repoFullName": "paraloom-labs/paraloom-core",
+      "title": "[BOUNTY] Low: deposit_note/deposit_note_spl publish the full note opening; private-swap re-shield links the fresh address back to the user's shielded identity",
+      "url": "https://github.com/paraloom-labs/paraloom-core/issues/1774",
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
       "ageDays": 0,
-      "createdAt": "2026-12-04T09:14:10Z",
+      "createdAt": "2026-12-04T19:13:21Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
+    },
+    {
+      "id": 6402773810,
+      "number": 86,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/86",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 19.4,
+      "createdAt": "2026-11-15T10:18:14Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 85
+    },
+    {
+      "id": 6402773614,
+      "number": 85,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/85",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 19.4,
+      "createdAt": "2026-11-15T10:18:13Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 85
+    },
+    {
+      "id": 6402773433,
+      "number": 84,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [$25 USDC Bounty] Live Chain-Feed Drift Catch (53 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/84",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 19.4,
+      "createdAt": "2026-11-15T10:18:12Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 85
+    },
+    {
+      "id": 6641790225,
+      "number": 1,
+      "repoFullName": "hanzoai/vm",
+      "title": "[Intern] MicroVM cold-boot vs checkpoint-restore benchmark & smoke harness",
+      "url": "https://github.com/hanzoai/vm/issues/1",
+      "labels": [
+        "bounty",
+        "intern"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 7.5,
+      "createdAt": "2026-11-27T07:10:43Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 82
+    },
+    {
+      "id": 6750270543,
+      "number": 1,
+      "repoFullName": "oxelmour/airbag",
+      "title": "Spec: Airbag, wick insurance for Solana perp traders (devnet MVP)",
+      "url": "https://github.com/oxelmour/airbag/issues/1",
+      "labels": [
+        "ready-for-agent"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 2.1,
+      "createdAt": "2026-12-02T16:59:43Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 81
+    },
+    {
+      "id": 6795324551,
+      "number": 6210,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6210",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-04T15:25:08Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6785875296,
+      "number": 491,
+      "repoFullName": "jarvismorphe/jarvis-patches",
+      "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
+      "labels": [
+        "request-feed",
+        "bounty",
+        "ai-patch-ran",
+        "ai-patch"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 0.6,
+      "createdAt": "2026-12-04T05:59:02Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6763473659,
+      "number": 2,
+      "repoFullName": "ejspeed-cmd/crash-bot",
+      "title": "Evaluate a crash-game strategy with reproducible zero-stake testing",
+      "url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
+      "labels": [
+        "enhancement",
+        "bets",
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 1.5,
+      "createdAt": "2026-12-03T07:46:37Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6586009603,
+      "number": 18,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: Ops Control HQ — existing Base USDC API catalog",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/18",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 10.2,
+      "createdAt": "2026-11-24T16:02:20Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 76
     },
     {
       "id": 6388280338,
@@ -237,7 +430,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 20,
+      "ageDays": 20.4,
       "createdAt": "2026-11-14T09:43:16Z",
       "reward": null,
       "isHoneypot": false,
@@ -257,7 +450,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 417.9,
+      "ageDays": 418.4,
       "createdAt": "2025-10-12T10:41:15Z",
       "reward": {
         "raw": "$600",
@@ -270,22 +463,60 @@
       "winnabilityScore": 69
     },
     {
-      "id": 2339860919,
-      "number": 81,
-      "repoFullName": "zigzagdev/FrontLaravel",
-      "title": "axios-1.5.0.tgz: 42 vulnerabilities (highest severity is: 9.3)",
-      "url": "https://github.com/zigzagdev/FrontLaravel/issues/81",
-      "labels": [
-        "Mend: dependency security vulnerability"
-      ],
-      "comments": 1,
+      "id": 5458955395,
+      "number": 1,
+      "repoFullName": "Nish916/revenue-command-runner",
+      "title": "Cloud Revenue Command Dashboard",
+      "url": "https://github.com/Nish916/revenue-command-runner/issues/1",
+      "labels": [],
+      "comments": 3,
       "hasAssignee": false,
-      "ageDays": 910,
-      "createdAt": "2024-06-07T08:11:09Z",
+      "ageDays": 80.5,
+      "createdAt": "2026-09-15T07:29:21Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 51
+      "winnabilityScore": 58
+    },
+    {
+      "id": 6440507785,
+      "number": 1895,
+      "repoFullName": "OphirPay/OphirPay",
+      "title": "feat(ui): add search and memo filter in ScheduledPaymentsList",
+      "url": "https://github.com/OphirPay/OphirPay/issues/1895",
+      "labels": [
+        "good first issue",
+        "frontend",
+        "bounty",
+        "difficulty: easy"
+      ],
+      "comments": 9,
+      "hasAssignee": false,
+      "ageDays": 17.5,
+      "createdAt": "2026-11-17T08:27:22Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 50
+    },
+    {
+      "id": 408745248,
+      "number": 13,
+      "repoFullName": "stashapp/stash",
+      "title": "Scene upload from UI",
+      "url": "https://github.com/stashapp/stash/issues/13",
+      "labels": [
+        "bounty",
+        "feature request"
+      ],
+      "comments": 9,
+      "hasAssignee": false,
+      "ageDays": 2853.3,
+      "createdAt": "2019-02-11T11:48:28Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 33
     }
   ]
 }
