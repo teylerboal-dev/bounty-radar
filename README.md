@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-04T20:00:14.763Z` · Scanned **45** issues, blocked **7** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-05T04:59:00.937Z` · Scanned **46** issues, blocked **1** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 93 | **$25** | `alfrexo95/bounty-bot` | [#87 🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc](https://github.com/alfrexo95/bounty-bot/issues/87) | 1 |
-| 93 | Unpriced | `Rohank143/BountyScout` | [#169 🎯 Bounty Alert: 15 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/169) | 0 |
-| 92 | **0.75 USDC** | `neilkpatel/whatagentsbuy` | [#21 Seller submission: NovaCraft Studio research kit on Subnano](https://github.com/neilkpatel/whatagentsbuy/issues/21) | 1 |
-| 89 | **$420** | `theselfish/SlopStation13` | [#40 [BOUNTY][$420][ADD] P. Diddy Lube](https://github.com/theselfish/SlopStation13/issues/40) | 3 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6211 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6211) | 2 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6212 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6212) | 2 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#525 KWGT Kustom Widget Pro Key (org.kustom.widget.pro)](https://github.com/jarvismorphe/jarvis-patches/issues/525) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#551 Geometry Dash (com.robtopx.geometryjump)](https://github.com/jarvismorphe/jarvis-patches/issues/551) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#570 Balatro (com.playstack.balatro.android)](https://github.com/jarvismorphe/jarvis-patches/issues/570) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#147 My OldBoy! - GBC Emulator (com.fastemulator.gbc)](https://github.com/jarvismorphe/jarvis-patches/issues/147) | 1 |
+| 100 | **$500** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 1 |
+| 100 | **$0.04** | `PhanKhoa95/oss-bot-trap-benchmark` | [#127 [Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-US](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127) | 1 |
+| 100 | **$0.035** | `PhanKhoa95/oss-bot-trap-benchmark` | [#128 [Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRe](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128) | 1 |
+| 97 | **0.00096 SOL** | `paraloom-labs/paraloom-core` | [#1778 [BOUNTY] Medium: Reconciler resumes a stranded token-input swap as a dust SOL ](https://github.com/paraloom-labs/paraloom-core/issues/1778) | 1 |
+| 95 | **$0.05** | `PhanKhoa95/oss-bot-trap-benchmark` | [#131 [Wave 12] security(rbac): enforce server-side admin check and tenant isolation](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131) | 4 |
+| 95 | **$0.045** | `PhanKhoa95/oss-bot-trap-benchmark` | [#130 [Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative s](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130) | 4 |
+| 95 | **$0.035** | `PhanKhoa95/oss-bot-trap-benchmark` | [#129 [Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/l](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129) | 4 |
+| 93 | Unpriced | `AI-WorkDeck/aiworkdeck` | [#1935 Bounty (¥2,000): Zotero / BibTeX Reference Connector Plugin](https://github.com/AI-WorkDeck/aiworkdeck/issues/1935) | 0 |
+| 87 | Unpriced | `AI-WorkDeck/aiworkdeck` | [#1938 Bounty (¥1,500): MCP Client Integration Guides & Smoke Tests (Windsurf, Zed, C](https://github.com/AI-WorkDeck/aiworkdeck/issues/1938) | 2 |
+| 87 | Unpriced | `AI-WorkDeck/aiworkdeck` | [#1939 Bounty (¥1,500): Multilingual Contract Review Skill Corpus (JA / DE / FR)](https://github.com/AI-WorkDeck/aiworkdeck/issues/1939) | 2 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
