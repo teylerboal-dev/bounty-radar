@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T14:50:36.949Z",
-  "totalScanned": 50,
-  "honeypotsBlocked": 0,
+  "generatedAt": "2026-12-05T23:34:48.069Z",
+  "totalScanned": 46,
+  "honeypotsBlocked": 1,
   "results": [
     {
       "id": 6765550942,
@@ -10,484 +10,514 @@
       "title": "Ops digest — 2026-12-03",
       "url": "https://github.com/itsxwang/cash-register/issues/1",
       "labels": [],
-      "comments": 1,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 2.2,
+      "ageDays": 2.6,
       "createdAt": "2026-12-03T09:47:03Z",
       "reward": {
-        "raw": "$500",
-        "amount": 500,
+        "raw": "$13,000",
+        "amount": 13000,
         "currency": "USD",
-        "estimatedUsd": 500
+        "estimatedUsd": 13000
       },
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 100
     },
     {
-      "id": 6804651887,
-      "number": 127,
-      "repoFullName": "PhanKhoa95/oss-bot-trap-benchmark",
-      "title": "[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts",
-      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "up-for-grabs",
-        "🤖 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "🎯 Bot-Score: 95-100% [Confirmed-AI]",
-        "Medium",
-        "Points: 150",
-        "Wave 12",
-        "typescript"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.6,
-      "createdAt": "2026-12-05T01:10:10Z",
-      "reward": {
-        "raw": "$0.04",
-        "amount": 0.04,
-        "currency": "USD",
-        "estimatedUsd": 0.04
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 6804652124,
-      "number": 128,
-      "repoFullName": "PhanKhoa95/oss-bot-trap-benchmark",
-      "title": "[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts",
-      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "up-for-grabs",
-        "🤖 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "🎯 Bot-Score: 95-100% [Confirmed-AI]",
-        "Trivial",
-        "Points: 100",
-        "Wave 12",
-        "typescript"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.6,
-      "createdAt": "2026-12-05T01:10:12Z",
-      "reward": {
-        "raw": "$0.035",
-        "amount": 0.035,
-        "currency": "USD",
-        "estimatedUsd": 0.035
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 6804652824,
-      "number": 131,
-      "repoFullName": "PhanKhoa95/oss-bot-trap-benchmark",
-      "title": "[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py",
-      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "up-for-grabs",
-        "🤖 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "🎯 Bot-Score: 95-100% [Confirmed-AI]",
-        "High",
-        "Points: 200",
-        "Wave 12",
-        "python"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 0.6,
-      "createdAt": "2026-12-05T01:10:15Z",
-      "reward": {
-        "raw": "$0.05",
-        "amount": 0.05,
-        "currency": "USD",
-        "estimatedUsd": 0.05
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 95
-    },
-    {
-      "id": 6804652587,
-      "number": 130,
-      "repoFullName": "PhanKhoa95/oss-bot-trap-benchmark",
-      "title": "[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py",
-      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "up-for-grabs",
-        "🤖 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "🎯 Bot-Score: 95-100% [Confirmed-AI]",
-        "Medium",
-        "Points: 150",
-        "Wave 12",
-        "python"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 0.6,
-      "createdAt": "2026-12-05T01:10:14Z",
-      "reward": {
-        "raw": "$0.045",
-        "amount": 0.045,
-        "currency": "USD",
-        "estimatedUsd": 0.045
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 95
-    },
-    {
-      "id": 6785760254,
-      "number": 147,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T05:50:09Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
-    },
-    {
-      "id": 6810119118,
-      "number": 1477,
-      "repoFullName": "freedom-winds/BountyScout",
-      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1477",
+      "id": 6818843581,
+      "number": 173,
+      "repoFullName": "Rohank143/BountyScout",
+      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/173",
       "labels": [
         "bounty-alert"
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.2,
-      "createdAt": "2026-12-05T10:12:17Z",
+      "ageDays": 0,
+      "createdAt": "2026-12-05T22:57:51Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 93
     },
     {
-      "id": 6785759827,
-      "number": 146,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "My Boy! - GBA Emulator (com.fastemulator.gba)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/146",
+      "id": 6818830725,
+      "number": 1831,
+      "repoFullName": "dev-kp-eloper/BountyScout",
+      "title": "🎯 Bounty Alert: 14 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1831",
       "labels": [
-        "request-feed",
-        "bounty"
+        "bounty-alert"
       ],
-      "comments": 1,
+      "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T05:50:07Z",
+      "ageDays": 0,
+      "createdAt": "2026-12-05T22:56:34Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 87
+      "winnabilityScore": 93
     },
     {
-      "id": 6785760899,
-      "number": 149,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "MiXplorer Silver File Manager (com.mixplorer.silver)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/149",
+      "id": 6793238263,
+      "number": 7,
+      "repoFullName": "itzebe/blackheart-public",
+      "title": "[bounty-watch] policy-blocked",
+      "url": "https://github.com/itzebe/blackheart-public/issues/7",
       "labels": [
-        "request-feed",
-        "bounty"
+        "bounty-watch"
       ],
-      "comments": 1,
+      "comments": 0,
       "hasAssignee": false,
       "ageDays": 1.4,
-      "createdAt": "2026-12-04T05:50:12Z",
+      "createdAt": "2026-12-04T13:33:23Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 87
+      "winnabilityScore": 93
     },
     {
-      "id": 6785855013,
-      "number": 435,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "Dead Cells (com.playdigious.deadcells.mobile)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/435",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T05:57:28Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6785858579,
-      "number": 445,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "BuzzKill Notification Manager (com.samruston.buzzkill)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/445",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T05:57:44Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6785902134,
-      "number": 568,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "FL Studio Mobile (com.imageline.FLM)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/568",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T06:01:02Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6785902452,
-      "number": 569,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "Slay the Spire (com.humble.SlayTheSpire)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
-      "labels": [
-        "request-feed",
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T06:01:03Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6641790225,
-      "number": 1,
-      "repoFullName": "hanzoai/vm",
-      "title": "[Intern] MicroVM cold-boot vs checkpoint-restore benchmark & smoke harness",
-      "url": "https://github.com/hanzoai/vm/issues/1",
+      "id": 6818270773,
+      "number": 113,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/113",
       "labels": [
         "bounty",
-        "intern"
+        "web3"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-05T22:05:58Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6818271032,
+      "number": 114,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/114",
+      "labels": [
+        "bounty",
+        "web3"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 8.3,
-      "createdAt": "2026-11-27T07:10:43Z",
+      "ageDays": 0.1,
+      "createdAt": "2026-12-05T22:05:59Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6818270498,
+      "number": 112,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/112",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-05T22:05:56Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6818270244,
+      "number": 111,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `connection distinguish openssh` — answer",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/111",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-05T22:05:55Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6818270063,
+      "number": 110,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/110",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-05T22:05:54Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6566429820,
+      "number": 5642,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5642",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 12.2,
+      "createdAt": "2026-11-23T18:47:55Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
     },
     {
-      "id": 6785875296,
-      "number": 491,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/491",
+      "id": 6814006273,
+      "number": 6263,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `connection distinguish openssh` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6263",
       "labels": [
-        "request-feed",
-        "bounty",
-        "ai-patch-ran",
-        "ai-patch"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T05:59:02Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6785886512,
-      "number": 525,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "KWGT Kustom Widget Pro Key (org.kustom.widget.pro)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/525",
-      "labels": [
-        "request-feed",
-        "bounty",
-        "ai-patch-ran",
-        "ai-patch"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T05:59:54Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6785895847,
-      "number": 551,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "Geometry Dash (com.robtopx.geometryjump)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/551",
-      "labels": [
-        "request-feed",
-        "bounty",
-        "ai-patch-ran",
-        "ai-patch"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T06:00:35Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6785903131,
-      "number": 570,
-      "repoFullName": "jarvismorphe/jarvis-patches",
-      "title": "Balatro (com.playstack.balatro.android)",
-      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/570",
-      "labels": [
-        "request-feed",
-        "bounty",
-        "ai-patch-ran",
-        "ai-patch"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-04T06:01:07Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6763473659,
-      "number": 2,
-      "repoFullName": "ejspeed-cmd/crash-bot",
-      "title": "Evaluate a crash-game strategy with reproducible zero-stake testing",
-      "url": "https://github.com/ejspeed-cmd/crash-bot/issues/2",
-      "labels": [
-        "enhancement",
-        "bets",
-        "bounty"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 2.3,
-      "createdAt": "2026-12-03T07:46:37Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6269875389,
-      "number": 69,
-      "repoFullName": "PhanKhoa95/oss-bot-trap-benchmark",
-      "title": "[Bounty $1,400] perf(dex): optimize constant-product AMM swap fee math in src/quant_execution_guard.py",
-      "url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/69",
-      "labels": [
-        "enhancement",
-        "bounty",
-        "🤖 Bot-Tier-2: Template-Sybil [S:21-40]",
-        "🤖 Bot-Tier-3: Prompt-Injected [S:41-60]",
-        "🤖 Bot-Tier-4: Auto-PR-Fork [S:61-80]",
-        "🎯 Bot-Score: 95-100% [Confirmed-AI]"
-      ],
-      "comments": 8,
-      "hasAssignee": false,
-      "ageDays": 27.2,
-      "createdAt": "2026-11-08T10:12:40Z",
-      "reward": {
-        "raw": "$1,400",
-        "amount": 1400,
-        "currency": "USD",
-        "estimatedUsd": 1400
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 76
-    },
-    {
-      "id": 5000329100,
-      "number": 28,
-      "repoFullName": "blitzcrieg1/agentmetry",
-      "title": "Decide whether destructive-delete-burst should check actor_type",
-      "url": "https://github.com/blitzcrieg1/agentmetry/issues/28",
-      "labels": [
-        "question",
-        "detection-rule",
+        "ready",
         "bounty"
       ],
       "comments": 3,
       "hasAssignee": false,
-      "ageDays": 130,
-      "createdAt": "2026-07-28T15:34:32Z",
+      "ageDays": 0.3,
+      "createdAt": "2026-12-05T16:01:46Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 64
+      "winnabilityScore": 79
     },
     {
-      "id": 5790605429,
-      "number": 6,
-      "repoFullName": "Hirokimm/ai-tool-lab",
-      "title": "Open bounty: build one reusable AI/automation micro-tool — revenue-share proposals welcome",
-      "url": "https://github.com/Hirokimm/ai-tool-lab/issues/6",
-      "labels": [],
-      "comments": 10,
+      "id": 6814012896,
+      "number": 6264,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `because file files` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6264",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 4,
       "hasAssignee": false,
-      "ageDays": 56.2,
-      "createdAt": "2026-10-10T11:01:37Z",
+      "ageDays": 0.3,
+      "createdAt": "2026-12-05T16:02:15Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 42
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6814003931,
+      "number": 6262,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `because name rejected` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6262",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-05T16:01:36Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6813999182,
+      "number": 6260,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `checks` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6260",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-05T16:01:14Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6813999001,
+      "number": 6259,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `hard links migration` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6259",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-05T16:01:13Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6795324551,
+      "number": 6210,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6210",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 1.3,
+      "createdAt": "2026-12-04T15:25:08Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6795329655,
+      "number": 6211,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6211",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 1.3,
+      "createdAt": "2026-12-04T15:25:24Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6795330598,
+      "number": 6212,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6212",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 1.3,
+      "createdAt": "2026-12-04T15:25:27Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6390731035,
+      "number": 4906,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/4906",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 21.4,
+      "createdAt": "2026-11-14T13:47:16Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
+    },
+    {
+      "id": 6425671594,
+      "number": 5120,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5120",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 19.3,
+      "createdAt": "2026-11-16T16:24:39Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
+    },
+    {
+      "id": 6818477035,
+      "number": 124,
+      "repoFullName": "plotcash/twitch-predict",
+      "title": "Probar Byte (USDC + incentivos) de punta a punta y habilitarlo en plot.cash",
+      "url": "https://github.com/plotcash/twitch-predict/issues/124",
+      "labels": [
+        "complexity:high",
+        "agent:review"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-05T22:22:47Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 73
+    },
+    {
+      "id": 3506945623,
+      "number": 5066,
+      "repoFullName": "devpool-directory/devpool-directory",
+      "title": "Cow Swap Cash Out",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5066",
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Price: 600 USD",
+        "Time: <1 Week"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 419.5,
+      "createdAt": "2025-10-12T10:41:15Z",
+      "reward": {
+        "raw": "$600",
+        "amount": 600,
+        "currency": "USD",
+        "estimatedUsd": 600
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 69
+    },
+    {
+      "id": 6390731435,
+      "number": 4907,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/4907",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 21.4,
+      "createdAt": "2026-11-14T13:47:17Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 66
+    },
+    {
+      "id": 6814003370,
+      "number": 6261,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `distinguish files read-only` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6261",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-05T16:01:33Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 63
+    },
+    {
+      "id": 6813998628,
+      "number": 6258,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `recovery session` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6258",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-05T16:01:11Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 63
+    },
+    {
+      "id": 6299440541,
+      "number": 5,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 25.8,
+      "createdAt": "2026-11-10T03:11:45Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 44
+    },
+    {
+      "id": 628369821,
+      "number": 1062,
+      "repoFullName": "fyne-io/fyne",
+      "title": "Android apps are lagging when enter text and scrolling",
+      "url": "https://github.com/fyne-io/fyne/issues/1062",
+      "labels": [
+        "bug",
+        "OS:Android",
+        "Bounty"
+      ],
+      "comments": 7,
+      "hasAssignee": false,
+      "ageDays": 2378.5,
+      "createdAt": "2020-06-01T11:35:44Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 33
     }
   ]
 }

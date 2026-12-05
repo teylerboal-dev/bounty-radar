@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-05T14:50:36.949Z` · Scanned **50** issues, blocked **0** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-05T23:34:48.069Z` · Scanned **46** issues, blocked **1** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$500** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 1 |
-| 100 | **$0.04** | `PhanKhoa95/oss-bot-trap-benchmark` | [#127 [Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-US](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127) | 1 |
-| 100 | **$0.035** | `PhanKhoa95/oss-bot-trap-benchmark` | [#128 [Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRe](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128) | 1 |
-| 95 | **$0.05** | `PhanKhoa95/oss-bot-trap-benchmark` | [#131 [Wave 12] security(rbac): enforce server-side admin check and tenant isolation](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131) | 5 |
-| 95 | **$0.045** | `PhanKhoa95/oss-bot-trap-benchmark` | [#130 [Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative s](https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130) | 5 |
-| 93 | Unpriced | `jarvismorphe/jarvis-patches` | [#147 My OldBoy! - GBC Emulator (com.fastemulator.gbc)](https://github.com/jarvismorphe/jarvis-patches/issues/147) | 0 |
-| 93 | Unpriced | `freedom-winds/BountyScout` | [#1477 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1477) | 0 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#146 My Boy! - GBA Emulator (com.fastemulator.gba)](https://github.com/jarvismorphe/jarvis-patches/issues/146) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#149 MiXplorer Silver File Manager (com.mixplorer.silver)](https://github.com/jarvismorphe/jarvis-patches/issues/149) | 1 |
-| 87 | Unpriced | `jarvismorphe/jarvis-patches` | [#435 Dead Cells (com.playdigious.deadcells.mobile)](https://github.com/jarvismorphe/jarvis-patches/issues/435) | 1 |
+| 100 | **$13,000** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 2 |
+| 93 | Unpriced | `Rohank143/BountyScout` | [#173 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/173) | 0 |
+| 93 | Unpriced | `dev-kp-eloper/BountyScout` | [#1831 🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1831) | 0 |
+| 93 | Unpriced | `itzebe/blackheart-public` | [#7 [bounty-watch] policy-blocked](https://github.com/itzebe/blackheart-public/issues/7) | 0 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#113 🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/113) | 2 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#114 🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) | 1 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#112 🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/112) | 1 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#111 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer](https://github.com/alfrexo95/bounty-bot/issues/111) | 1 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#110 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu](https://github.com/alfrexo95/bounty-bot/issues/110) | 1 |
+| 82 | Unpriced | `Ikalus1988/MisakaNet` | [#5642 [Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5642) | 1 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
