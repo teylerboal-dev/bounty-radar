@@ -1,76 +1,32 @@
 {
-  "generatedAt": "2026-12-06T14:49:51.716Z",
-  "totalScanned": 42,
-  "honeypotsBlocked": 8,
+  "generatedAt": "2026-12-06T23:42:50.908Z",
+  "totalScanned": 49,
+  "honeypotsBlocked": 3,
   "results": [
     {
-      "id": 6826407489,
-      "number": 1683,
-      "repoFullName": "eliza-research/thenetwork",
-      "title": "[Foundation] Resolve marketingPolicy.md vs antifraud.ts Tier-1 Payout Drift & 4-Tier Anti-Sybil Vesting",
-      "url": "https://github.com/eliza-research/thenetwork/issues/1683",
+      "id": 6744639147,
+      "number": 615,
+      "repoFullName": "auscaster/frantic-board",
+      "title": "Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)",
+      "url": "https://github.com/auscaster/frantic-board/issues/615",
       "labels": [
-        "enhancement"
+        "bounty",
+        "funded",
+        "delivered"
       ],
-      "comments": 0,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-06T11:48:28Z",
+      "ageDays": 4.5,
+      "createdAt": "2026-12-02T12:24:11Z",
       "reward": {
-        "raw": "$21.25",
-        "amount": 21.25,
+        "raw": "$10",
+        "amount": 10,
         "currency": "USD",
-        "estimatedUsd": 21.25
+        "estimatedUsd": 10
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 6821226181,
-      "number": 3,
-      "repoFullName": "siccfo/sic-escrow",
-      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/3",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 0.5,
-      "createdAt": "2026-12-06T02:54:30Z",
-      "reward": {
-        "raw": "5 USDC",
-        "amount": 5,
-        "currency": "USDC",
-        "estimatedUsd": 5
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 95
-    },
-    {
-      "id": 6821226096,
-      "number": 2,
-      "repoFullName": "siccfo/sic-escrow",
-      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/2",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 0.5,
-      "createdAt": "2026-12-06T02:54:29Z",
-      "reward": {
-        "raw": "5 USDC",
-        "amount": 5,
-        "currency": "USDC",
-        "estimatedUsd": 5
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 95
+      "winnabilityScore": 98
     },
     {
       "id": 6765550942,
@@ -79,107 +35,167 @@
       "title": "Ops digest — 2026-12-03",
       "url": "https://github.com/itsxwang/cash-register/issues/1",
       "labels": [],
-      "comments": 3,
+      "comments": 4,
       "hasAssignee": false,
-      "ageDays": 3.2,
+      "ageDays": 3.6,
       "createdAt": "2026-12-03T09:47:03Z",
       "reward": {
-        "raw": "$13,000",
-        "amount": 13000,
+        "raw": "$500",
+        "amount": 500,
         "currency": "USD",
-        "estimatedUsd": 13000
+        "estimatedUsd": 500
       },
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 94
     },
     {
-      "id": 6818271032,
-      "number": 114,
+      "id": 6833680272,
+      "number": 119,
       "repoFullName": "alfrexo95/bounty-bot",
-      "title": "🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/114",
+      "title": "🪙 [Web3] [Bounty] `association episode-file rescanseries se",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/119",
       "labels": [
         "bounty",
         "web3"
       ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-12-05T22:05:59Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6818270244,
-      "number": 111,
-      "repoFullName": "alfrexo95/bounty-bot",
-      "title": "🪙 [Web3] [Bounty] `connection distinguish openssh` — answer",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/111",
-      "labels": [
-        "bounty",
-        "web3"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-12-05T22:05:55Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6818270498,
-      "number": 112,
-      "repoFullName": "alfrexo95/bounty-bot",
-      "title": "🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/112",
-      "labels": [
-        "bounty",
-        "web3"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-12-05T22:05:56Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6818270773,
-      "number": 113,
-      "repoFullName": "alfrexo95/bounty-bot",
-      "title": "🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/113",
-      "labels": [
-        "bounty",
-        "web3"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-12-05T22:05:58Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6826984904,
-      "number": 127,
-      "repoFullName": "osero-io/kit",
-      "title": "[Security] Swap quote minimumOutput is never validated against the user-requested slippage (details withheld pending private disclosure)",
-      "url": "https://github.com/osero-io/kit/issues/127",
-      "labels": [],
-      "comments": 0,
+      "comments": 1,
       "hasAssignee": false,
       "ageDays": 0.1,
-      "createdAt": "2026-12-06T12:45:29Z",
+      "createdAt": "2026-12-06T22:11:21Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6833680022,
+      "number": 118,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `attributeerror blocks content either` — ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/118",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-06T22:11:20Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6833679778,
+      "number": 117,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `api distinguish qbittorrent web` — answe",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/117",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-06T22:11:19Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6833679498,
+      "number": 116,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `bind lxc media unprivileged` — answer 2 ",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/116",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-06T22:11:17Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6833679213,
+      "number": 115,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [Bounty] `existing migration preflight` — answer 2",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/115",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-06T22:11:16Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6829287561,
+      "number": 6351,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `read-only` — answer 6 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6351",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:04:34Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6829287700,
+      "number": 6352,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `qbittorrent` — answer 6 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6352",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:04:35Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6829289825,
+      "number": 6353,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `manifest paths` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6353",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:04:45Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -194,14 +210,14 @@
       "labels": [
         "enhancement"
       ],
-      "comments": 0,
+      "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.5,
       "createdAt": "2026-12-06T11:48:43Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 87
+      "winnabilityScore": 81
     },
     {
       "id": 6826405797,
@@ -212,9 +228,9 @@
       "labels": [
         "documentation"
       ],
-      "comments": 1,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.5,
       "createdAt": "2026-12-06T11:48:18Z",
       "reward": null,
       "isHoneypot": false,
@@ -222,42 +238,172 @@
       "winnabilityScore": 81
     },
     {
-      "id": 6818270063,
-      "number": 110,
-      "repoFullName": "alfrexo95/bounty-bot",
-      "title": "🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/110",
+      "id": 6829295653,
+      "number": 6366,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `api distinguish qbittorrent web` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6366",
       "labels": [
-        "bounty",
-        "web3"
+        "ready",
+        "bounty"
       ],
-      "comments": 3,
+      "comments": 4,
       "hasAssignee": false,
-      "ageDays": 0.7,
-      "createdAt": "2026-12-05T22:05:54Z",
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:05:15Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 79
     },
     {
-      "id": 6814006273,
-      "number": 6263,
+      "id": 6829295232,
+      "number": 6364,
       "repoFullName": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `connection distinguish openssh` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6263",
+      "title": "[Bounty] `association episode-file rescanseries seriesid` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6364",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:05:13Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6829295376,
+      "number": 6365,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `attributeerror blocks content either` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6365",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:05:14Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6829295092,
+      "number": 6363,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `monitoring series sonarr` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6363",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:05:12Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6829294775,
+      "number": 6362,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `catalog path scanning` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6362",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:05:11Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6829291588,
+      "number": 6361,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `exit powershell windows` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6361",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:04:55Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6829290814,
+      "number": 6360,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `check distinguish file` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6360",
       "labels": [
         "ready",
         "bounty"
       ],
       "comments": 3,
       "hasAssignee": false,
-      "ageDays": 1,
-      "createdAt": "2026-12-05T16:01:46Z",
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:04:51Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 79
+    },
+    {
+      "id": 6814003931,
+      "number": 6262,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `because name rejected` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6262",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 1.3,
+      "createdAt": "2026-12-05T16:01:36Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6388280338,
+      "number": 8,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 22.6,
+      "createdAt": "2026-11-14T09:43:16Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
     },
     {
       "id": 6826406247,
@@ -268,9 +414,9 @@
       "labels": [
         "documentation"
       ],
-      "comments": 3,
+      "comments": 4,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.5,
       "createdAt": "2026-12-06T11:48:20Z",
       "reward": null,
       "isHoneypot": false,
@@ -278,83 +424,83 @@
       "winnabilityScore": 73
     },
     {
-      "id": 6531948638,
-      "number": 228,
-      "repoFullName": "1337isnot1337/solved-conjectures",
-      "title": "Cash-bounty research: Erdős151 clique-transversal conjecture",
-      "url": "https://github.com/1337isnot1337/solved-conjectures/issues/228",
-      "labels": [],
-      "comments": 6,
+      "id": 3506945623,
+      "number": 5066,
+      "repoFullName": "devpool-directory/devpool-directory",
+      "title": "Cow Swap Cash Out",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5066",
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Price: 600 USD",
+        "Time: <1 Week"
+      ],
+      "comments": 4,
       "hasAssignee": false,
-      "ageDays": 14.9,
-      "createdAt": "2026-11-21T17:14:21Z",
+      "ageDays": 420.5,
+      "createdAt": "2025-10-12T10:41:15Z",
       "reward": {
-        "raw": "$1,676",
-        "amount": 1676,
+        "raw": "$600",
+        "amount": 600,
         "currency": "USD",
-        "estimatedUsd": 1676
+        "estimatedUsd": 600
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 70
+      "winnabilityScore": 69
     },
     {
-      "id": 6539087837,
-      "number": 1096,
-      "repoFullName": "loftwah/app-composer",
-      "title": "[P1 COMMUNITY CREATION] Existing communities → creator bounties, tips and recognition; Fungi/Oyster × $SHIIT example",
-      "url": "https://github.com/loftwah/app-composer/issues/1096",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 14.4,
-      "createdAt": "2026-11-22T05:58:58Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
-    },
-    {
-      "id": 2822466392,
-      "number": 109,
-      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Genital size completion/respriting $100+",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/109",
+      "id": 6829295944,
+      "number": 6368,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `bind lxc media unprivileged` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6368",
       "labels": [
+        "ready",
         "bounty"
       ],
-      "comments": 7,
+      "comments": 6,
       "hasAssignee": false,
-      "ageDays": 674.4,
-      "createdAt": "2025-01-31T05:15:52Z",
-      "reward": {
-        "raw": "$100",
-        "amount": 100,
-        "currency": "USD",
-        "estimatedUsd": 100
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 56
-    },
-    {
-      "id": 6284723684,
-      "number": 1,
-      "repoFullName": "blackcode-ch/tmx-go-public",
-      "title": "[Bounty: USD 80] Fix the Windows recorded-host stop race",
-      "url": "https://github.com/blackcode-ch/tmx-go-public/issues/1",
-      "labels": [
-        "bug",
-        "help wanted"
-      ],
-      "comments": 8,
-      "hasAssignee": false,
-      "ageDays": 27.2,
-      "createdAt": "2026-11-09T10:55:54Z",
+      "ageDays": 0.3,
+      "createdAt": "2026-12-06T16:05:16Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 44
+      "winnabilityScore": 63
+    },
+    {
+      "id": 5458955395,
+      "number": 1,
+      "repoFullName": "Nish916/revenue-command-runner",
+      "title": "Cloud Revenue Command Dashboard",
+      "url": "https://github.com/Nish916/revenue-command-runner/issues/1",
+      "labels": [],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 82.7,
+      "createdAt": "2026-09-15T07:29:21Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 58
+    },
+    {
+      "id": 1969392901,
+      "number": 192,
+      "repoFullName": "stevemk14ebr/PolyHook_2_0",
+      "title": "Implement detour unit tests with emulator",
+      "url": "https://github.com/stevemk14ebr/PolyHook_2_0/issues/192",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 1133,
+      "createdAt": "2023-10-30T23:43:15Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 43
     }
   ]
 }
