@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-05T23:34:48.069Z` · Scanned **46** issues, blocked **1** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-06T04:39:47.547Z` · Scanned **45** issues, blocked **1** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
 | 100 | **$13,000** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 2 |
-| 93 | Unpriced | `Rohank143/BountyScout` | [#173 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/173) | 0 |
-| 93 | Unpriced | `dev-kp-eloper/BountyScout` | [#1831 🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1831) | 0 |
-| 93 | Unpriced | `itzebe/blackheart-public` | [#7 [bounty-watch] policy-blocked](https://github.com/itzebe/blackheart-public/issues/7) | 0 |
+| 95 | **5 USDC** | `siccfo/sic-escrow` | [#2 Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) | 4 |
+| 95 | **5 USDC** | `siccfo/sic-escrow` | [#3 Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) | 5 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#111 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer](https://github.com/alfrexo95/bounty-bot/issues/111) | 2 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#112 🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/112) | 2 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#114 🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) | 2 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#113 🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/113) | 2 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#114 🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) | 1 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#112 🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/112) | 1 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#111 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer](https://github.com/alfrexo95/bounty-bot/issues/111) | 1 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#110 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu](https://github.com/alfrexo95/bounty-bot/issues/110) | 1 |
-| 82 | Unpriced | `Ikalus1988/MisakaNet` | [#5642 [Bounty] Answer the 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5642) | 1 |
+| 81 | Unpriced | `Sketchify-Dev/verity` | [#2 AskBots review: Agents Open for Business (round 2)](https://github.com/Sketchify-Dev/verity/issues/2) | 1 |
+| 80 | **250 USDC** | `osero-io/kit` | [#126 Deposit waiver request — validated High finding in @osero/client ready to subm](https://github.com/osero-io/kit/issues/126) | 6 |
+| 79 | Unpriced | `alfrexo95/bounty-bot` | [#110 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu](https://github.com/alfrexo95/bounty-bot/issues/110) | 3 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
