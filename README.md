@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-06T04:39:47.547Z` · Scanned **45** issues, blocked **1** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-06T14:49:51.716Z` · Scanned **42** issues, blocked **8** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$13,000** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 2 |
-| 95 | **5 USDC** | `siccfo/sic-escrow` | [#2 Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) | 4 |
+| 100 | **$21.25** | `eliza-research/thenetwork` | [#1683 [Foundation] Resolve marketingPolicy.md vs antifraud.ts Tier-1 Payout Drift & ](https://github.com/eliza-research/thenetwork/issues/1683) | 0 |
 | 95 | **5 USDC** | `siccfo/sic-escrow` | [#3 Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) | 5 |
+| 95 | **5 USDC** | `siccfo/sic-escrow` | [#2 Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) | 4 |
+| 94 | **$13,000** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 3 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#114 🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) | 2 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#111 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer](https://github.com/alfrexo95/bounty-bot/issues/111) | 2 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#112 🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/112) | 2 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#114 🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)](https://github.com/alfrexo95/bounty-bot/issues/114) | 2 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#113 🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/113) | 2 |
-| 81 | Unpriced | `Sketchify-Dev/verity` | [#2 AskBots review: Agents Open for Business (round 2)](https://github.com/Sketchify-Dev/verity/issues/2) | 1 |
-| 80 | **250 USDC** | `osero-io/kit` | [#126 Deposit waiver request — validated High finding in @osero/client ready to subm](https://github.com/osero-io/kit/issues/126) | 6 |
-| 79 | Unpriced | `alfrexo95/bounty-bot` | [#110 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu](https://github.com/alfrexo95/bounty-bot/issues/110) | 3 |
+| 87 | Unpriced | `osero-io/kit` | [#127 [Security] Swap quote minimumOutput is never validated against the user-reques](https://github.com/osero-io/kit/issues/127) | 0 |
+| 87 | Unpriced | `eliza-research/thenetwork` | [#1693 [Mid-Term] TOS-Compliant Distributed Compute & Contributor Work-Batch Pool (We](https://github.com/eliza-research/thenetwork/issues/1693) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
