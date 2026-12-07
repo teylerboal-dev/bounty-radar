@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-06T23:42:50.908Z` · Scanned **49** issues, blocked **3** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-07T04:58:15.312Z` · Scanned **43** issues, blocked **4** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
+| 100 | **5 USDC** | `Rohank143/BountyScout` | [#177 🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/177) | 0 |
+| 100 | **5 USDC** | `dev-kp-eloper/BountyScout` | [#1835 🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1835) | 0 |
 | 98 | **$10** | `auscaster/frantic-board` | [#615 Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-](https://github.com/auscaster/frantic-board/issues/615) | 2 |
-| 94 | **$500** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 4 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#119 🪙 [Web3] [Bounty] `association episode-file rescanseries se](https://github.com/alfrexo95/bounty-bot/issues/119) | 1 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#118 🪙 [Web3] [Bounty] `attributeerror blocks content either` — ](https://github.com/alfrexo95/bounty-bot/issues/118) | 1 |
+| 94 | **$500** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 5 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#119 🪙 [Web3] [Bounty] `association episode-file rescanseries se](https://github.com/alfrexo95/bounty-bot/issues/119) | 2 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#118 🪙 [Web3] [Bounty] `attributeerror blocks content either` — ](https://github.com/alfrexo95/bounty-bot/issues/118) | 2 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#115 🪙 [Web3] [Bounty] `existing migration preflight` — answer 2](https://github.com/alfrexo95/bounty-bot/issues/115) | 2 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#117 🪙 [Web3] [Bounty] `api distinguish qbittorrent web` — answe](https://github.com/alfrexo95/bounty-bot/issues/117) | 1 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#116 🪙 [Web3] [Bounty] `bind lxc media unprivileged` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/116) | 1 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#115 🪙 [Web3] [Bounty] `existing migration preflight` — answer 2](https://github.com/alfrexo95/bounty-bot/issues/115) | 1 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6351 [Bounty] `read-only` — answer 6 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6351) | 2 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6352 [Bounty] `qbittorrent` — answer 6 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6352) | 2 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6353 [Bounty] `manifest paths` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6353) | 2 |
+| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6366 [Bounty] `api distinguish qbittorrent web` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6366) | 4 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
