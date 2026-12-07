@@ -27,20 +27,19 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-07T04:58:15.312Z` · Scanned **43** issues, blocked **4** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-07T17:45:56.054Z` · Scanned **40** issues, blocked **3** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **5 USDC** | `Rohank143/BountyScout` | [#177 🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/177) | 0 |
-| 100 | **5 USDC** | `dev-kp-eloper/BountyScout` | [#1835 🎯 Bounty Alert: 14 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1835) | 0 |
-| 98 | **$10** | `auscaster/frantic-board` | [#615 Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-](https://github.com/auscaster/frantic-board/issues/615) | 2 |
 | 94 | **$500** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 5 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#119 🪙 [Web3] [Bounty] `association episode-file rescanseries se](https://github.com/alfrexo95/bounty-bot/issues/119) | 2 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#118 🪙 [Web3] [Bounty] `attributeerror blocks content either` — ](https://github.com/alfrexo95/bounty-bot/issues/118) | 2 |
 | 87 | Unpriced | `alfrexo95/bounty-bot` | [#115 🪙 [Web3] [Bounty] `existing migration preflight` — answer 2](https://github.com/alfrexo95/bounty-bot/issues/115) | 2 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#117 🪙 [Web3] [Bounty] `api distinguish qbittorrent web` — answe](https://github.com/alfrexo95/bounty-bot/issues/117) | 1 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#116 🪙 [Web3] [Bounty] `bind lxc media unprivileged` — answer 2 ](https://github.com/alfrexo95/bounty-bot/issues/116) | 1 |
-| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6366 [Bounty] `api distinguish qbittorrent web` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6366) | 4 |
+| 79 | **5 USDC** | `siccfo/sic-escrow` | [#1 Bounty 1 of 3 (task 2): Contract review - 5 USDC](https://github.com/siccfo/sic-escrow/issues/1) | 9 |
+| 79 | **5 USDC** | `siccfo/sic-escrow` | [#2 Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) | 9 |
+| 79 | **5 USDC** | `siccfo/sic-escrow` | [#3 Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) | 9 |
+| 74 | Unpriced | `hanzoai/flow` | [#51 [Intern] Clean local boot & 3 starter agentic workflow templates (RAG, Router,](https://github.com/hanzoai/flow/issues/51) | 3 |
+| 74 | Unpriced | `ilhamraduanbis-source/toyol-digital` | [#8 Toyol Mission Engine — persistent mission queue and heartbeat](https://github.com/ilhamraduanbis-source/toyol-digital/issues/8) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
