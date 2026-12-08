@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-08T05:52:13.625Z` · Scanned **48** issues, blocked **5** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-08T17:22:33.919Z` · Scanned **47** issues, blocked **4** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$200** | `Dhortune67/transact-contracts` | [#3 Critical: withdrawDispute resets deliveredAt — client raise/withdraw loop defe](https://github.com/Dhortune67/transact-contracts/issues/3) | 0 |
 | 94 | **$500** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 5 |
-| 92 | **$750** | `alfrexo95/bounty-bot` | [#76 💰 Bounty Seguro ($750): 💰 Bounty Seguro ($750): [Bounty] 💰 Bounty Seguro ](https://github.com/alfrexo95/bounty-bot/issues/76) | 3 |
-| 92 | **$750** | `alfrexo95/bounty-bot` | [#75 💰 Bounty Seguro ($750): [Bounty] 💰 Bounty Seguro ($750): [Bounty] 💰 Bount](https://github.com/alfrexo95/bounty-bot/issues/75) | 3 |
-| 92 | **$750** | `alfrexo95/bounty-bot` | [#69 💰 Bounty Seguro ($750): [Bounty] 💰 Bounty Seguro ($750): [Bounty] [Bounty](https://github.com/alfrexo95/bounty-bot/issues/69) | 3 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6443 [Bounty] `mcp parse response unable` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6443) | 2 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6441 [Bounty] `torrent` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6441) | 1 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6440 [Bounty] `file library torrent` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6440) | 1 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6439 [Bounty] `force qbittorrent` — answer 5 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6439) | 1 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6438 [Bounty] `failure specific` — answer 9 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6438) | 1 |
+| 87 | Unpriced | `hanzoai/research` | [#5 Community bounty: Active inference and epistemic planning benchmark](https://github.com/hanzoai/research/issues/5) | 2 |
+| 87 | Unpriced | `hanzoai/benchmarks` | [#8 Research evidence conformance: native SDK capture, reproducible model benchmar](https://github.com/hanzoai/benchmarks/issues/8) | 2 |
+| 87 | Unpriced | `hanzoai/research` | [#4 Community bounty: Action-conditioned latent world model benchmark](https://github.com/hanzoai/research/issues/4) | 1 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#121 🪙 [Web3] [Bounty] `hard media migration` — answer 2 linked ](https://github.com/alfrexo95/bounty-bot/issues/121) | 1 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#120 🪙 [Web3] [Bounty] `dry files rsync run` — answer 2 linked q](https://github.com/alfrexo95/bounty-bot/issues/120) | 1 |
+| 87 | Unpriced | `hanzoai/research` | [#6 Community bounty: Persistent local belief graphs and multimodal event evaluati](https://github.com/hanzoai/research/issues/6) | 2 |
+| 79 | Unpriced | `hanzoai/research` | [#7 Community bounty: Continual learning and test-time adaptation evaluation](https://github.com/hanzoai/research/issues/7) | 4 |
+| 79 | Unpriced | `hanzoai/research` | [#9 Community bounty: World-model and continual-learning literature review](https://github.com/hanzoai/research/issues/9) | 3 |
+| 79 | Unpriced | `janzeerOrg/janzeer-docs` | [#1 [50 JNZ] Translate the user guide into your language](https://github.com/janzeerOrg/janzeer-docs/issues/1) | 4 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
