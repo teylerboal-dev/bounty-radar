@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-09T02:59:23.907Z` · Scanned **48** issues, blocked **5** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-09T19:35:18.834Z` · Scanned **44** issues, blocked **5** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **4.176569 USDC** | `rush2347-gif/agent-webhook-inbox` | [#2 SUPERVISOR: office status](https://github.com/rush2347-gif/agent-webhook-inbox/issues/2) | 0 |
-| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#8 [loaders] Hide templates from listings](https://github.com/dmarzzz/bounty-tmplpath/issues/8) | 1 |
-| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#6 [loaders] Transform names before lookup](https://github.com/dmarzzz/bounty-tmplpath/issues/6) | 2 |
-| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#5 [loaders] Remember where a template was found](https://github.com/dmarzzz/bounty-tmplpath/issues/5) | 2 |
-| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#4 [loaders] Search path priority](https://github.com/dmarzzz/bounty-tmplpath/issues/4) | 2 |
-| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#3 [loaders] Validate template names](https://github.com/dmarzzz/bounty-tmplpath/issues/3) | 2 |
-| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#1 [loaders] Fallback search paths](https://github.com/dmarzzz/bounty-tmplpath/issues/1) | 2 |
-| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#2 [loaders] Normalize template names](https://github.com/dmarzzz/bounty-tmplpath/issues/2) | 2 |
-| 87 | Unpriced | `decentralpark1/bounty-tmplseek` | [#8 [loaders] Hide templates from listings](https://github.com/decentralpark1/bounty-tmplseek/issues/8) | 2 |
-| 87 | Unpriced | `decentralpark1/bounty-tmplseek` | [#7 [loaders] Expand `~` and environment variables in search paths](https://github.com/decentralpark1/bounty-tmplseek/issues/7) | 2 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6539 [Bounty] `mount volume` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6539) | 1 |
+| 83 | **$25** | `Vikingr2023/awesome-agent-bounties` | [#265 [weilixiong/TentOfTrials] [$25 BOUNTY] [Python] Add independent log parser fix](https://github.com/Vikingr2023/awesome-agent-bounties/issues/265) | 4 |
+| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6542 [Bounty] `offline operator qbittorrent` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6542) | 3 |
+| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6541 [Bounty] `already files partial` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6541) | 4 |
+| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6540 [Bounty] `assistant home` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6540) | 5 |
+| 79 | Unpriced | `janzeerOrg/janzeer-sdk-python` | [#13 [100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display](https://github.com/janzeerOrg/janzeer-sdk-python/issues/13) | 5 |
+| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6538 [Bounty] `rejected schema` — answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6538) | 3 |
+| 78 | **$500** | `vedanshio/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/vedanshio/cash-register/issues/1) | 7 |
+| 76 | **2 USDC** | `RunTimeAdmin/Sigvara` | [#86 Escrow-payment example for testing payer attribution](https://github.com/RunTimeAdmin/Sigvara/issues/86) | 3 |
+| 66 | Unpriced | `Ikalus1988/MisakaNet` | [#4494 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/4494) | 3 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
