@@ -1,161 +1,314 @@
 {
-  "generatedAt": "2026-12-08T17:22:33.919Z",
-  "totalScanned": 47,
-  "honeypotsBlocked": 4,
+  "generatedAt": "2026-12-09T02:59:23.907Z",
+  "totalScanned": 48,
+  "honeypotsBlocked": 5,
   "results": [
     {
-      "id": 6765550942,
-      "number": 1,
-      "repoFullName": "itsxwang/cash-register",
-      "title": "Ops digest — 2026-12-03",
-      "url": "https://github.com/itsxwang/cash-register/issues/1",
+      "id": 6866563142,
+      "number": 2,
+      "repoFullName": "rush2347-gif/agent-webhook-inbox",
+      "title": "SUPERVISOR: office status",
+      "url": "https://github.com/rush2347-gif/agent-webhook-inbox/issues/2",
       "labels": [],
-      "comments": 5,
+      "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.3,
-      "createdAt": "2026-12-03T09:47:03Z",
+      "ageDays": 0.8,
+      "createdAt": "2026-12-08T08:41:26Z",
       "reward": {
-        "raw": "$500",
-        "amount": 500,
-        "currency": "USD",
-        "estimatedUsd": 500
+        "raw": "4.176569 USDC",
+        "amount": 4.176569,
+        "currency": "USDC",
+        "estimatedUsd": 4.18
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 94
+      "winnabilityScore": 100
     },
     {
-      "id": 6866326288,
-      "number": 5,
-      "repoFullName": "hanzoai/research",
-      "title": "Community bounty: Active inference and epistemic planning benchmark",
-      "url": "https://github.com/hanzoai/research/issues/5",
-      "labels": [
-        "help wanted",
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-08T08:27:54Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6866411355,
+      "id": 6881097635,
       "number": 8,
-      "repoFullName": "hanzoai/benchmarks",
-      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
-      "url": "https://github.com/hanzoai/benchmarks/issues/8",
+      "repoFullName": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Hide templates from listings",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/8",
       "labels": [
-        "help wanted",
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-08T08:32:48Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6866325687,
-      "number": 4,
-      "repoFullName": "hanzoai/research",
-      "title": "Community bounty: Action-conditioned latent world model benchmark",
-      "url": "https://github.com/hanzoai/research/issues/4",
-      "labels": [
-        "help wanted",
         "bounty"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-08T08:27:52Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:05:54Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 6863852229,
-      "number": 121,
-      "repoFullName": "alfrexo95/bounty-bot",
-      "title": "🪙 [Web3] [Bounty] `hard media migration` — answer 2 linked ",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/121",
-      "labels": [
-        "bounty",
-        "web3"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.5,
-      "createdAt": "2026-12-08T05:54:55Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6863851966,
-      "number": 120,
-      "repoFullName": "alfrexo95/bounty-bot",
-      "title": "🪙 [Web3] [Bounty] `dry files rsync run` — answer 2 linked q",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/120",
-      "labels": [
-        "bounty",
-        "web3"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.5,
-      "createdAt": "2026-12-08T05:54:53Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6866326844,
+      "id": 6881096402,
       "number": 6,
-      "repoFullName": "hanzoai/research",
-      "title": "Community bounty: Persistent local belief graphs and multimodal event evaluation",
-      "url": "https://github.com/hanzoai/research/issues/6",
+      "repoFullName": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Transform names before lookup",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/6",
       "labels": [
-        "help wanted",
         "bounty"
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-08T08:27:56Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:05:50Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 6866327304,
-      "number": 7,
-      "repoFullName": "hanzoai/research",
-      "title": "Community bounty: Continual learning and test-time adaptation evaluation",
-      "url": "https://github.com/hanzoai/research/issues/7",
+      "id": 6881095887,
+      "number": 5,
+      "repoFullName": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Remember where a template was found",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/5",
       "labels": [
-        "help wanted",
         "bounty"
       ],
-      "comments": 4,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-08T08:27:58Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:05:48Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 79
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881095322,
+      "number": 4,
+      "repoFullName": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Search path priority",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/4",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:05:47Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881094796,
+      "number": 3,
+      "repoFullName": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Validate template names",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/3",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:05:45Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881093827,
+      "number": 1,
+      "repoFullName": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Fallback search paths",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/1",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:05:41Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881094275,
+      "number": 2,
+      "repoFullName": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Normalize template names",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/2",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:05:43Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881078227,
+      "number": 8,
+      "repoFullName": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Hide templates from listings",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/8",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:04:49Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881077736,
+      "number": 7,
+      "repoFullName": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Expand `~` and environment variables in search paths",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/7",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:04:47Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881077214,
+      "number": 6,
+      "repoFullName": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Transform names before lookup",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/6",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:04:46Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881076695,
+      "number": 5,
+      "repoFullName": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Remember where a template was found",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/5",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:04:44Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881076233,
+      "number": 4,
+      "repoFullName": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Search path priority",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/4",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:04:42Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881075688,
+      "number": 3,
+      "repoFullName": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Validate template names",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/3",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:04:40Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881074697,
+      "number": 1,
+      "repoFullName": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Fallback search paths",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/1",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:04:37Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6881075193,
+      "number": 2,
+      "repoFullName": "decentralpark1/bounty-tmplseek",
+      "title": "[loaders] Normalize template names",
+      "url": "https://github.com/decentralpark1/bounty-tmplseek/issues/2",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:04:39Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6886219003,
+      "number": 3,
+      "repoFullName": "rush2347-gif/agent-webhook-inbox",
+      "title": "START HERE: one token and the loop runs",
+      "url": "https://github.com/rush2347-gif/agent-webhook-inbox/issues/3",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-09T02:52:10Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
     },
     {
       "id": 6866329326,
@@ -167,14 +320,104 @@
         "help wanted",
         "bounty"
       ],
-      "comments": 3,
+      "comments": 5,
       "hasAssignee": false,
-      "ageDays": 0.4,
+      "ageDays": 0.8,
       "createdAt": "2026-12-08T08:28:05Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 79
+    },
+    {
+      "id": 6881096961,
+      "number": 7,
+      "repoFullName": "dmarzzz/bounty-tmplpath",
+      "title": "[loaders] Expand `~` and environment variables in search paths",
+      "url": "https://github.com/dmarzzz/bounty-tmplpath/issues/7",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-08T21:05:52Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6878912235,
+      "number": 6510,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `command optional` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6510",
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-08T19:08:26Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
+    },
+    {
+      "id": 6765550942,
+      "number": 1,
+      "repoFullName": "vedanshio/cash-register",
+      "title": "Ops digest — 2026-12-03",
+      "url": "https://github.com/vedanshio/cash-register/issues/1",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 5.7,
+      "createdAt": "2026-12-03T09:47:03Z",
+      "reward": {
+        "raw": "$500",
+        "amount": 500,
+        "currency": "USD",
+        "estimatedUsd": 500
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 78
+    },
+    {
+      "id": 6388280338,
+      "number": 8,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 24.7,
+      "createdAt": "2026-11-14T09:43:16Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
+    },
+    {
+      "id": 6299058728,
+      "number": 4,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 29,
+      "createdAt": "2026-11-10T02:36:32Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
     },
     {
       "id": 6868307120,
@@ -187,14 +430,14 @@
         "help wanted",
         "bounty"
       ],
-      "comments": 4,
+      "comments": 7,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.7,
       "createdAt": "2026-12-08T10:17:21Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 79
+      "winnabilityScore": 63
     },
     {
       "id": 6868314742,
@@ -207,202 +450,14 @@
         "help wanted",
         "bounty"
       ],
-      "comments": 5,
+      "comments": 6,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.7,
       "createdAt": "2026-12-08T10:17:48Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6868312898,
-      "number": 13,
-      "repoFullName": "janzeerOrg/janzeer-sdk-python",
-      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 0.3,
-      "createdAt": "2026-12-08T10:17:41Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6868309335,
-      "number": 4,
-      "repoFullName": "janzeerOrg/janzeer-node",
-      "title": "[50 JNZ] Grafana dashboard for a validator",
-      "url": "https://github.com/janzeerOrg/janzeer-node/issues/4",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 0.3,
-      "createdAt": "2026-12-08T10:17:29Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6868311012,
-      "number": 5,
-      "repoFullName": "janzeerOrg/janzeer-node",
-      "title": "[50 JNZ] Home Assistant sensors for a node",
-      "url": "https://github.com/janzeerOrg/janzeer-node/issues/5",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 0.3,
-      "createdAt": "2026-12-08T10:17:35Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6866410223,
-      "number": 100,
-      "repoFullName": "hanzoai/hips",
-      "title": "Draft HIP amendment: research-bound model identity, alpha admission and evidence-gated publication",
-      "url": "https://github.com/hanzoai/hips/issues/100",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "research"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-08T08:32:45Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 6756110196,
-      "number": 29,
-      "repoFullName": "bamiebot-maker/kpay",
-      "title": "[PHASE 1]: Cache CoinGecko price calls and add SDEX orderbook implied-price fallback",
-      "url": "https://github.com/bamiebot-maker/kpay/issues/29",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "drips-wave",
-        "phase-1",
-        "frontend"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 5.8,
-      "createdAt": "2026-12-02T22:44:03Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 76
-    },
-    {
-      "id": 6388280338,
-      "number": 8,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 24.3,
-      "createdAt": "2026-11-14T09:43:16Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6865969795,
-      "number": 24,
-      "repoFullName": "agent402-dev/agent402-toolkit",
-      "title": "Harden the CrewAI pre-pay check: strict HTTPS validation, local TLS fixture, cached checks, deterministic verdict, regression tests",
-      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/24",
-      "labels": [],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-08T08:07:39Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 73
-    },
-    {
-      "id": 6299058728,
-      "number": 4,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 28.6,
-      "createdAt": "2026-11-10T02:36:32Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
-    },
-    {
-      "id": 2339860919,
-      "number": 81,
-      "repoFullName": "zigzagdev/FrontLaravel",
-      "title": "axios-1.5.0.tgz: 43 vulnerabilities (highest severity is: 9.3)",
-      "url": "https://github.com/zigzagdev/FrontLaravel/issues/81",
-      "labels": [
-        "Mend: dependency security vulnerability"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 914.4,
-      "createdAt": "2024-06-07T08:11:09Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 51
-    },
-    {
-      "id": 3314595918,
-      "number": 443,
-      "repoFullName": "datazip-inc/olake-go",
-      "title": "feat: source FTP/FTPS/SFTP",
-      "url": "https://github.com/datazip-inc/olake-go/issues/443",
-      "labels": [
-        "help wanted",
-        "good second issue",
-        "feature-request"
-      ],
-      "comments": 10,
-      "hasAssignee": false,
-      "ageDays": 483.1,
-      "createdAt": "2025-08-12T14:37:59Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 27
+      "winnabilityScore": 63
     }
   ]
 }

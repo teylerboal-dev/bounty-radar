@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-08T17:22:33.919Z` · Scanned **47** issues, blocked **4** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-09T02:59:23.907Z` · Scanned **48** issues, blocked **5** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 94 | **$500** | `itsxwang/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/itsxwang/cash-register/issues/1) | 5 |
-| 87 | Unpriced | `hanzoai/research` | [#5 Community bounty: Active inference and epistemic planning benchmark](https://github.com/hanzoai/research/issues/5) | 2 |
-| 87 | Unpriced | `hanzoai/benchmarks` | [#8 Research evidence conformance: native SDK capture, reproducible model benchmar](https://github.com/hanzoai/benchmarks/issues/8) | 2 |
-| 87 | Unpriced | `hanzoai/research` | [#4 Community bounty: Action-conditioned latent world model benchmark](https://github.com/hanzoai/research/issues/4) | 1 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#121 🪙 [Web3] [Bounty] `hard media migration` — answer 2 linked ](https://github.com/alfrexo95/bounty-bot/issues/121) | 1 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#120 🪙 [Web3] [Bounty] `dry files rsync run` — answer 2 linked q](https://github.com/alfrexo95/bounty-bot/issues/120) | 1 |
-| 87 | Unpriced | `hanzoai/research` | [#6 Community bounty: Persistent local belief graphs and multimodal event evaluati](https://github.com/hanzoai/research/issues/6) | 2 |
-| 79 | Unpriced | `hanzoai/research` | [#7 Community bounty: Continual learning and test-time adaptation evaluation](https://github.com/hanzoai/research/issues/7) | 4 |
-| 79 | Unpriced | `hanzoai/research` | [#9 Community bounty: World-model and continual-learning literature review](https://github.com/hanzoai/research/issues/9) | 3 |
-| 79 | Unpriced | `janzeerOrg/janzeer-docs` | [#1 [50 JNZ] Translate the user guide into your language](https://github.com/janzeerOrg/janzeer-docs/issues/1) | 4 |
+| 100 | **4.176569 USDC** | `rush2347-gif/agent-webhook-inbox` | [#2 SUPERVISOR: office status](https://github.com/rush2347-gif/agent-webhook-inbox/issues/2) | 0 |
+| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#8 [loaders] Hide templates from listings](https://github.com/dmarzzz/bounty-tmplpath/issues/8) | 1 |
+| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#6 [loaders] Transform names before lookup](https://github.com/dmarzzz/bounty-tmplpath/issues/6) | 2 |
+| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#5 [loaders] Remember where a template was found](https://github.com/dmarzzz/bounty-tmplpath/issues/5) | 2 |
+| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#4 [loaders] Search path priority](https://github.com/dmarzzz/bounty-tmplpath/issues/4) | 2 |
+| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#3 [loaders] Validate template names](https://github.com/dmarzzz/bounty-tmplpath/issues/3) | 2 |
+| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#1 [loaders] Fallback search paths](https://github.com/dmarzzz/bounty-tmplpath/issues/1) | 2 |
+| 87 | Unpriced | `dmarzzz/bounty-tmplpath` | [#2 [loaders] Normalize template names](https://github.com/dmarzzz/bounty-tmplpath/issues/2) | 2 |
+| 87 | Unpriced | `decentralpark1/bounty-tmplseek` | [#8 [loaders] Hide templates from listings](https://github.com/decentralpark1/bounty-tmplseek/issues/8) | 2 |
+| 87 | Unpriced | `decentralpark1/bounty-tmplseek` | [#7 [loaders] Expand `~` and environment variables in search paths](https://github.com/decentralpark1/bounty-tmplseek/issues/7) | 2 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
