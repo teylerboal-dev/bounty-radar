@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-09T19:35:18.834Z` · Scanned **44** issues, blocked **5** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-10T11:53:33.206Z` · Scanned **48** issues, blocked **9** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6539 [Bounty] `mount volume` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6539) | 1 |
-| 83 | **$25** | `Vikingr2023/awesome-agent-bounties` | [#265 [weilixiong/TentOfTrials] [$25 BOUNTY] [Python] Add independent log parser fix](https://github.com/Vikingr2023/awesome-agent-bounties/issues/265) | 4 |
-| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6542 [Bounty] `offline operator qbittorrent` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6542) | 3 |
-| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6541 [Bounty] `already files partial` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6541) | 4 |
-| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6540 [Bounty] `assistant home` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6540) | 5 |
-| 79 | Unpriced | `janzeerOrg/janzeer-sdk-python` | [#13 [100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display](https://github.com/janzeerOrg/janzeer-sdk-python/issues/13) | 5 |
-| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6538 [Bounty] `rejected schema` — answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6538) | 3 |
-| 78 | **$500** | `vedanshio/cash-register` | [#1 Ops digest — 2026-12-03](https://github.com/vedanshio/cash-register/issues/1) | 7 |
-| 76 | **2 USDC** | `RunTimeAdmin/Sigvara` | [#86 Escrow-payment example for testing payer attribution](https://github.com/RunTimeAdmin/Sigvara/issues/86) | 3 |
-| 66 | Unpriced | `Ikalus1988/MisakaNet` | [#4494 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/4494) | 3 |
+| 100 | **$3,000** | `alfrexo95/bounty-bot` | [#132 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) | 1 |
+| 99 | **250 USDC** | `osero-io/kit` | [#126 Deposit waiver request — validated High finding in @osero/client ready to subm](https://github.com/osero-io/kit/issues/126) | 1 |
+| 93 | Unpriced | `alfrexo95/bounty-bot` | [#131 🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi](https://github.com/alfrexo95/bounty-bot/issues/131) | 0 |
+| 93 | Unpriced | `alfrexo95/bounty-bot` | [#130 🪙 [Web3] [Bounty] `already files partial` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/130) | 0 |
+| 93 | Unpriced | `fitzss/gitbills` | [#10 [gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio](https://github.com/fitzss/gitbills/issues/10) | 0 |
+| 93 | Unpriced | `fitzss/gitbills` | [#9 [gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Co](https://github.com/fitzss/gitbills/issues/9) | 0 |
+| 93 | Unpriced | `fitzss/gitbills` | [#8 [gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injecti](https://github.com/fitzss/gitbills/issues/8) | 0 |
+| 93 | Unpriced | `fitzss/gitbills` | [#7 [gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vect](https://github.com/fitzss/gitbills/issues/7) | 0 |
+| 93 | Unpriced | `fitzss/gitbills` | [#6 [gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills prefl](https://github.com/fitzss/gitbills/issues/6) | 0 |
+| 93 | Unpriced | `SPLURT-Station/S.P.L.U.R.T-tg` | [#1461 [BOUNTY] Suggestion #1311](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
