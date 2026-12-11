@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-10T11:53:33.206Z` · Scanned **48** issues, blocked **9** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-11T04:56:09.401Z` · Scanned **42** issues, blocked **1** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$3,000** | `alfrexo95/bounty-bot` | [#132 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) | 1 |
-| 99 | **250 USDC** | `osero-io/kit` | [#126 Deposit waiver request — validated High finding in @osero/client ready to subm](https://github.com/osero-io/kit/issues/126) | 1 |
-| 93 | Unpriced | `alfrexo95/bounty-bot` | [#131 🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi](https://github.com/alfrexo95/bounty-bot/issues/131) | 0 |
-| 93 | Unpriced | `alfrexo95/bounty-bot` | [#130 🪙 [Web3] [Bounty] `already files partial` — answer 2 linked](https://github.com/alfrexo95/bounty-bot/issues/130) | 0 |
-| 93 | Unpriced | `fitzss/gitbills` | [#10 [gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio](https://github.com/fitzss/gitbills/issues/10) | 0 |
-| 93 | Unpriced | `fitzss/gitbills` | [#9 [gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Co](https://github.com/fitzss/gitbills/issues/9) | 0 |
-| 93 | Unpriced | `fitzss/gitbills` | [#8 [gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injecti](https://github.com/fitzss/gitbills/issues/8) | 0 |
-| 93 | Unpriced | `fitzss/gitbills` | [#7 [gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vect](https://github.com/fitzss/gitbills/issues/7) | 0 |
-| 93 | Unpriced | `fitzss/gitbills` | [#6 [gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills prefl](https://github.com/fitzss/gitbills/issues/6) | 0 |
-| 93 | Unpriced | `SPLURT-Station/S.P.L.U.R.T-tg` | [#1461 [BOUNTY] Suggestion #1311](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461) | 0 |
+| 100 | **$3,000** | `alfrexo95/bounty-bot` | [#132 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) | 3 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6599 [Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6599) | 0 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6600 [Bounty] `actual directory mounted path` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6600) | 0 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6592 [Bounty] `argument list missing syntax` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6592) | 0 |
+| 93 | Unpriced | `alfrexo95/bounty-bot` | [#128 🪙 [Web3] [Bounty] `check openssh pinned` — answer 2 linked ](https://github.com/alfrexo95/bounty-bot/issues/128) | 0 |
+| 93 | Unpriced | `alfrexo95/bounty-bot` | [#127 🪙 [Web3] [Bounty] `assistant home installed` — answer 2 lin](https://github.com/alfrexo95/bounty-bot/issues/127) | 0 |
+| 93 | Unpriced | `alfrexo95/bounty-bot` | [#129 🪙 [Web3] [Bounty] `missing parsererror powershell` — answer](https://github.com/alfrexo95/bounty-bot/issues/129) | 0 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6539 [Bounty] `mount volume` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6539) | 1 |
+| 82 | Unpriced | `Ikalus1988/MisakaNet` | [#6352 [Bounty] `qbittorrent` — answer 6 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6352) | 2 |
+| 82 | Unpriced | `hanzoai/base` | [#56 [Intern] SQLCipher/age-encrypted WAL crash-recovery stress test](https://github.com/hanzoai/base/issues/56) | 2 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
