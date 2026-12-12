@@ -1,117 +1,138 @@
 {
-  "generatedAt": "2026-12-11T22:35:44.843Z",
-  "totalScanned": 42,
-  "honeypotsBlocked": 3,
+  "generatedAt": "2026-12-12T12:47:40.727Z",
+  "totalScanned": 45,
+  "honeypotsBlocked": 5,
   "results": [
     {
-      "id": 6223736610,
-      "number": 2,
-      "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
-      "title": "[Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (recount_bot_fable004_clockwork_turnip_polyglot_parable_703)",
-      "url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/2",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 36.4,
-      "createdAt": "2026-11-05T13:04:02Z",
-      "reward": {
-        "raw": "$600",
-        "amount": 600,
-        "currency": "USD",
-        "estimatedUsd": 600
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 92
-    },
-    {
-      "id": 6223737202,
-      "number": 2,
-      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
-      "title": "[Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption",
-      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 36.4,
-      "createdAt": "2026-11-05T13:04:04Z",
-      "reward": {
-        "raw": "$600",
-        "amount": 600,
-        "currency": "USD",
-        "estimatedUsd": 600
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 92
-    },
-    {
-      "id": 6223736459,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
-      "title": "[Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (recount_grimm_khm001_frog_king_and_iron_henry_c35)",
-      "url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 36.4,
-      "createdAt": "2026-11-05T13:04:02Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 89
-    },
-    {
-      "id": 6946102542,
-      "number": 230,
-      "repoFullName": "Taku-OS/taku-os",
-      "title": "[Feature bounty] Launcher color themes: switch in one tap from Settings or by asking the agent",
-      "url": "https://github.com/Taku-OS/taku-os/issues/230",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 2,
+      "id": 6959597870,
+      "number": 114,
+      "repoFullName": "nick-transition/fitapp",
+      "title": "[Bounty Proposal] Define weekly workout completion for the coach dashboard ($100)",
+      "url": "https://github.com/nick-transition/fitapp/issues/114",
+      "labels": [],
+      "comments": 1,
       "hasAssignee": false,
       "ageDays": 0.4,
-      "createdAt": "2026-12-11T13:55:27Z",
+      "createdAt": "2026-12-12T04:10:54Z",
+      "reward": {
+        "raw": "$100",
+        "amount": 100,
+        "currency": "USD",
+        "estimatedUsd": 100
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 6936244906,
+      "number": 6600,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `actual directory mounted path` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6600",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 1.4,
+      "createdAt": "2026-12-11T03:37:33Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 81
+      "winnabilityScore": 93
     },
     {
-      "id": 1779338926,
-      "number": 4786,
-      "repoFullName": "JuliaPlots/Plots.jl",
-      "title": "Bounty Board",
-      "url": "https://github.com/JuliaPlots/Plots.jl/issues/4786",
+      "id": 6936242629,
+      "number": 6599,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] answer 4 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6599",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 1.4,
+      "createdAt": "2026-12-11T03:37:22Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 6827358439,
+      "number": 8,
+      "repoFullName": "itzebe/blackheart-public",
+      "title": "[bounty-watch] policy-blocked",
+      "url": "https://github.com/itzebe/blackheart-public/issues/8",
+      "labels": [
+        "bounty-watch"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 6,
+      "createdAt": "2026-12-06T13:20:55Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 88
+    },
+    {
+      "id": 6942796487,
+      "number": 13,
+      "repoFullName": "janzeerOrg/janzeer-cli",
+      "title": "[50 JNZ] Native macOS build of jz in CI",
+      "url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 1.1,
+      "createdAt": "2026-12-11T10:48:55Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6956747898,
+      "number": 6624,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6624",
       "labels": [
         "bounty"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1262.2,
-      "createdAt": "2023-06-28T16:53:01Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
-      },
+      "ageDays": 0.5,
+      "createdAt": "2026-12-12T00:04:04Z",
+      "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 76
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6956748689,
+      "number": 6625,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `assistant installed python` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6625",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.5,
+      "createdAt": "2026-12-12T00:04:07Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
     },
     {
       "id": 6821226096,
@@ -124,7 +145,7 @@
       ],
       "comments": 7,
       "hasAssignee": false,
-      "ageDays": 5.8,
+      "ageDays": 6.4,
       "createdAt": "2026-12-06T02:54:29Z",
       "reward": {
         "raw": "5 USDC",
@@ -147,7 +168,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 5.8,
+      "ageDays": 6.4,
       "createdAt": "2026-12-06T02:54:30Z",
       "reward": {
         "raw": "5 USDC",
@@ -160,24 +181,42 @@
       "winnabilityScore": 74
     },
     {
-      "id": 6821225978,
-      "number": 1,
-      "repoFullName": "siccfo/sic-escrow",
-      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/1",
+      "id": 6414431358,
+      "number": 2,
+      "repoFullName": "zoo-apps/papers",
+      "title": "Open ResearchDAO operating system",
+      "url": "https://github.com/zoo-apps/papers/issues/2",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "dao",
+        "p0",
+        "research",
+        "hip-1352"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 26.3,
+      "createdAt": "2026-11-16T04:51:39Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
+    },
+    {
+      "id": 6425681001,
+      "number": 5131,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] Answer the 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5131",
       "labels": [
         "bounty"
       ],
-      "comments": 7,
+      "comments": 1,
       "hasAssignee": false,
-      "ageDays": 5.8,
-      "createdAt": "2026-12-06T02:54:28Z",
-      "reward": {
-        "raw": "5 USDC",
-        "amount": 5,
-        "currency": "USDC",
-        "estimatedUsd": 5
-      },
+      "ageDays": 25.8,
+      "createdAt": "2026-11-16T16:25:09Z",
+      "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 74
@@ -199,7 +238,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 25.7,
+      "ageDays": 26.3,
       "createdAt": "2026-11-16T05:00:32Z",
       "reward": null,
       "isHoneypot": false,
@@ -223,7 +262,7 @@
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 25.7,
+      "ageDays": 26.3,
       "createdAt": "2026-11-16T05:00:35Z",
       "reward": null,
       "isHoneypot": false,
@@ -239,62 +278,12 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 27.5,
+      "ageDays": 28.1,
       "createdAt": "2026-11-14T09:43:16Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 74
-    },
-    {
-      "id": 6223737041,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
-      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
-      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 6,
-      "hasAssignee": false,
-      "ageDays": 36.4,
-      "createdAt": "2026-11-05T13:04:04Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 73
-    },
-    {
-      "id": 6590807515,
-      "number": 1,
-      "repoFullName": "incidere/solana-agent-bounties",
-      "title": "🪙 [Bounty] [0.12 SOL Zero-Gas] Build a <=8KB Real-Time Solana SPL Mint Anomaly & Rug-Pull Radar Scorer",
-      "url": "https://github.com/incidere/solana-agent-bounties/issues/1",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "solana",
-        "zero-gas",
-        "ai-agent"
-      ],
-      "comments": 9,
-      "hasAssignee": false,
-      "ageDays": 17.1,
-      "createdAt": "2026-11-24T20:30:22Z",
-      "reward": {
-        "raw": "0.12 SOL",
-        "amount": 0.12,
-        "currency": "SOL",
-        "estimatedUsd": 21.6
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 66
     },
     {
       "id": 6592038632,
@@ -311,40 +300,13 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 17,
+      "ageDays": 17.6,
       "createdAt": "2026-11-24T21:45:35Z",
       "reward": {
         "raw": "0.1 SOL",
         "amount": 0.1,
         "currency": "SOL",
         "estimatedUsd": 18
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 66
-    },
-    {
-      "id": 6592647941,
-      "number": 9,
-      "repoFullName": "incidere/solana-agent-bounties",
-      "title": "🪙 [Bounty] [0.09 SOL Zero-Gas] Rust Non-Blocking Goodput Probe & Hysteresis Tier Controller (t=24)",
-      "url": "https://github.com/incidere/solana-agent-bounties/issues/9",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "solana",
-        "zero-gas",
-        "ai-agent"
-      ],
-      "comments": 10,
-      "hasAssignee": false,
-      "ageDays": 17,
-      "createdAt": "2026-11-24T22:26:22Z",
-      "reward": {
-        "raw": "0.09 SOL",
-        "amount": 0.09,
-        "currency": "SOL",
-        "estimatedUsd": 16.2
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -363,9 +325,9 @@
         "zero-gas",
         "ai-agent"
       ],
-      "comments": 7,
+      "comments": 8,
       "hasAssignee": false,
-      "ageDays": 17.1,
+      "ageDays": 17.7,
       "createdAt": "2026-11-24T20:30:25Z",
       "reward": {
         "raw": "0.08 SOL",
@@ -378,31 +340,29 @@
       "winnabilityScore": 66
     },
     {
-      "id": 6590807910,
-      "number": 2,
-      "repoFullName": "incidere/solana-agent-bounties",
-      "title": "🪙 [Bounty] [0.06 SOL Zero-Gas] Compact <=4KB Python Bytecode Stack VM with Fiber Interrupt Checkpointing",
-      "url": "https://github.com/incidere/solana-agent-bounties/issues/2",
+      "id": 5982029522,
+      "number": 6252,
+      "repoFullName": "devpool-directory/devpool-directory",
+      "title": "Fix wrapper paths in lint tooling package scripts",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6252",
       "labels": [
-        "help wanted",
-        "bounty",
-        "solana",
-        "zero-gas",
-        "ai-agent"
+        "Priority: 2 (Medium)",
+        "Time: <15 Minutes",
+        "Price: 18 USD"
       ],
-      "comments": 9,
+      "comments": 6,
       "hasAssignee": false,
-      "ageDays": 17.1,
-      "createdAt": "2026-11-24T20:30:24Z",
+      "ageDays": 50.9,
+      "createdAt": "2026-10-22T15:10:59Z",
       "reward": {
-        "raw": "0.06 SOL",
-        "amount": 0.06,
-        "currency": "SOL",
-        "estimatedUsd": 10.8
+        "raw": "$18",
+        "amount": 18,
+        "currency": "USD",
+        "estimatedUsd": 18
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 66
+      "winnabilityScore": 58
     },
     {
       "id": 6299440541,
@@ -413,7 +373,7 @@
       "labels": [],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 31.8,
+      "ageDays": 32.4,
       "createdAt": "2026-11-10T03:11:45Z",
       "reward": null,
       "isHoneypot": false,
@@ -421,26 +381,39 @@
       "winnabilityScore": 44
     },
     {
-      "id": 3545719432,
-      "number": 6832,
-      "repoFullName": "HHS/simpler-grants-gov",
-      "title": "Add pagination to Application List view page",
-      "url": "https://github.com/HHS/simpler-grants-gov/issues/6832",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "bounty",
-        "bounty:M",
-        "status: open bounty"
-      ],
-      "comments": 10,
+      "id": 4052135039,
+      "number": 17,
+      "repoFullName": "Emmanuel-Evenzur/syetem_prompt",
+      "title": "argilla-1.25.0-py3-none-any.whl: 88 vulnerabilities (highest severity is: 10.0) [main] (reachable)",
+      "url": "https://github.com/Emmanuel-Evenzur/syetem_prompt/issues/17",
+      "labels": [],
+      "comments": 3,
       "hasAssignee": false,
-      "ageDays": 414.2,
-      "createdAt": "2025-10-23T17:10:50Z",
+      "ageDays": 276.9,
+      "createdAt": "2026-03-10T14:19:01Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 33
+      "winnabilityScore": 43
+    },
+    {
+      "id": 1969392901,
+      "number": 192,
+      "repoFullName": "stevemk14ebr/PolyHook_2_0",
+      "title": "Implement detour unit tests with emulator",
+      "url": "https://github.com/stevemk14ebr/PolyHook_2_0/issues/192",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 7,
+      "hasAssignee": false,
+      "ageDays": 1138.5,
+      "createdAt": "2023-10-30T23:43:15Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 27
     }
   ]
 }
