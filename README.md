@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-12T12:47:40.727Z` · Scanned **45** issues, blocked **5** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-13T07:10:20.384Z` · Scanned **42** issues, blocked **2** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$100** | `nick-transition/fitapp` | [#114 [Bounty Proposal] Define weekly workout completion for the coach dashboard ($1](https://github.com/nick-transition/fitapp/issues/114) | 1 |
+| 100 | **15 USDC** | `freedom-winds/BountyScout` | [#1493 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1493) | 0 |
+| 100 | **$0.005** | `bshelby88/raen-bounties` | [#38 BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT ](https://github.com/bshelby88/raen-bounties/issues/38) | 0 |
+| 100 | **$0.005** | `bshelby88/raen-bounties` | [#37 BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> re](https://github.com/bshelby88/raen-bounties/issues/37) | 0 |
+| 93 | Unpriced | `opencodeiiita/lumen-browser` | [#2 🐛 Find and Report Bugs in the Repository](https://github.com/opencodeiiita/lumen-browser/issues/2) | 0 |
+| 93 | Unpriced | `alfrexo95/bounty-bot` | [#137 🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to](https://github.com/alfrexo95/bounty-bot/issues/137) | 0 |
 | 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6600 [Bounty] `actual directory mounted path` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6600) | 0 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6599 [Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6599) | 0 |
-| 88 | Unpriced | `itzebe/blackheart-public` | [#8 [bounty-watch] policy-blocked](https://github.com/itzebe/blackheart-public/issues/8) | 0 |
-| 87 | Unpriced | `janzeerOrg/janzeer-cli` | [#13 [50 JNZ] Native macOS build of jz in CI](https://github.com/janzeerOrg/janzeer-cli/issues/13) | 2 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6624 [Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(](https://github.com/Ikalus1988/MisakaNet/issues/6624) | 1 |
+| 87 | Unpriced | `alfrexo95/bounty-bot` | [#136 🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ](https://github.com/alfrexo95/bounty-bot/issues/136) | 1 |
 | 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6625 [Bounty] `assistant installed python` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6625) | 2 |
-| 74 | **5 USDC** | `siccfo/sic-escrow` | [#2 Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) | 7 |
-| 74 | **5 USDC** | `siccfo/sic-escrow` | [#3 Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) | 6 |
-| 74 | Unpriced | `zoo-apps/papers` | [#2 Open ResearchDAO operating system](https://github.com/zoo-apps/papers/issues/2) | 1 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6624 [Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(](https://github.com/Ikalus1988/MisakaNet/issues/6624) | 1 |
+| 87 | Unpriced | `bshelby88/raen-bounties` | [#39 BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or docum](https://github.com/bshelby88/raen-bounties/issues/39) | 2 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
