@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T02:49:29.799Z",
-  "totalScanned": 46,
-  "honeypotsBlocked": 7,
+  "generatedAt": "2026-12-14T23:45:31.304Z",
+  "totalScanned": 43,
+  "honeypotsBlocked": 1,
   "results": [
     {
       "id": 6987678072,
@@ -12,14 +12,14 @@
       "labels": [
         "bounty"
       ],
-      "comments": 0,
+      "comments": 4,
       "hasAssignee": false,
-      "ageDays": 0.2,
+      "ageDays": 1.1,
       "createdAt": "2026-12-13T22:22:48Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 93
+      "winnabilityScore": 79
     },
     {
       "id": 6977076938,
@@ -34,134 +34,35 @@
         "everyone",
         "open-for-all"
       ],
-      "comments": 2,
+      "comments": 5,
       "hasAssignee": false,
-      "ageDays": 0.8,
+      "ageDays": 1.7,
       "createdAt": "2026-12-13T06:58:53Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 6829287700,
-      "number": 6352,
-      "repoFullName": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `qbittorrent` — answer 6 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6352",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 7.4,
-      "createdAt": "2026-12-06T16:04:35Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 82
-    },
-    {
-      "id": 5752364173,
-      "number": 66,
-      "repoFullName": "stellarspace-hq/space-stellar",
-      "title": "[Bounty: $100] Remove the production CORS wildcard in `backend/server.js`",
-      "url": "https://github.com/stellarspace-hq/space-stellar/issues/66",
-      "labels": [],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 67.2,
-      "createdAt": "2026-10-07T21:48:22Z",
-      "reward": {
-        "raw": "$100",
-        "amount": 100,
-        "currency": "USD",
-        "estimatedUsd": 100
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 81
-    },
-    {
-      "id": 6979997436,
-      "number": 93,
-      "repoFullName": "abrarnasirjaffari/RicoAgent",
-      "title": "[Docs] Create beginner-friendly CONTRIBUTING.md with Windows, macOS, and Linux setup steps",
-      "url": "https://github.com/abrarnasirjaffari/RicoAgent/issues/93",
-      "labels": [
-        "documentation",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.6,
-      "createdAt": "2026-12-13T11:54:04Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 81
-    },
-    {
-      "id": 6970934584,
-      "number": 39,
-      "repoFullName": "bshelby88/raen-bounties",
-      "title": "BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect",
-      "url": "https://github.com/bshelby88/raen-bounties/issues/39",
-      "labels": [
-        "bug",
-        "bounty"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 1.2,
-      "createdAt": "2026-12-12T20:56:26Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 79
     },
     {
-      "id": 5752361632,
-      "number": 66,
-      "repoFullName": "slippay-labs/slippay",
-      "title": "[Bounty: $75] Fix 4P quote margin rounding exposing a rate mismatch",
-      "url": "https://github.com/slippay-labs/slippay/issues/66",
+      "id": 6998039772,
+      "number": 13,
+      "repoFullName": "RudyRH247/the-open-ring",
+      "title": "Bounty packet catch: B3 - F(50) is 12586269025",
+      "url": "https://github.com/RudyRH247/the-open-ring/issues/13",
       "labels": [],
-      "comments": 3,
+      "comments": 10,
       "hasAssignee": false,
-      "ageDays": 67.2,
-      "createdAt": "2026-10-07T21:48:08Z",
+      "ageDays": 0.6,
+      "createdAt": "2026-12-14T10:22:29Z",
       "reward": {
-        "raw": "$75",
-        "amount": 75,
+        "raw": "$40",
+        "amount": 40,
         "currency": "USD",
-        "estimatedUsd": 75
+        "estimatedUsd": 40
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 77
-    },
-    {
-      "id": 5752389017,
-      "number": 66,
-      "repoFullName": "vouchlabsio/humanvouch",
-      "title": "[Bounty: $70] Remove the duplicated getVouches implementation",
-      "url": "https://github.com/vouchlabsio/humanvouch/issues/66",
-      "labels": [],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 67.2,
-      "createdAt": "2026-10-07T21:50:45Z",
-      "reward": {
-        "raw": "$70",
-        "amount": 70,
-        "currency": "USD",
-        "estimatedUsd": 70
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 77
+      "winnabilityScore": 76
     },
     {
       "id": 6821226181,
@@ -172,9 +73,9 @@
       "labels": [
         "bounty"
       ],
-      "comments": 8,
+      "comments": 10,
       "hasAssignee": false,
-      "ageDays": 8,
+      "ageDays": 8.9,
       "createdAt": "2026-12-06T02:54:30Z",
       "reward": {
         "raw": "5 USDC",
@@ -187,105 +88,103 @@
       "winnabilityScore": 74
     },
     {
-      "id": 6566434440,
-      "number": 5644,
-      "repoFullName": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] Answer the 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/5644",
+      "id": 6821226096,
+      "number": 2,
+      "repoFullName": "siccfo/sic-escrow",
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2",
       "labels": [
         "bounty"
       ],
-      "comments": 2,
+      "comments": 8,
       "hasAssignee": false,
-      "ageDays": 20.3,
-      "createdAt": "2026-11-23T18:48:10Z",
-      "reward": null,
+      "ageDays": 8.9,
+      "createdAt": "2026-12-06T02:54:29Z",
+      "reward": {
+        "raw": "5 USDC",
+        "amount": 5,
+        "currency": "USDC",
+        "estimatedUsd": 5
+      },
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 74
     },
     {
-      "id": 6388280338,
+      "id": 6414432897,
       "number": 8,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 29.7,
-      "createdAt": "2026-11-14T09:43:16Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6299058728,
-      "number": 4,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 34,
-      "createdAt": "2026-11-10T02:36:32Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
-    },
-    {
-      "id": 6269478375,
-      "number": 550,
-      "repoFullName": "eogenyi23-creator/soroban-merkle-airdrop",
-      "title": "[docs] Add note about ClaimedCount vs TotalClaimed difference to FAQ",
-      "url": "https://github.com/eogenyi23-creator/soroban-merkle-airdrop/issues/550",
-      "labels": [
-        "documentation",
-        "help wanted",
-        "good first issue",
-        "Stellar Wave"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 35.7,
-      "createdAt": "2026-11-08T09:18:41Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
-    },
-    {
-      "id": 6433230864,
-      "number": 29,
-      "repoFullName": "hanzoai/cloud",
-      "title": "Unified agent execution tracing under one task id (OpenTelemetry GenAI)",
-      "url": "https://github.com/hanzoai/cloud/issues/29",
+      "repoFullName": "zoo-apps/papers",
+      "title": "Open evidence and reasoning verification",
+      "url": "https://github.com/zoo-apps/papers/issues/8",
       "labels": [
         "help wanted",
         "bounty",
         "p1",
         "research",
-        "hip-1348",
-        "perf"
+        "thinking-chains",
+        "hip-1352"
       ],
-      "comments": 3,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 27.1,
-      "createdAt": "2026-11-16T23:35:51Z",
+      "ageDays": 28.8,
+      "createdAt": "2026-11-16T04:51:48Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 66
+      "winnabilityScore": 74
     },
     {
-      "id": 5928173570,
-      "number": 415,
+      "id": 6223737041,
+      "number": 1,
+      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
+      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
+      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 8,
+      "hasAssignee": false,
+      "ageDays": 39.4,
+      "createdAt": "2026-11-05T13:04:04Z",
+      "reward": {
+        "raw": "$450",
+        "amount": 450,
+        "currency": "USD",
+        "estimatedUsd": 450
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 73
+    },
+    {
+      "id": 1779338926,
+      "number": 4786,
+      "repoFullName": "JuliaPlots/Plots.jl",
+      "title": "Bounty Board",
+      "url": "https://github.com/JuliaPlots/Plots.jl/issues/4786",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 1265.3,
+      "createdAt": "2023-06-28T16:53:01Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
+    },
+    {
+      "id": 5928174563,
+      "number": 416,
       "repoFullName": "lizTheDeveloper/privacy-the-game",
-      "title": "[opt-out check] TruePeopleSearch: test the removal flow end to end",
-      "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/415",
+      "title": "[opt-out check] FastPeopleSearch: test the removal flow end to end",
+      "url": "https://github.com/lizTheDeveloper/privacy-the-game/issues/416",
       "labels": [
         "bounty",
         "bounty: medium",
@@ -293,12 +192,118 @@
       ],
       "comments": 3,
       "hasAssignee": false,
-      "ageDays": 55.4,
-      "createdAt": "2026-10-19T17:09:14Z",
+      "ageDays": 56.3,
+      "createdAt": "2026-10-19T17:09:18Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 64
+    },
+    {
+      "id": 6970934584,
+      "number": 39,
+      "repoFullName": "bshelby88/raen-bounties",
+      "title": "BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect",
+      "url": "https://github.com/bshelby88/raen-bounties/issues/39",
+      "labels": [
+        "bug",
+        "bounty"
+      ],
+      "comments": 10,
+      "hasAssignee": false,
+      "ageDays": 2.1,
+      "createdAt": "2026-12-12T20:56:26Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 63
+    },
+    {
+      "id": 7006952898,
+      "number": 87,
+      "repoFullName": "BrianSeong99/journeyman",
+      "title": "Add a Python version of the Fibonacci demo",
+      "url": "https://github.com/BrianSeong99/journeyman/issues/87",
+      "labels": [
+        "bounty",
+        "claimed"
+      ],
+      "comments": 8,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-14T17:22:59Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 63
+    },
+    {
+      "id": 6998063631,
+      "number": 14,
+      "repoFullName": "RudyRH247/the-open-ring",
+      "title": "VL-20261214-8247: When every Manhattan improvement lengthens an 8-puzzle solution",
+      "url": "https://github.com/RudyRH247/the-open-ring/issues/14",
+      "labels": [],
+      "comments": 8,
+      "hasAssignee": false,
+      "ageDays": 0.6,
+      "createdAt": "2026-12-14T10:23:43Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 57
+    },
+    {
+      "id": 6299440541,
+      "number": 5,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 34.9,
+      "createdAt": "2026-11-10T03:11:45Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 44
+    },
+    {
+      "id": 4052135039,
+      "number": 17,
+      "repoFullName": "Emmanuel-Evenzur/syetem_prompt",
+      "title": "argilla-1.25.0-py3-none-any.whl: 88 vulnerabilities (highest severity is: 10.0) [main] (reachable)",
+      "url": "https://github.com/Emmanuel-Evenzur/syetem_prompt/issues/17",
+      "labels": [],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 279.4,
+      "createdAt": "2026-03-10T14:19:01Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 43
+    },
+    {
+      "id": 3887425388,
+      "number": 51,
+      "repoFullName": "Scottcjn/rustchain-bounties",
+      "title": "[BOUNTY] Run a RustChain Miner on Real Hardware — Earn 25 RTC + Mining Rewards",
+      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/51",
+      "labels": [
+        "bounty",
+        "open",
+        "standard"
+      ],
+      "comments": 10,
+      "hasAssignee": false,
+      "ageDays": 315.2,
+      "createdAt": "2026-02-02T18:49:30Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 33
     }
   ]
 }
