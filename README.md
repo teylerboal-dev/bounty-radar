@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-13T07:10:20.384Z` · Scanned **42** issues, blocked **2** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-14T02:49:29.799Z` · Scanned **46** issues, blocked **7** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **15 USDC** | `freedom-winds/BountyScout` | [#1493 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1493) | 0 |
-| 100 | **$0.005** | `bshelby88/raen-bounties` | [#38 BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT ](https://github.com/bshelby88/raen-bounties/issues/38) | 0 |
-| 100 | **$0.005** | `bshelby88/raen-bounties` | [#37 BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> re](https://github.com/bshelby88/raen-bounties/issues/37) | 0 |
-| 93 | Unpriced | `opencodeiiita/lumen-browser` | [#2 🐛 Find and Report Bugs in the Repository](https://github.com/opencodeiiita/lumen-browser/issues/2) | 0 |
-| 93 | Unpriced | `alfrexo95/bounty-bot` | [#137 🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to](https://github.com/alfrexo95/bounty-bot/issues/137) | 0 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6600 [Bounty] `actual directory mounted path` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6600) | 0 |
-| 87 | Unpriced | `alfrexo95/bounty-bot` | [#136 🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 ](https://github.com/alfrexo95/bounty-bot/issues/136) | 1 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6625 [Bounty] `assistant installed python` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6625) | 2 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6624 [Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(](https://github.com/Ikalus1988/MisakaNet/issues/6624) | 1 |
-| 87 | Unpriced | `bshelby88/raen-bounties` | [#39 BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or docum](https://github.com/bshelby88/raen-bounties/issues/39) | 2 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6664 [Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6664) | 0 |
+| 87 | Unpriced | `opencodeiiita/lumen-browser` | [#2 🐛 Find and Report Bugs in the Repository](https://github.com/opencodeiiita/lumen-browser/issues/2) | 2 |
+| 82 | Unpriced | `Ikalus1988/MisakaNet` | [#6352 [Bounty] `qbittorrent` — answer 6 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6352) | 2 |
+| 81 | **$100** | `stellarspace-hq/space-stellar` | [#66 [Bounty: $100] Remove the production CORS wildcard in `backend/server.js`](https://github.com/stellarspace-hq/space-stellar/issues/66) | 3 |
+| 81 | Unpriced | `abrarnasirjaffari/RicoAgent` | [#93 [Docs] Create beginner-friendly CONTRIBUTING.md with Windows, macOS, and Linux](https://github.com/abrarnasirjaffari/RicoAgent/issues/93) | 1 |
+| 79 | Unpriced | `bshelby88/raen-bounties` | [#39 BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or docum](https://github.com/bshelby88/raen-bounties/issues/39) | 3 |
+| 77 | **$75** | `slippay-labs/slippay` | [#66 [Bounty: $75] Fix 4P quote margin rounding exposing a rate mismatch](https://github.com/slippay-labs/slippay/issues/66) | 3 |
+| 77 | **$70** | `vouchlabsio/humanvouch` | [#66 [Bounty: $70] Remove the duplicated getVouches implementation](https://github.com/vouchlabsio/humanvouch/issues/66) | 3 |
+| 74 | **5 USDC** | `siccfo/sic-escrow` | [#3 Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) | 8 |
+| 74 | Unpriced | `Ikalus1988/MisakaNet` | [#5644 [Bounty] Answer the 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/5644) | 2 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
