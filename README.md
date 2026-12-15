@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-14T23:45:31.304Z` · Scanned **43** issues, blocked **1** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-15T17:24:29.960Z` · Scanned **44** issues, blocked **2** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
+| 93 | Unpriced | `XHToken/Spark-X2.6` | [#39 HER Hack-Astron #9 \| Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/XHToken/Spark-X2.6/issues/39) | 0 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6714 [Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6714) | 0 |
+| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6715 [Bounty] `appropriate shell way` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6715) | 0 |
+| 87 | Unpriced | `SPLURT-Station/S.P.L.U.R.T-tg` | [#1470 [BOUNTY] Suggestion #1378](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470) | 2 |
+| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6713 [Bounty] `pattern powershell` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6713) | 1 |
+| 82 | Unpriced | `jarvismorphe/jarvis-patches` | [#568 FL Studio Mobile (com.imageline.FLM)](https://github.com/jarvismorphe/jarvis-patches/issues/568) | 2 |
+| 81 | Unpriced | `cline/mcp-marketplace` | [#4875 [Server Submission]: AgentEarn MCP — verification-ranked paid opportunities fe](https://github.com/cline/mcp-marketplace/issues/4875) | 1 |
 | 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6664 [Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6664) | 4 |
-| 79 | Unpriced | `opencodeiiita/lumen-browser` | [#2 🐛 Find and Report Bugs in the Repository](https://github.com/opencodeiiita/lumen-browser/issues/2) | 5 |
-| 76 | **$40** | `RudyRH247/the-open-ring` | [#13 Bounty packet catch: B3 - F(50) is 12586269025](https://github.com/RudyRH247/the-open-ring/issues/13) | 10 |
-| 74 | **5 USDC** | `siccfo/sic-escrow` | [#3 Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC](https://github.com/siccfo/sic-escrow/issues/3) | 10 |
 | 74 | **5 USDC** | `siccfo/sic-escrow` | [#2 Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) | 8 |
-| 74 | Unpriced | `zoo-apps/papers` | [#8 Open evidence and reasoning verification](https://github.com/zoo-apps/papers/issues/8) | 2 |
-| 73 | **$450** | `WholeTroutMedia/agent-conformance-quarantine` | [#1 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun](https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1) | 8 |
-| 68 | **$50** | `JuliaPlots/Plots.jl` | [#4786 Bounty Board](https://github.com/JuliaPlots/Plots.jl/issues/4786) | 4 |
-| 64 | Unpriced | `lizTheDeveloper/privacy-the-game` | [#416 [opt-out check] FastPeopleSearch: test the removal flow end to end](https://github.com/lizTheDeveloper/privacy-the-game/issues/416) | 3 |
-| 63 | Unpriced | `bshelby88/raen-bounties` | [#39 BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or docum](https://github.com/bshelby88/raen-bounties/issues/39) | 10 |
+| 68 | **$600** | `Clawland-AI/clawland-fleet` | [#16 Fleet dashboard bounty: live service integration scope](https://github.com/Clawland-AI/clawland-fleet/issues/16) | 9 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
