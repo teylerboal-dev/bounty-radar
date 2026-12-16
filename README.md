@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-16T08:13:30.664Z` · Scanned **90** issues, blocked **12** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-16T20:31:33.322Z` · Scanned **93** issues, blocked **8** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#24 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/24) | 2 |
-| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#22 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/22) | 1 |
-| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#23 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/23) | 1 |
-| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#4 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [](https://github.com/digitopia376-sketch/bounty-board/issues/4) | 2 |
-| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#5 [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.li](https://github.com/digitopia376-sketch/bounty-board/issues/5) | 1 |
-| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#6 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $30](https://github.com/digitopia376-sketch/bounty-board/issues/6) | 2 |
-| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#20 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925](https://github.com/digitopia376-sketch/bounty-board/issues/20) | 1 |
-| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#19 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925](https://github.com/digitopia376-sketch/bounty-board/issues/19) | 1 |
-| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#3 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 ](https://github.com/digitopia376-sketch/bounty-board/issues/3) | 1 |
-| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#21 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925](https://github.com/digitopia376-sketch/bounty-board/issues/21) | 0 |
+| 100 | **$5,000** | `digitopia376-sketch/bounty-board` | [#36 [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 varian](https://github.com/digitopia376-sketch/bounty-board/issues/36) | 3 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#5 [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.li](https://github.com/digitopia376-sketch/bounty-board/issues/5) | 5 |
+| 100 | **$3,000** | `alfrexo95/bounty-bot` | [#139 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza](https://github.com/alfrexo95/bounty-bot/issues/139) | 0 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#35 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4444 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/35) | 0 |
+| 100 | **$2,000** | `digitopia376-sketch/bounty-board` | [#38 [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA ex](https://github.com/digitopia376-sketch/bounty-board/issues/38) | 2 |
+| 100 | **$925** | `alfrexo95/bounty-bot` | [#140 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#](https://github.com/alfrexo95/bounty-bot/issues/140) | 0 |
+| 100 | **$100** | `digitopia376-sketch/bounty-board` | [#39 [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpo](https://github.com/digitopia376-sketch/bounty-board/issues/39) | 1 |
+| 100 | **$50** | `digitopia376-sketch/bounty-board` | [#37 [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_dura](https://github.com/digitopia376-sketch/bounty-board/issues/37) | 0 |
+| 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
+| 100 | **0.2 ZEC** | `ZecHub/zechub-wiki` | [#1383 Review request: 30 ZecHub Wiki fixes and one combined bounty](https://github.com/ZecHub/zechub-wiki/issues/1383) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests

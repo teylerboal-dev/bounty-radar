@@ -1,104 +1,29 @@
 {
-  "generatedAt": "2026-12-16T08:13:30.664Z",
-  "totalScanned": 90,
-  "honeypotsBlocked": 12,
+  "generatedAt": "2026-12-16T20:31:33.322Z",
+  "totalScanned": 93,
+  "honeypotsBlocked": 8,
   "results": [
     {
-      "id": 7044267773,
-      "number": 24,
+      "id": 7056994698,
+      "number": 36,
       "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/24",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-16T05:06:45Z",
-      "reward": {
-        "raw": "$3,000",
-        "amount": 3000,
-        "currency": "USD",
-        "estimatedUsd": 3000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7044266905,
-      "number": 22,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-16T05:06:42Z",
-      "reward": {
-        "raw": "$3,000",
-        "amount": 3000,
-        "currency": "USD",
-        "estimatedUsd": 3000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7044267350,
-      "number": 23,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [W",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/23",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-16T05:06:44Z",
-      "reward": {
-        "raw": "$3,000",
-        "amount": 3000,
-        "currency": "USD",
-        "estimatedUsd": 3000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7040236114,
-      "number": 4,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/4",
+      "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on ",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/36",
       "labels": [
         "bounty",
         "lang:python",
         "open",
         "claimed"
       ],
-      "comments": 2,
+      "comments": 3,
       "hasAssignee": false,
-      "ageDays": 0.3,
-      "createdAt": "2026-12-16T00:11:54Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-16T16:10:57Z",
       "reward": {
-        "raw": "$3,000",
-        "amount": 3000,
+        "raw": "$5,000",
+        "amount": 5000,
         "currency": "USD",
-        "estimatedUsd": 3000
+        "estimatedUsd": 5000
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -113,11 +38,12 @@
       "labels": [
         "bounty",
         "lang:python",
-        "open"
+        "open",
+        "claimed"
       ],
-      "comments": 1,
+      "comments": 5,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.8,
       "createdAt": "2026-12-16T00:11:57Z",
       "reward": {
         "raw": "$3,000",
@@ -130,21 +56,19 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7040237109,
-      "number": 6,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded ",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/6",
+      "id": 7057400003,
+      "number": 139,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/139",
       "labels": [
         "bounty",
-        "lang:python",
-        "open",
-        "claimed"
+        "web3"
       ],
-      "comments": 2,
+      "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.3,
-      "createdAt": "2026-12-16T00:11:58Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-16T16:29:50Z",
       "reward": {
         "raw": "$3,000",
         "amount": 3000,
@@ -156,86 +80,11 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7044266045,
-      "number": 20,
+      "id": 7056193780,
+      "number": 35,
       "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bount",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/20",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-16T05:06:38Z",
-      "reward": {
-        "raw": "$925",
-        "amount": 925,
-        "currency": "USD",
-        "estimatedUsd": 925
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7044265644,
-      "number": 19,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bount",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/19",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-16T05:06:36Z",
-      "reward": {
-        "raw": "$925",
-        "amount": 925,
-        "currency": "USD",
-        "estimatedUsd": 925
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7040235534,
-      "number": 3,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT,",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/3",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.3,
-      "createdAt": "2026-12-16T00:11:52Z",
-      "reward": {
-        "raw": "$925",
-        "amount": 925,
-        "currency": "USD",
-        "estimatedUsd": 925
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7044266466,
-      "number": 21,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bount",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/21",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4444 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOU",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/35",
       "labels": [
         "bounty",
         "lang:python",
@@ -243,13 +92,113 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-16T05:06:40Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-16T15:35:17Z",
+      "reward": {
+        "raw": "$3,000",
+        "amount": 3000,
+        "currency": "USD",
+        "estimatedUsd": 3000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7056996598,
+      "number": 38,
+      "repoFullName": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/38",
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-16T16:11:02Z",
+      "reward": {
+        "raw": "$2,000",
+        "amount": 2000,
+        "currency": "USD",
+        "estimatedUsd": 2000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7057400672,
+      "number": 140,
+      "repoFullName": "alfrexo95/bounty-bot",
+      "title": "🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/140",
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-16T16:29:52Z",
       "reward": {
         "raw": "$925",
         "amount": 925,
         "currency": "USD",
         "estimatedUsd": 925
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7056997435,
+      "number": 39,
+      "repoFullName": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/39",
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-16T16:11:05Z",
+      "reward": {
+        "raw": "$100",
+        "amount": 100,
+        "currency": "USD",
+        "estimatedUsd": 100
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7056995808,
+      "number": 37,
+      "repoFullName": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/37",
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-16T16:11:00Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -264,7 +213,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.2,
+      "ageDays": 1.7,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -285,7 +234,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.8,
+      "ageDays": 7.3,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -309,7 +258,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.8,
+      "ageDays": 1.4,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -332,7 +281,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.7,
+      "ageDays": 2.2,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -356,7 +305,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.4,
+      "ageDays": 8.9,
       "createdAt": "2026-12-07T22:30:59Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -379,7 +328,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.5,
+      "ageDays": 9,
       "createdAt": "2026-12-07T20:00:25Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -403,7 +352,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.8,
+      "ageDays": 2.3,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -426,7 +375,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.8,
+      "ageDays": 2.4,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -450,7 +399,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.4,
+      "ageDays": 8.9,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -463,27 +412,6 @@
       "winnabilityScore": 100
     },
     {
-      "id": 6904429253,
-      "number": 3009,
-      "repoFullName": "ZecHub/zechub",
-      "title": "Tarea ES cmxdp1d1k (artículo sobre computación cuántica): borrador completo listo en HackMD",
-      "url": "https://github.com/ZecHub/zechub/issues/3009",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 6.5,
-      "createdAt": "2026-12-09T19:51:30Z",
-      "reward": {
-        "raw": "0.047 ZEC",
-        "amount": 0.047,
-        "currency": "ZEC",
-        "estimatedUsd": 2.12
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 98
-    },
-    {
       "id": 6850307177,
       "number": 50,
       "repoFullName": "Adeolu05/zec-bounty-alerts",
@@ -494,7 +422,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 8.7,
+      "ageDays": 9.2,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -507,6 +435,27 @@
       "winnabilityScore": 98
     },
     {
+      "id": 7040547377,
+      "number": 77,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: claim-window-data.pages.dev",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/77",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.8,
+      "createdAt": "2026-12-16T00:33:35Z",
+      "reward": {
+        "raw": "0.01 USDC",
+        "amount": 0.01,
+        "currency": "USDC",
+        "estimatedUsd": 0.01
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 97
+    },
+    {
       "id": 6708950539,
       "number": 44,
       "repoFullName": "Adeolu05/zec-bounty-alerts",
@@ -517,7 +466,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 15.3,
+      "ageDays": 15.9,
       "createdAt": "2026-12-01T00:00:21Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -530,6 +479,83 @@
       "winnabilityScore": 96
     },
     {
+      "id": 6708950361,
+      "number": 43,
+      "repoFullName": "Adeolu05/zec-bounty-alerts",
+      "title": "ZecHub bounty: ZecHub Ecosystem Digest | December 5th (0.04 ZEC)",
+      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/43",
+      "labels": [
+        "zechub-bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 15.9,
+      "createdAt": "2026-12-01T00:00:20Z",
+      "reward": {
+        "raw": "0.04 ZEC",
+        "amount": 0.04,
+        "currency": "ZEC",
+        "estimatedUsd": 1.8
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 96
+    },
+    {
+      "id": 7058875186,
+      "number": 6777,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `argument rejected schema` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6777",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-16T17:40:42Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7060183258,
+      "number": 193,
+      "repoFullName": "Rohank143/BountyScout",
+      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/193",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-16T18:45:33Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7060139528,
+      "number": 1851,
+      "repoFullName": "dev-kp-eloper/BountyScout",
+      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1851",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-16T18:43:31Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
       "id": 6223736610,
       "number": 2,
       "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
@@ -540,7 +566,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 40.8,
+      "ageDays": 41.3,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -563,7 +589,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 40.8,
+      "ageDays": 41.3,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -587,7 +613,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 22.6,
+      "ageDays": 23.1,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -611,7 +637,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 22.6,
+      "ageDays": 23.1,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -624,6 +650,32 @@
       "winnabilityScore": 90
     },
     {
+      "id": 7044267773,
+      "number": 24,
+      "repoFullName": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bou",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/24",
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open",
+        "claimed"
+      ],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 0.6,
+      "createdAt": "2026-12-16T05:06:45Z",
+      "reward": {
+        "raw": "$3,000",
+        "amount": 3000,
+        "currency": "USD",
+        "estimatedUsd": 3000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 89
+    },
+    {
       "id": 6223736459,
       "number": 1,
       "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
@@ -634,7 +686,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 40.8,
+      "ageDays": 41.3,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -647,6 +699,27 @@
       "winnabilityScore": 89
     },
     {
+      "id": 5442500934,
+      "number": 1,
+      "repoFullName": "immanueltella-web/quantum-media-os.",
+      "title": "💷 XOOL Penniless Agent — first £1 target",
+      "url": "https://github.com/immanueltella-web/quantum-media-os./issues/1",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 94,
+      "createdAt": "2026-09-13T20:11:52Z",
+      "reward": {
+        "raw": "3 USDC",
+        "amount": 3,
+        "currency": "USDC",
+        "estimatedUsd": 3
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 88
+    },
+    {
       "id": 6863126172,
       "number": 809,
       "repoFullName": "ZecHub/zec-bounties",
@@ -655,7 +728,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.1,
+      "ageDays": 8.6,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
@@ -671,7 +744,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9.9,
+      "ageDays": 10.4,
       "createdAt": "2026-12-06T11:00:25Z",
       "reward": null,
       "isHoneypot": false,
@@ -679,54 +752,64 @@
       "winnabilityScore": 88
     },
     {
-      "id": 7046020819,
-      "number": 4114,
-      "repoFullName": "github/github-mcp-server",
-      "title": "Add ryder777777/darwin-omega-wealth-swarm to the GitHub MCP Registry (curation request)",
-      "url": "https://github.com/github/github-mcp-server/issues/4114",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-16T07:06:50Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7045748675,
-      "number": 2227,
-      "repoFullName": "stacklok/toolhive-catalog",
-      "title": "Add Genesis Sovereign x402 Gateway (Web3 Security & Market Intel)",
-      "url": "https://github.com/stacklok/toolhive-catalog/issues/2227",
+      "id": 6761143840,
+      "number": 1449,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1345",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449",
       "labels": [
-        "needs-triage"
+        "bounty"
       ],
-      "comments": 0,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-16T06:48:31Z",
+      "ageDays": 13.6,
+      "createdAt": "2026-12-03T04:57:08Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 87
+      "winnabilityScore": 82
     },
     {
-      "id": 7045748422,
-      "number": 4901,
-      "repoFullName": "cline/mcp-marketplace",
-      "title": "[Server Submission]: Genesis Sovereign x402 Gateway (Web3 Security & Market Intel)",
-      "url": "https://github.com/cline/mcp-marketplace/issues/4901",
-      "labels": [],
-      "comments": 0,
+      "id": 6785902452,
+      "number": 569,
+      "repoFullName": "jarvismorphe/jarvis-patches",
+      "title": "Slay the Spire (com.humble.SlayTheSpire)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/569",
+      "labels": [
+        "request-feed",
+        "bounty",
+        "ai-patch-ran",
+        "ai-patch"
+      ],
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-16T06:48:30Z",
+      "ageDays": 12.6,
+      "createdAt": "2026-12-04T06:01:03Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 87
+      "winnabilityScore": 82
+    },
+    {
+      "id": 6785760254,
+      "number": 147,
+      "repoFullName": "jarvismorphe/jarvis-patches",
+      "title": "My OldBoy! - GBC Emulator (com.fastemulator.gbc)",
+      "url": "https://github.com/jarvismorphe/jarvis-patches/issues/147",
+      "labels": [
+        "request-feed",
+        "bounty",
+        "ai-patch-ran",
+        "ai-patch"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 12.6,
+      "createdAt": "2026-12-04T05:50:09Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 82
     },
     {
       "id": 6882034596,
@@ -737,7 +820,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 7.4,
+      "ageDays": 7.9,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
@@ -745,22 +828,42 @@
       "winnabilityScore": 82
     },
     {
-      "id": 7026587598,
-      "number": 1470,
-      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1378",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470",
+      "id": 6956952522,
+      "number": 3069,
+      "repoFullName": "Ndifreke000/stellar-insights",
+      "title": "Frontend: chart accessibility (data tables and keyboard focus)",
+      "url": "https://github.com/Ndifreke000/stellar-insights/issues/3069",
       "labels": [
-        "bounty"
+        "frontend",
+        "accessibility",
+        "difficulty: medium"
       ],
-      "comments": 3,
+      "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.8,
-      "createdAt": "2026-12-15T12:38:41Z",
+      "ageDays": 4.8,
+      "createdAt": "2026-12-12T00:19:42Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 79
+      "winnabilityScore": 76
+    },
+    {
+      "id": 6917426424,
+      "number": 57,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: neonforge-x402-node.onrender.com",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/57",
+      "labels": [
+        "seller-submission"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 6.4,
+      "createdAt": "2026-12-10T10:04:01Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 76
     },
     {
       "id": 6868000035,
@@ -771,110 +874,12 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 7.9,
+      "ageDays": 8.4,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 76
-    },
-    {
-      "id": 6641790225,
-      "number": 1,
-      "repoFullName": "hanzoai/vm",
-      "title": "[Intern] MicroVM cold-boot vs checkpoint-restore benchmark & smoke harness",
-      "url": "https://github.com/hanzoai/vm/issues/1",
-      "labels": [
-        "bounty",
-        "intern"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 19,
-      "createdAt": "2026-11-27T07:10:43Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6414528988,
-      "number": 68,
-      "repoFullName": "hanzoai/engine",
-      "title": "zkML and zkVM proofs for small models and decisions",
-      "url": "https://github.com/hanzoai/engine/issues/68",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "research",
-        "decentralized",
-        "proof-of-ai",
-        "hip-1350"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 30.1,
-      "createdAt": "2026-11-16T05:00:40Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6388280338,
-      "number": 8,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 31.9,
-      "createdAt": "2026-11-14T09:43:16Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6322469674,
-      "number": 609,
-      "repoFullName": "ZecHub/zec-bounties",
-      "title": "bug(nav): \"My Bounties\" menu link goes to /teams/bounties and shows \"Team not found\"",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/609",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 35.1,
-      "createdAt": "2026-11-11T05:40:26Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6223737041,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
-      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
-      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 8,
-      "hasAssignee": false,
-      "ageDays": 40.8,
-      "createdAt": "2026-11-05T13:04:04Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 73
     }
   ]
 }
