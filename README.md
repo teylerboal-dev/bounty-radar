@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-15T17:24:29.960Z` · Scanned **44** issues, blocked **2** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-16T08:13:30.664Z` · Scanned **90** issues, blocked **12** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 93 | Unpriced | `XHToken/Spark-X2.6` | [#39 HER Hack-Astron #9 \| Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/XHToken/Spark-X2.6/issues/39) | 0 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6714 [Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6714) | 0 |
-| 93 | Unpriced | `Ikalus1988/MisakaNet` | [#6715 [Bounty] `appropriate shell way` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6715) | 0 |
-| 87 | Unpriced | `SPLURT-Station/S.P.L.U.R.T-tg` | [#1470 [BOUNTY] Suggestion #1378](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470) | 2 |
-| 87 | Unpriced | `Ikalus1988/MisakaNet` | [#6713 [Bounty] `pattern powershell` — answer 3 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6713) | 1 |
-| 82 | Unpriced | `jarvismorphe/jarvis-patches` | [#568 FL Studio Mobile (com.imageline.FLM)](https://github.com/jarvismorphe/jarvis-patches/issues/568) | 2 |
-| 81 | Unpriced | `cline/mcp-marketplace` | [#4875 [Server Submission]: AgentEarn MCP — verification-ranked paid opportunities fe](https://github.com/cline/mcp-marketplace/issues/4875) | 1 |
-| 79 | Unpriced | `Ikalus1988/MisakaNet` | [#6664 [Bounty] answer 4 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6664) | 4 |
-| 74 | **5 USDC** | `siccfo/sic-escrow` | [#2 Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC](https://github.com/siccfo/sic-escrow/issues/2) | 8 |
-| 68 | **$600** | `Clawland-AI/clawland-fleet` | [#16 Fleet dashboard bounty: live service integration scope](https://github.com/Clawland-AI/clawland-fleet/issues/16) | 9 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#24 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/24) | 2 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#22 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/22) | 1 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#23 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/23) | 1 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#4 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [](https://github.com/digitopia376-sketch/bounty-board/issues/4) | 2 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#5 [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.li](https://github.com/digitopia376-sketch/bounty-board/issues/5) | 1 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#6 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $30](https://github.com/digitopia376-sketch/bounty-board/issues/6) | 2 |
+| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#20 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4439 — [Bounty] [BOUNTY $925](https://github.com/digitopia376-sketch/bounty-board/issues/20) | 1 |
+| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#19 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4440 — [Bounty] [BOUNTY $925](https://github.com/digitopia376-sketch/bounty-board/issues/19) | 1 |
+| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#3 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4431 — [Bounty] Bounty W1-3 ](https://github.com/digitopia376-sketch/bounty-board/issues/3) | 1 |
+| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#21 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4438 — [Bounty] [BOUNTY $925](https://github.com/digitopia376-sketch/bounty-board/issues/21) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
