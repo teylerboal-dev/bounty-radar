@@ -1,58 +1,8 @@
 {
-  "generatedAt": "2026-12-17T12:00:46.788Z",
-  "totalScanned": 97,
-  "honeypotsBlocked": 16,
+  "generatedAt": "2026-12-17T21:35:59.999Z",
+  "totalScanned": 93,
+  "honeypotsBlocked": 15,
   "results": [
-    {
-      "id": 7074110900,
-      "number": 55,
-      "repoFullName": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New ",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/55",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-17T09:20:33Z",
-      "reward": {
-        "raw": "$5,000",
-        "amount": 5000,
-        "currency": "USD",
-        "estimatedUsd": 5000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7071782153,
-      "number": 52,
-      "repoFullName": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportuni",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/52",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.2,
-      "createdAt": "2026-12-17T07:03:28Z",
-      "reward": {
-        "raw": "$5,000",
-        "amount": 5000,
-        "currency": "USD",
-        "estimatedUsd": 5000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
     {
       "id": 7074112171,
       "number": 57,
@@ -65,9 +15,9 @@
         "open",
         "claimed"
       ],
-      "comments": 1,
+      "comments": 4,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.5,
       "createdAt": "2026-12-17T09:20:38Z",
       "reward": {
         "raw": "$430",
@@ -80,147 +30,21 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7073528919,
-      "number": 71,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/71",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-17T08:48:39Z",
-      "reward": {
-        "raw": "$430",
-        "amount": 430,
-        "currency": "USD",
-        "estimatedUsd": 430
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7073546604,
-      "number": 54,
+      "id": 7082144742,
+      "number": 61,
       "repoFullName": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/54",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-17T08:49:39Z",
-      "reward": {
-        "raw": "$430",
-        "amount": 430,
-        "currency": "USD",
-        "estimatedUsd": 430
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7064816639,
-      "number": 65,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/65",
+      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go pa",
+      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/61",
       "labels": [
         "bounty",
         "lang:python",
         "open",
         "claimed"
       ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.5,
-      "createdAt": "2026-12-16T22:49:54Z",
-      "reward": {
-        "raw": "$150",
-        "amount": 150,
-        "currency": "USD",
-        "estimatedUsd": 150
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7074111565,
-      "number": 56,
-      "repoFullName": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (E",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/56",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-17T09:20:36Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7072768161,
-      "number": 70,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN) + https.md zh-CN translation — p",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/70",
-      "labels": [
-        "bounty",
-        "open",
-        "claimed",
-        "lang:go"
-      ],
-      "comments": 2,
+      "comments": 1,
       "hasAssignee": false,
       "ageDays": 0.2,
-      "createdAt": "2026-12-17T08:04:15Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7072859830,
-      "number": 53,
-      "repoFullName": "saidanihocine063-lab/floky-board",
-      "title": "[BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN",
-      "url": "https://github.com/saidanihocine063-lab/floky-board/issues/53",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.2,
-      "createdAt": "2026-12-17T08:09:25Z",
+      "createdAt": "2026-12-17T16:00:15Z",
       "reward": {
         "raw": "$50",
         "amount": 50,
@@ -240,7 +64,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2.4,
+      "ageDays": 2.8,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -261,7 +85,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8,
+      "ageDays": 8.4,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -285,7 +109,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2,
+      "ageDays": 2.4,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -308,7 +132,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2.8,
+      "ageDays": 3.2,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -332,7 +156,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9.6,
+      "ageDays": 10,
       "createdAt": "2026-12-07T22:30:59Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -355,7 +179,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9.7,
+      "ageDays": 10.1,
       "createdAt": "2026-12-07T20:00:25Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -379,7 +203,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3,
+      "ageDays": 3.4,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -402,7 +226,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3,
+      "ageDays": 3.4,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -426,7 +250,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9.6,
+      "ageDays": 10,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -449,7 +273,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 9.8,
+      "ageDays": 10.2,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -472,7 +296,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 16.5,
+      "ageDays": 16.9,
       "createdAt": "2026-12-01T00:00:21Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -495,7 +319,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 16.5,
+      "ageDays": 16.9,
       "createdAt": "2026-12-01T00:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -518,7 +342,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 42,
+      "ageDays": 42.4,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -541,7 +365,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 42,
+      "ageDays": 42.4,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -565,7 +389,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 23.8,
+      "ageDays": 24.2,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -589,7 +413,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 23.8,
+      "ageDays": 24.2,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -612,7 +436,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 42,
+      "ageDays": 42.4,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -633,7 +457,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9.3,
+      "ageDays": 9.7,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
@@ -649,12 +473,88 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11,
+      "ageDays": 11.4,
       "createdAt": "2026-12-06T11:00:25Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 88
+    },
+    {
+      "id": 7073188457,
+      "number": 514,
+      "repoFullName": "OracleDesk/OracleDesk-SmartContract",
+      "title": "Allow multiple bounty funders and stop first-funder griefing of resolution bounties",
+      "url": "https://github.com/OracleDesk/OracleDesk-SmartContract/issues/514",
+      "labels": [
+        "complexity/large",
+        "contracts",
+        "area: resolver-economics",
+        "complexity: high",
+        "type: security"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.5,
+      "createdAt": "2026-12-17T08:28:19Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 6908471857,
+      "number": 1462,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1359",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 7.9,
+      "createdAt": "2026-12-09T23:50:36Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 82
+    },
+    {
+      "id": 6969033788,
+      "number": 1466,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1369",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1466",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 5.1,
+      "createdAt": "2026-12-12T18:19:06Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 82
+    },
+    {
+      "id": 6908457345,
+      "number": 1461,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1311",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 7.9,
+      "createdAt": "2026-12-09T23:49:35Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 82
     },
     {
       "id": 6882034596,
@@ -665,12 +565,30 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 8.6,
+      "ageDays": 9,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
+    },
+    {
+      "id": 7026587598,
+      "number": 1470,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1378",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 2.4,
+      "createdAt": "2026-12-15T12:38:41Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
     },
     {
       "id": 6868000035,
@@ -681,35 +599,12 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 9.1,
+      "ageDays": 9.5,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 76
-    },
-    {
-      "id": 6414435503,
-      "number": 12,
-      "repoFullName": "zoo-apps/papers",
-      "title": "Open decentralized inference network",
-      "url": "https://github.com/zoo-apps/papers/issues/12",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "inference",
-        "p0",
-        "research",
-        "hip-1350"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 31.3,
-      "createdAt": "2026-11-16T04:52:04Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
     },
     {
       "id": 6388280338,
@@ -720,7 +615,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 33.1,
+      "ageDays": 33.5,
       "createdAt": "2026-11-14T09:43:16Z",
       "reward": null,
       "isHoneypot": false,
@@ -736,7 +631,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 36.3,
+      "ageDays": 36.7,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
@@ -754,7 +649,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 42,
+      "ageDays": 42.4,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -767,6 +662,24 @@
       "winnabilityScore": 73
     },
     {
+      "id": 5634527254,
+      "number": 1261,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1247",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1261",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 79.2,
+      "createdAt": "2026-09-29T17:35:20Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 72
+    },
+    {
       "id": 5299734998,
       "number": 3,
       "repoFullName": "KenzyNuel/zechub",
@@ -777,12 +690,44 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 108,
+      "ageDays": 108.4,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 72
+    },
+    {
+      "id": 6299058728,
+      "number": 4,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 37.8,
+      "createdAt": "2026-11-10T02:36:32Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
+    },
+    {
+      "id": 6754837481,
+      "number": 42,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: questionnaire-faculty-beauty-generator.trycloudflare.com — x402 Code Audit Desk (Base & Solana USDC)",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/42",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 15,
+      "createdAt": "2026-12-02T21:24:33Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
     },
     {
       "id": 6679421857,
@@ -793,7 +738,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 17.9,
+      "ageDays": 18.3,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -811,35 +756,12 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 136.7,
+      "ageDays": 137.1,
       "createdAt": "2026-08-02T19:40:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 58
-    },
-    {
-      "id": 1857824443,
-      "number": 46,
-      "repoFullName": "flowdriveai/flowpilot",
-      "title": "BOUNTY $100: Research about usb host mode on android and reasons and fix for why `missed cycles` happen.",
-      "url": "https://github.com/flowdriveai/flowpilot/issues/46",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 7,
-      "hasAssignee": false,
-      "ageDays": 1215.7,
-      "createdAt": "2023-08-19T18:06:24Z",
-      "reward": {
-        "raw": "$100",
-        "amount": 100,
-        "currency": "USD",
-        "estimatedUsd": 100
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 56
     },
     {
       "id": 4502638273,
@@ -850,7 +772,7 @@
       "labels": [],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 209,
+      "ageDays": 209.4,
       "createdAt": "2026-05-22T12:36:30Z",
       "reward": null,
       "isHoneypot": false,
@@ -871,12 +793,28 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 2091.9,
+      "ageDays": 2092.3,
       "createdAt": "2021-03-26T13:19:21Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 49
+    },
+    {
+      "id": 6299440541,
+      "number": 5,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 37.8,
+      "createdAt": "2026-11-10T03:11:45Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 44
     }
   ]
 }
