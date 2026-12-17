@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-17T03:46:15.240Z` · Scanned **93** issues, blocked **23** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-17T12:00:46.788Z` · Scanned **97** issues, blocked **16** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$925** | `digitopia376-sketch/bounty-board` | [#1 [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 ](https://github.com/digitopia376-sketch/bounty-board/issues/1) | 0 |
-| 100 | **$300** | `saidanihocine063-lab/floky-board` | [#50 [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300](https://github.com/saidanihocine063-lab/floky-board/issues/50) | 0 |
-| 100 | **$300** | `saidanihocine063-lab/floky-board` | [#48 [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300](https://github.com/saidanihocine063-lab/floky-board/issues/48) | 0 |
-| 100 | **$250** | `Agstp08/muse-app-builder` | [#97 [TASK_FOR_RUMI] #T41 make.fun GRATIS: Sharpe desk $250, DONE+submit 22 Des seb](https://github.com/Agstp08/muse-app-builder/issues/97) | 0 |
-| 100 | **$200** | `saidanihocine063-lab/floky-board` | [#49 [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200](https://github.com/saidanihocine063-lab/floky-board/issues/49) | 0 |
-| 100 | **$150** | `saidanihocine063-lab/floky-board` | [#51 [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150](https://github.com/saidanihocine063-lab/floky-board/issues/51) | 0 |
-| 100 | **$150** | `digitopia376-sketch/bounty-board` | [#65 [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20](https://github.com/digitopia376-sketch/bounty-board/issues/65) | 1 |
-| 100 | **$25** | `bad-antics/lateralus-lang` | [#2131 [bounty] Python port — Korselt criterion Carmichael number scanner (OEIS A0029](https://github.com/bad-antics/lateralus-lang/issues/2131) | 0 |
+| 100 | **$5,000** | `saidanihocine063-lab/floky-board` | [#55 [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $50](https://github.com/saidanihocine063-lab/floky-board/issues/55) | 0 |
+| 100 | **$5,000** | `saidanihocine063-lab/floky-board` | [#52 [BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-elo](https://github.com/saidanihocine063-lab/floky-board/issues/52) | 0 |
+| 100 | **$430** | `saidanihocine063-lab/floky-board` | [#57 [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430](https://github.com/saidanihocine063-lab/floky-board/issues/57) | 1 |
+| 100 | **$430** | `digitopia376-sketch/bounty-board` | [#71 [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17](https://github.com/digitopia376-sketch/bounty-board/issues/71) | 0 |
+| 100 | **$430** | `saidanihocine063-lab/floky-board` | [#54 [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena](https://github.com/saidanihocine063-lab/floky-board/issues/54) | 0 |
+| 100 | **$150** | `digitopia376-sketch/bounty-board` | [#65 [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20](https://github.com/digitopia376-sketch/bounty-board/issues/65) | 2 |
+| 100 | **$50** | `saidanihocine063-lab/floky-board` | [#56 [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] ](https://github.com/saidanihocine063-lab/floky-board/issues/56) | 0 |
+| 100 | **$50** | `digitopia376-sketch/bounty-board` | [#70 [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-](https://github.com/digitopia376-sketch/bounty-board/issues/70) | 2 |
+| 100 | **$50** | `saidanihocine063-lab/floky-board` | [#53 [BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#](https://github.com/saidanihocine063-lab/floky-board/issues/53) | 0 |
 | 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
-| 100 | **0.2 ZEC** | `ZecHub/zechub-wiki` | [#1383 Review request: 30 ZecHub Wiki fixes and one combined bounty](https://github.com/ZecHub/zechub-wiki/issues/1383) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
