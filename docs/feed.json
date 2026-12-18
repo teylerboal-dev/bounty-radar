@@ -1,45 +1,28 @@
 {
-  "generatedAt": "2026-12-18T11:43:17.794Z",
-  "totalScanned": 93,
-  "honeypotsBlocked": 11,
+  "generatedAt": "2026-12-18T17:00:56.869Z",
+  "totalScanned": 81,
+  "honeypotsBlocked": 17,
   "results": [
     {
-      "id": 7047656475,
-      "number": 1263,
-      "repoFullName": "Stellabill/stellabill-contracts",
-      "title": "[Critical] Unauthenticated admin takeover via zero-quorum governance proposal + full vault drain",
-      "url": "https://github.com/Stellabill/stellabill-contracts/issues/1263",
-      "labels": [],
+      "id": 7102922064,
+      "number": 114,
+      "repoFullName": "Directcode2/floky-board",
+      "title": "[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi",
+      "url": "https://github.com/Directcode2/floky-board/issues/114",
+      "labels": [
+        "bounty",
+        "open",
+        "lang:python"
+      ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 2.1,
-      "createdAt": "2026-12-16T08:46:39Z",
+      "ageDays": 0.1,
+      "createdAt": "2026-12-18T13:26:03Z",
       "reward": {
-        "raw": "$20,000",
-        "amount": 20000,
+        "raw": "$100",
+        "amount": 100,
         "currency": "USD",
-        "estimatedUsd": 20000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7034047449,
-      "number": 6,
-      "repoFullName": "tdpeta754-design/ai-micropayment-network",
-      "title": "[Bug Bounty][Critical] PaymentRouter: anyone can drain any approver's USDC - no payer authorization (private routes unreachable)",
-      "url": "https://github.com/tdpeta754-design/ai-micropayment-network/issues/6",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 2.7,
-      "createdAt": "2026-12-15T18:25:49Z",
-      "reward": {
-        "raw": "1000 USDC",
-        "amount": 1000,
-        "currency": "USDC",
-        "estimatedUsd": 1000
+        "estimatedUsd": 100
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -54,7 +37,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.3,
+      "ageDays": 3.6,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -75,7 +58,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9,
+      "ageDays": 9.2,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -99,7 +82,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3,
+      "ageDays": 3.2,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -122,7 +105,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.8,
+      "ageDays": 4,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -146,7 +129,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.6,
+      "ageDays": 10.8,
       "createdAt": "2026-12-07T22:30:59Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -169,7 +152,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.7,
+      "ageDays": 10.9,
       "createdAt": "2026-12-07T20:00:25Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -193,7 +176,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4,
+      "ageDays": 4.2,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -216,7 +199,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4,
+      "ageDays": 4.2,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -240,57 +223,13 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.6,
+      "ageDays": 10.8,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
         "amount": 0.025,
         "currency": "ZEC",
         "estimatedUsd": 1.13
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7099544711,
-      "number": 56,
-      "repoFullName": "satohubai/onchain-agents",
-      "title": "[add] Genesis Sovereign x402",
-      "url": "https://github.com/satohubai/onchain-agents/issues/56",
-      "labels": [
-        "add-project"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-18T10:12:03Z",
-      "reward": {
-        "raw": "$0.001",
-        "amount": 0.001,
-        "currency": "USD",
-        "estimatedUsd": 0.001
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7099544367,
-      "number": 10152,
-      "repoFullName": "chatmcp/mcpso",
-      "title": "Submit Remote MCP Server: Genesis Sovereign x402 (33 Web3 Security & Market Intel Endpoints — USDC on Base)",
-      "url": "https://github.com/chatmcp/mcpso/issues/10152",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-18T10:12:02Z",
-      "reward": {
-        "raw": "$0.001",
-        "amount": 0.001,
-        "currency": "USD",
-        "estimatedUsd": 0.001
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -307,7 +246,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 10.8,
+      "ageDays": 11,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -330,7 +269,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 17.5,
+      "ageDays": 17.7,
       "createdAt": "2026-12-01T00:00:21Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -353,7 +292,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 17.5,
+      "ageDays": 17.7,
       "createdAt": "2026-12-01T00:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -376,7 +315,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 42.9,
+      "ageDays": 43.2,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -399,7 +338,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 42.9,
+      "ageDays": 43.2,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -423,7 +362,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 24.8,
+      "ageDays": 25,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -447,7 +386,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 24.7,
+      "ageDays": 25,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -468,7 +407,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.3,
+      "ageDays": 10.5,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
@@ -484,7 +423,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12,
+      "ageDays": 12.3,
       "createdAt": "2026-12-06T11:00:25Z",
       "reward": null,
       "isHoneypot": false,
@@ -500,33 +439,12 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 9.6,
+      "ageDays": 9.8,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
-    },
-    {
-      "id": 1160500894,
-      "number": 44,
-      "repoFullName": "xqq/mpegts.js",
-      "title": "Support non HTML-5 devices",
-      "url": "https://github.com/xqq/mpegts.js/issues/44",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 1748.4,
-      "createdAt": "2022-03-06T02:42:58Z",
-      "reward": {
-        "raw": "$1,000",
-        "amount": 1000,
-        "currency": "USD",
-        "estimatedUsd": 1000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 77
     },
     {
       "id": 6868000035,
@@ -537,52 +455,12 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 10.1,
+      "ageDays": 10.3,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 76
-    },
-    {
-      "id": 6942804133,
-      "number": 16,
-      "repoFullName": "janzeerOrg/janzeer-sdk-python",
-      "title": "[50 JNZ] Telegram bot example",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 7,
-      "createdAt": "2026-12-11T10:49:22Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6942793395,
-      "number": 11,
-      "repoFullName": "janzeerOrg/janzeer-node",
-      "title": "[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard",
-      "url": "https://github.com/janzeerOrg/janzeer-node/issues/11",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 7,
-      "createdAt": "2026-12-11T10:48:44Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
     },
     {
       "id": 6322469674,
@@ -593,7 +471,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 37.3,
+      "ageDays": 37.5,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
@@ -611,7 +489,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 42.9,
+      "ageDays": 43.2,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -634,7 +512,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 42.9,
+      "ageDays": 43.2,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -647,24 +525,6 @@
       "winnabilityScore": 73
     },
     {
-      "id": 5634527254,
-      "number": 1261,
-      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1247",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1261",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 79.8,
-      "createdAt": "2026-09-29T17:35:20Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 72
-    },
-    {
       "id": 5299734998,
       "number": 3,
       "repoFullName": "KenzyNuel/zechub",
@@ -675,7 +535,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 109,
+      "ageDays": 109.2,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
@@ -691,7 +551,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 18.9,
+      "ageDays": 19.1,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -709,89 +569,12 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 137.7,
+      "ageDays": 137.9,
       "createdAt": "2026-08-02T19:40:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 58
-    },
-    {
-      "id": 2031552124,
-      "number": 41,
-      "repoFullName": "meliy-meyada/github-finder-app",
-      "title": "axios-0.26.1.tgz: 39 vulnerabilities (highest severity is: 9.3)",
-      "url": "https://github.com/meliy-meyada/github-finder-app/issues/41",
-      "labels": [
-        "Mend: dependency security vulnerability"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1106.6,
-      "createdAt": "2023-12-07T21:23:45Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 51
-    },
-    {
-      "id": 2339860919,
-      "number": 81,
-      "repoFullName": "zigzagdev/FrontLaravel",
-      "title": "axios-1.5.0.tgz: 52 vulnerabilities (highest severity is: 9.3)",
-      "url": "https://github.com/zigzagdev/FrontLaravel/issues/81",
-      "labels": [
-        "Mend: dependency security vulnerability"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 924.1,
-      "createdAt": "2024-06-07T08:11:09Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 51
-    },
-    {
-      "id": 4470106994,
-      "number": 79,
-      "repoFullName": "Reqrefusion/FreeCAD-Documentation-Project",
-      "title": "PartDesign Workbench: Adding Missing Information",
-      "url": "https://github.com/Reqrefusion/FreeCAD-Documentation-Project/issues/79",
-      "labels": [
-        "documentation",
-        "Bounty",
-        "Reward",
-        "$$$",
-        "€€€"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 213.9,
-      "createdAt": "2026-05-18T14:49:56Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 49
-    },
-    {
-      "id": 33705009,
-      "number": 16,
-      "repoFullName": "dionyziz/minireddit",
-      "title": "Mobile support",
-      "url": "https://github.com/dionyziz/minireddit/issues/16",
-      "labels": [
-        "enhancement",
-        "bounty"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 4598.7,
-      "createdAt": "2014-05-16T20:01:14Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 49
     },
     {
       "id": 4502638273,
@@ -802,7 +585,7 @@
       "labels": [],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 210,
+      "ageDays": 210.2,
       "createdAt": "2026-05-22T12:36:30Z",
       "reward": null,
       "isHoneypot": false,
@@ -823,12 +606,30 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 2092.9,
+      "ageDays": 2093.2,
       "createdAt": "2021-03-26T13:19:21Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 49
+    },
+    {
+      "id": 5005349859,
+      "number": 348,
+      "repoFullName": "anatolykoptev/go-job",
+      "title": "Most HTML-scraping connectors bypass stealth entirely — standardise on ox-browser POST /fetch",
+      "url": "https://github.com/anatolykoptev/go-job/issues/348",
+      "labels": [
+        "followup"
+      ],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 142.5,
+      "createdAt": "2026-07-29T04:12:56Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 42
     }
   ]
 }

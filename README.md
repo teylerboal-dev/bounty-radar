@@ -27,12 +27,11 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-18T11:43:17.794Z` · Scanned **93** issues, blocked **11** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-18T17:00:56.869Z` · Scanned **81** issues, blocked **17** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$20,000** | `Stellabill/stellabill-contracts` | [#1263 [Critical] Unauthenticated admin takeover via zero-quorum governance proposal ](https://github.com/Stellabill/stellabill-contracts/issues/1263) | 1 |
-| 100 | **1000 USDC** | `tdpeta754-design/ai-micropayment-network` | [#6 [Bug Bounty][Critical] PaymentRouter: anyone can drain any approver's USDC - n](https://github.com/tdpeta754-design/ai-micropayment-network/issues/6) | 1 |
+| 100 | **$100** | `Directcode2/floky-board` | [#114 [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpo](https://github.com/Directcode2/floky-board/issues/114) | 1 |
 | 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
 | 100 | **0.2 ZEC** | `ZecHub/zechub-wiki` | [#1383 Review request: 30 ZecHub Wiki fixes and one combined bounty](https://github.com/ZecHub/zechub-wiki/issues/1383) | 0 |
 | 100 | **0.05 ZEC** | `panoskokmotos/panoskokmotos` | [#40 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/panoskokmotos/panoskokmotos/issues/40) | 0 |
@@ -41,6 +40,7 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 | 100 | **0.047 ZEC** | `Adeolu05/zec-bounty-alerts` | [#51 ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, B](https://github.com/Adeolu05/zec-bounty-alerts/issues/51) | 0 |
 | 100 | **0.029 ZEC** | `panoskokmotos/panoskokmotos` | [#39 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 48 (0.029](https://github.com/panoskokmotos/panoskokmotos/issues/39) | 0 |
 | 100 | **0.029 ZEC** | `Adeolu05/zec-bounty-alerts` | [#54 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 48 (0.029](https://github.com/Adeolu05/zec-bounty-alerts/issues/54) | 0 |
+| 100 | **0.025 ZEC** | `panoskokmotos/panoskokmotos` | [#37 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 47 (0.025](https://github.com/panoskokmotos/panoskokmotos/issues/37) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
