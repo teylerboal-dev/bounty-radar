@@ -1,8 +1,58 @@
 {
-  "generatedAt": "2026-12-18T17:00:56.869Z",
-  "totalScanned": 81,
-  "honeypotsBlocked": 17,
+  "generatedAt": "2026-12-18T21:24:08.556Z",
+  "totalScanned": 96,
+  "honeypotsBlocked": 15,
   "results": [
+    {
+      "id": 7102921023,
+      "number": 112,
+      "repoFullName": "Directcode2/floky-board",
+      "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on ",
+      "url": "https://github.com/Directcode2/floky-board/issues/112",
+      "labels": [
+        "bounty",
+        "open",
+        "lang:python"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-18T13:26:00Z",
+      "reward": {
+        "raw": "$5,000",
+        "amount": 5000,
+        "currency": "USD",
+        "estimatedUsd": 5000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7102921540,
+      "number": 113,
+      "repoFullName": "Directcode2/floky-board",
+      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
+      "url": "https://github.com/Directcode2/floky-board/issues/113",
+      "labels": [
+        "bounty",
+        "open",
+        "lang:python"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-18T13:26:01Z",
+      "reward": {
+        "raw": "$2,000",
+        "amount": 2000,
+        "currency": "USD",
+        "estimatedUsd": 2000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
     {
       "id": 7102922064,
       "number": 114,
@@ -16,13 +66,38 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-18T13:26:03Z",
       "reward": {
         "raw": "$100",
         "amount": 100,
         "currency": "USD",
         "estimatedUsd": 100
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7102920359,
+      "number": 111,
+      "repoFullName": "Directcode2/floky-board",
+      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit",
+      "url": "https://github.com/Directcode2/floky-board/issues/111",
+      "labels": [
+        "bounty",
+        "open",
+        "lang:python"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-18T13:25:58Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -37,7 +112,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.6,
+      "ageDays": 3.8,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -58,7 +133,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9.2,
+      "ageDays": 9.4,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -82,7 +157,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.2,
+      "ageDays": 3.4,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -105,7 +180,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4,
+      "ageDays": 4.2,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -129,7 +204,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.8,
+      "ageDays": 11,
       "createdAt": "2026-12-07T22:30:59Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -152,7 +227,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.9,
+      "ageDays": 11.1,
       "createdAt": "2026-12-07T20:00:25Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -176,7 +251,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.2,
+      "ageDays": 4.4,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -199,7 +274,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.2,
+      "ageDays": 4.4,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -223,7 +298,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.8,
+      "ageDays": 11,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -246,7 +321,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 11,
+      "ageDays": 11.2,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -259,6 +334,29 @@
       "winnabilityScore": 98
     },
     {
+      "id": 7040547377,
+      "number": 77,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: claim-window-data.pages.dev",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/77",
+      "labels": [
+        "free list"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 2.9,
+      "createdAt": "2026-12-16T00:33:35Z",
+      "reward": {
+        "raw": "0.01 USDC",
+        "amount": 0.01,
+        "currency": "USDC",
+        "estimatedUsd": 0.01
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 97
+    },
+    {
       "id": 6708950539,
       "number": 44,
       "repoFullName": "Adeolu05/zec-bounty-alerts",
@@ -269,7 +367,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 17.7,
+      "ageDays": 17.9,
       "createdAt": "2026-12-01T00:00:21Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -292,7 +390,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 17.7,
+      "ageDays": 17.9,
       "createdAt": "2026-12-01T00:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -315,7 +413,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 43.2,
+      "ageDays": 43.3,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -338,7 +436,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 43.2,
+      "ageDays": 43.3,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -362,7 +460,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 25,
+      "ageDays": 25.2,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -386,7 +484,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 25,
+      "ageDays": 25.1,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -407,7 +505,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.5,
+      "ageDays": 10.7,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
@@ -423,7 +521,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12.3,
+      "ageDays": 12.4,
       "createdAt": "2026-12-06T11:00:25Z",
       "reward": null,
       "isHoneypot": false,
@@ -439,12 +537,67 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 9.8,
+      "ageDays": 10,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
+    },
+    {
+      "id": 6917426424,
+      "number": 57,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: neonforge-x402-node.onrender.com",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/57",
+      "labels": [
+        "seller-submission",
+        "free list"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 8.5,
+      "createdAt": "2026-12-10T10:04:01Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 76
+    },
+    {
+      "id": 6825229968,
+      "number": 48,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: x402-tools.tablesnap-studio.workers.dev",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/48",
+      "labels": [
+        "free list"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 12.5,
+      "createdAt": "2026-12-06T09:49:47Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 76
+    },
+    {
+      "id": 6824847907,
+      "number": 47,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: x402.iafri.com",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/47",
+      "labels": [
+        "free list"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 12.5,
+      "createdAt": "2026-12-06T09:11:47Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 76
     },
     {
       "id": 6868000035,
@@ -455,12 +608,35 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 10.3,
+      "ageDays": 10.5,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 76
+    },
+    {
+      "id": 6821226181,
+      "number": 3,
+      "repoFullName": "siccfo/sic-escrow",
+      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "url": "https://github.com/siccfo/sic-escrow/issues/3",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 9,
+      "hasAssignee": false,
+      "ageDays": 12.8,
+      "createdAt": "2026-12-06T02:54:30Z",
+      "reward": {
+        "raw": "5 USDC",
+        "amount": 5,
+        "currency": "USDC",
+        "estimatedUsd": 5
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
     },
     {
       "id": 6322469674,
@@ -471,7 +647,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 37.5,
+      "ageDays": 37.7,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
@@ -489,7 +665,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 43.2,
+      "ageDays": 43.3,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -512,7 +688,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 43.2,
+      "ageDays": 43.3,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -535,12 +711,30 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 109.2,
+      "ageDays": 109.4,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 72
+    },
+    {
+      "id": 6754837481,
+      "number": 42,
+      "repoFullName": "neilkpatel/whatagentsbuy",
+      "title": "Seller submission: questionnaire-faculty-beauty-generator.trycloudflare.com — x402 Code Audit Desk (Base & Solana USDC)",
+      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/42",
+      "labels": [
+        "free list"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 16,
+      "createdAt": "2026-12-02T21:24:33Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
     },
     {
       "id": 6679421857,
@@ -551,12 +745,32 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 19.1,
+      "ageDays": 19.3,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 68
+    },
+    {
+      "id": 6942804133,
+      "number": 16,
+      "repoFullName": "janzeerOrg/janzeer-sdk-python",
+      "title": "[50 JNZ] Telegram bot example",
+      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 7.4,
+      "createdAt": "2026-12-11T10:49:22Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 58
     },
     {
       "id": 5044153162,
@@ -569,7 +783,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 137.9,
+      "ageDays": 138.1,
       "createdAt": "2026-08-02T19:40:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -585,7 +799,7 @@
       "labels": [],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 210.2,
+      "ageDays": 210.4,
       "createdAt": "2026-05-22T12:36:30Z",
       "reward": null,
       "isHoneypot": false,
@@ -606,7 +820,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 2093.2,
+      "ageDays": 2093.3,
       "createdAt": "2021-03-26T13:19:21Z",
       "reward": null,
       "isHoneypot": false,
@@ -624,7 +838,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 142.5,
+      "ageDays": 142.7,
       "createdAt": "2026-07-29T04:12:56Z",
       "reward": null,
       "isHoneypot": false,
