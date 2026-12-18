@@ -27,12 +27,12 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-18T02:59:11.429Z` · Scanned **90** issues, blocked **9** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-18T11:43:17.794Z` · Scanned **93** issues, blocked **11** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$150** | `saidanihocine063-lab/floky-board` | [#44 [BOUNTY $150] digitopia376-sketch/bounty-board#65 — [BOUNTY $150] bad-antics/l](https://github.com/saidanihocine063-lab/floky-board/issues/44) | 2 |
-| 100 | **$50** | `saidanihocine063-lab/floky-board` | [#61 [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] ](https://github.com/saidanihocine063-lab/floky-board/issues/61) | 2 |
+| 100 | **$20,000** | `Stellabill/stellabill-contracts` | [#1263 [Critical] Unauthenticated admin takeover via zero-quorum governance proposal ](https://github.com/Stellabill/stellabill-contracts/issues/1263) | 1 |
+| 100 | **1000 USDC** | `tdpeta754-design/ai-micropayment-network` | [#6 [Bug Bounty][Critical] PaymentRouter: anyone can drain any approver's USDC - n](https://github.com/tdpeta754-design/ai-micropayment-network/issues/6) | 1 |
 | 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
 | 100 | **0.2 ZEC** | `ZecHub/zechub-wiki` | [#1383 Review request: 30 ZecHub Wiki fixes and one combined bounty](https://github.com/ZecHub/zechub-wiki/issues/1383) | 0 |
 | 100 | **0.05 ZEC** | `panoskokmotos/panoskokmotos` | [#40 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/panoskokmotos/panoskokmotos/issues/40) | 0 |
