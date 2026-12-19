@@ -27,11 +27,11 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-18T21:24:08.556Z` · Scanned **96** issues, blocked **15** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-19T02:55:55.680Z` · Scanned **92** issues, blocked **11** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$5,000** | `Directcode2/floky-board` | [#112 [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 varian](https://github.com/Directcode2/floky-board/issues/112) | 2 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#22 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/22) | 2 |
 | 100 | **$2,000** | `Directcode2/floky-board` | [#113 [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA ex](https://github.com/Directcode2/floky-board/issues/113) | 0 |
 | 100 | **$100** | `Directcode2/floky-board` | [#114 [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpo](https://github.com/Directcode2/floky-board/issues/114) | 1 |
 | 100 | **$50** | `Directcode2/floky-board` | [#111 [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_dura](https://github.com/Directcode2/floky-board/issues/111) | 1 |

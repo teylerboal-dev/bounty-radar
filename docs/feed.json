@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-18T21:24:08.556Z",
-  "totalScanned": 96,
-  "honeypotsBlocked": 15,
+  "generatedAt": "2026-12-19T02:55:55.680Z",
+  "totalScanned": 92,
+  "honeypotsBlocked": 11,
   "results": [
     {
-      "id": 7102921023,
-      "number": 112,
-      "repoFullName": "Directcode2/floky-board",
-      "title": "[BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on ",
-      "url": "https://github.com/Directcode2/floky-board/issues/112",
+      "id": 7044266905,
+      "number": 22,
+      "repoFullName": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
       "labels": [
         "bounty",
-        "open",
-        "lang:python"
+        "lang:python",
+        "open"
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.3,
-      "createdAt": "2026-12-18T13:26:00Z",
+      "ageDays": 2.9,
+      "createdAt": "2026-12-16T05:06:42Z",
       "reward": {
-        "raw": "$5,000",
-        "amount": 5000,
+        "raw": "$3,000",
+        "amount": 3000,
         "currency": "USD",
-        "estimatedUsd": 5000
+        "estimatedUsd": 3000
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -41,7 +41,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.6,
       "createdAt": "2026-12-18T13:26:01Z",
       "reward": {
         "raw": "$2,000",
@@ -66,7 +66,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.6,
       "createdAt": "2026-12-18T13:26:03Z",
       "reward": {
         "raw": "$100",
@@ -91,7 +91,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.6,
       "createdAt": "2026-12-18T13:25:58Z",
       "reward": {
         "raw": "$50",
@@ -112,7 +112,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.8,
+      "ageDays": 4,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -133,7 +133,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9.4,
+      "ageDays": 9.6,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -157,7 +157,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.4,
+      "ageDays": 3.6,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -180,7 +180,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.2,
+      "ageDays": 4.4,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -204,7 +204,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11,
+      "ageDays": 11.2,
       "createdAt": "2026-12-07T22:30:59Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -227,7 +227,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.1,
+      "ageDays": 11.3,
       "createdAt": "2026-12-07T20:00:25Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -251,7 +251,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.4,
+      "ageDays": 4.6,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -274,7 +274,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.4,
+      "ageDays": 4.6,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -298,7 +298,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11,
+      "ageDays": 11.2,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -321,7 +321,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 11.2,
+      "ageDays": 11.5,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -334,29 +334,6 @@
       "winnabilityScore": 98
     },
     {
-      "id": 7040547377,
-      "number": 77,
-      "repoFullName": "neilkpatel/whatagentsbuy",
-      "title": "Seller submission: claim-window-data.pages.dev",
-      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/77",
-      "labels": [
-        "free list"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 2.9,
-      "createdAt": "2026-12-16T00:33:35Z",
-      "reward": {
-        "raw": "0.01 USDC",
-        "amount": 0.01,
-        "currency": "USDC",
-        "estimatedUsd": 0.01
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 97
-    },
-    {
       "id": 6708950539,
       "number": 44,
       "repoFullName": "Adeolu05/zec-bounty-alerts",
@@ -367,7 +344,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 17.9,
+      "ageDays": 18.1,
       "createdAt": "2026-12-01T00:00:21Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -390,7 +367,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 17.9,
+      "ageDays": 18.1,
       "createdAt": "2026-12-01T00:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -413,7 +390,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 43.3,
+      "ageDays": 43.6,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -436,7 +413,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 43.3,
+      "ageDays": 43.6,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -460,7 +437,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 25.2,
+      "ageDays": 25.4,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -484,7 +461,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 25.1,
+      "ageDays": 25.4,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -505,7 +482,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.7,
+      "ageDays": 10.9,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
@@ -521,12 +498,35 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12.4,
+      "ageDays": 12.7,
       "createdAt": "2026-12-06T11:00:25Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 88
+    },
+    {
+      "id": 5785807115,
+      "number": 935,
+      "repoFullName": "MetroLogic/fluxapay_contract",
+      "title": "[Critical] FXOracle can be re-initialized by any account — full admin and oracle takeover",
+      "url": "https://github.com/MetroLogic/fluxapay_contract/issues/935",
+      "labels": [
+        "Stellar Wave"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 70.2,
+      "createdAt": "2026-10-09T23:09:01Z",
+      "reward": {
+        "raw": "$10,000",
+        "amount": 10000,
+        "currency": "USD",
+        "estimatedUsd": 10000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 84
     },
     {
       "id": 6882034596,
@@ -537,7 +537,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 10,
+      "ageDays": 10.2,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
@@ -545,55 +545,16 @@
       "winnabilityScore": 82
     },
     {
-      "id": 6917426424,
-      "number": 57,
-      "repoFullName": "neilkpatel/whatagentsbuy",
-      "title": "Seller submission: neonforge-x402-node.onrender.com",
-      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/57",
-      "labels": [
-        "seller-submission",
-        "free list"
-      ],
+      "id": 6912425810,
+      "number": 386,
+      "repoFullName": "Dione-b/caatinga",
+      "title": "config: no way to declare or create external contracts such as a token's SAC",
+      "url": "https://github.com/Dione-b/caatinga/issues/386",
+      "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 8.5,
-      "createdAt": "2026-12-10T10:04:01Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 76
-    },
-    {
-      "id": 6825229968,
-      "number": 48,
-      "repoFullName": "neilkpatel/whatagentsbuy",
-      "title": "Seller submission: x402-tools.tablesnap-studio.workers.dev",
-      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/48",
-      "labels": [
-        "free list"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 12.5,
-      "createdAt": "2026-12-06T09:49:47Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 76
-    },
-    {
-      "id": 6824847907,
-      "number": 47,
-      "repoFullName": "neilkpatel/whatagentsbuy",
-      "title": "Seller submission: x402.iafri.com",
-      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/47",
-      "labels": [
-        "free list"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 12.5,
-      "createdAt": "2026-12-06T09:11:47Z",
+      "ageDays": 8.9,
+      "createdAt": "2026-12-10T04:48:55Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -608,7 +569,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 10.5,
+      "ageDays": 10.7,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -626,7 +587,7 @@
       ],
       "comments": 9,
       "hasAssignee": false,
-      "ageDays": 12.8,
+      "ageDays": 13,
       "createdAt": "2026-12-06T02:54:30Z",
       "reward": {
         "raw": "5 USDC",
@@ -634,6 +595,22 @@
         "currency": "USDC",
         "estimatedUsd": 5
       },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
+    },
+    {
+      "id": 6388280338,
+      "number": 8,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 34.7,
+      "createdAt": "2026-11-14T09:43:16Z",
+      "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 74
@@ -647,7 +624,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 37.7,
+      "ageDays": 37.9,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
@@ -665,7 +642,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 43.3,
+      "ageDays": 43.6,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -688,7 +665,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 43.3,
+      "ageDays": 43.6,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -711,7 +688,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 109.4,
+      "ageDays": 109.6,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
@@ -719,18 +696,16 @@
       "winnabilityScore": 72
     },
     {
-      "id": 6754837481,
-      "number": 42,
-      "repoFullName": "neilkpatel/whatagentsbuy",
-      "title": "Seller submission: questionnaire-faculty-beauty-generator.trycloudflare.com — x402 Code Audit Desk (Base & Solana USDC)",
-      "url": "https://github.com/neilkpatel/whatagentsbuy/issues/42",
-      "labels": [
-        "free list"
-      ],
+      "id": 6299058728,
+      "number": 4,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
+      "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 16,
-      "createdAt": "2026-12-02T21:24:33Z",
+      "ageDays": 39,
+      "createdAt": "2026-11-10T02:36:32Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -745,7 +720,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 19.3,
+      "ageDays": 19.6,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -765,7 +740,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 7.4,
+      "ageDays": 7.7,
       "createdAt": "2026-12-11T10:49:22Z",
       "reward": null,
       "isHoneypot": false,
@@ -783,7 +758,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 138.1,
+      "ageDays": 138.3,
       "createdAt": "2026-08-02T19:40:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -799,7 +774,7 @@
       "labels": [],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 210.4,
+      "ageDays": 210.6,
       "createdAt": "2026-05-22T12:36:30Z",
       "reward": null,
       "isHoneypot": false,
@@ -820,7 +795,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 2093.3,
+      "ageDays": 2093.6,
       "createdAt": "2021-03-26T13:19:21Z",
       "reward": null,
       "isHoneypot": false,
@@ -828,18 +803,32 @@
       "winnabilityScore": 49
     },
     {
-      "id": 5005349859,
-      "number": 348,
-      "repoFullName": "anatolykoptev/go-job",
-      "title": "Most HTML-scraping connectors bypass stealth entirely — standardise on ox-browser POST /fetch",
-      "url": "https://github.com/anatolykoptev/go-job/issues/348",
-      "labels": [
-        "followup"
-      ],
+      "id": 6299440541,
+      "number": 5,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "labels": [],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 142.7,
-      "createdAt": "2026-07-29T04:12:56Z",
+      "ageDays": 39,
+      "createdAt": "2026-11-10T03:11:45Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 44
+    },
+    {
+      "id": 5837935773,
+      "number": 885,
+      "repoFullName": "donetick/donetick",
+      "title": "Feat: Gamification & Categorized XP System",
+      "url": "https://github.com/donetick/donetick/issues/885",
+      "labels": [],
+      "comments": 10,
+      "hasAssignee": false,
+      "ageDays": 66.2,
+      "createdAt": "2026-10-13T21:22:41Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
