@@ -1,8 +1,29 @@
 {
-  "generatedAt": "2026-12-19T02:55:55.680Z",
-  "totalScanned": 92,
-  "honeypotsBlocked": 11,
+  "generatedAt": "2026-12-19T11:11:01.028Z",
+  "totalScanned": 93,
+  "honeypotsBlocked": 7,
   "results": [
+    {
+      "id": 7116118967,
+      "number": 674,
+      "repoFullName": "ZcashCommunityGrants/zcashcommunitygrants",
+      "title": "Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-19T03:40:42Z",
+      "reward": {
+        "raw": "$50,000",
+        "amount": 50000,
+        "currency": "USD",
+        "estimatedUsd": 50000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
     {
       "id": 7044266905,
       "number": 22,
@@ -16,7 +37,7 @@
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 2.9,
+      "ageDays": 3.3,
       "createdAt": "2026-12-16T05:06:42Z",
       "reward": {
         "raw": "$3,000",
@@ -41,7 +62,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.6,
+      "ageDays": 0.9,
       "createdAt": "2026-12-18T13:26:01Z",
       "reward": {
         "raw": "$2,000",
@@ -66,7 +87,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.6,
+      "ageDays": 0.9,
       "createdAt": "2026-12-18T13:26:03Z",
       "reward": {
         "raw": "$100",
@@ -91,7 +112,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.6,
+      "ageDays": 0.9,
       "createdAt": "2026-12-18T13:25:58Z",
       "reward": {
         "raw": "$50",
@@ -112,7 +133,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4,
+      "ageDays": 4.3,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -133,7 +154,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9.6,
+      "ageDays": 10,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -157,7 +178,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.6,
+      "ageDays": 4,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -180,7 +201,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.4,
+      "ageDays": 4.8,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -204,7 +225,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.2,
+      "ageDays": 11.5,
       "createdAt": "2026-12-07T22:30:59Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -227,7 +248,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.3,
+      "ageDays": 11.6,
       "createdAt": "2026-12-07T20:00:25Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -251,7 +272,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.6,
+      "ageDays": 4.9,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -274,7 +295,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.6,
+      "ageDays": 5,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -298,13 +319,34 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.2,
+      "ageDays": 11.5,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
         "amount": 0.025,
         "currency": "ZEC",
         "estimatedUsd": 1.13
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7119474448,
+      "number": 11,
+      "repoFullName": "imi-blockchain/change-requests",
+      "title": "Update the Polygon (MATIC → POL) column and date-stamp the comparison table in the Solana guide",
+      "url": "https://github.com/imi-blockchain/change-requests/issues/11",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-19T09:34:28Z",
+      "reward": {
+        "raw": "$1.03",
+        "amount": 1.03,
+        "currency": "USD",
+        "estimatedUsd": 1.03
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -321,7 +363,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 11.5,
+      "ageDays": 11.8,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -344,7 +386,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 18.1,
+      "ageDays": 18.5,
       "createdAt": "2026-12-01T00:00:21Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -357,27 +399,20 @@
       "winnabilityScore": 96
     },
     {
-      "id": 6708950361,
-      "number": 43,
-      "repoFullName": "Adeolu05/zec-bounty-alerts",
-      "title": "ZecHub bounty: ZecHub Ecosystem Digest | December 5th (0.04 ZEC)",
-      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/43",
-      "labels": [
-        "zechub-bounty"
-      ],
+      "id": 7118008613,
+      "number": 843,
+      "repoFullName": "ZecHub/zec-bounties",
+      "title": "Admins lose their platform wallet as default when added to a team",
+      "url": "https://github.com/ZecHub/zec-bounties/issues/843",
+      "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 18.1,
-      "createdAt": "2026-12-01T00:00:20Z",
-      "reward": {
-        "raw": "0.04 ZEC",
-        "amount": 0.04,
-        "currency": "ZEC",
-        "estimatedUsd": 1.8
-      },
+      "ageDays": 0.2,
+      "createdAt": "2026-12-19T07:02:27Z",
+      "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 96
+      "winnabilityScore": 93
     },
     {
       "id": 6223736610,
@@ -390,7 +425,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 43.6,
+      "ageDays": 43.9,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -413,7 +448,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 43.6,
+      "ageDays": 43.9,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -437,7 +472,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 25.4,
+      "ageDays": 25.8,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -461,7 +496,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 25.4,
+      "ageDays": 25.7,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -482,7 +517,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.9,
+      "ageDays": 11.3,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
@@ -490,43 +525,86 @@
       "winnabilityScore": 88
     },
     {
-      "id": 6825909238,
-      "number": 1358,
-      "repoFullName": "ZecHub/zechub-wiki",
-      "title": "Mobile menu Back sends keyboard focus to the start of the drawer",
-      "url": "https://github.com/ZecHub/zechub-wiki/issues/1358",
-      "labels": [],
-      "comments": 0,
+      "id": 7102981228,
+      "number": 6861,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 12.7,
-      "createdAt": "2026-12-06T11:00:25Z",
+      "ageDays": 0.9,
+      "createdAt": "2026-12-18T13:29:06Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 88
+      "winnabilityScore": 87
     },
     {
-      "id": 5785807115,
-      "number": 935,
-      "repoFullName": "MetroLogic/fluxapay_contract",
-      "title": "[Critical] FXOracle can be re-initialized by any account — full admin and oracle takeover",
-      "url": "https://github.com/MetroLogic/fluxapay_contract/issues/935",
-      "labels": [
-        "Stellar Wave"
-      ],
-      "comments": 3,
+      "id": 7120370432,
+      "number": 61,
+      "repoFullName": "satohubai/onchain-agents",
+      "title": "[update] Enrich metadata for genesis-sovereign-x402",
+      "url": "https://github.com/satohubai/onchain-agents/issues/61",
+      "labels": [],
+      "comments": 0,
       "hasAssignee": false,
-      "ageDays": 70.2,
-      "createdAt": "2026-10-09T23:09:01Z",
-      "reward": {
-        "raw": "$10,000",
-        "amount": 10000,
-        "currency": "USD",
-        "estimatedUsd": 10000
-      },
+      "ageDays": 0,
+      "createdAt": "2026-12-19T11:04:28Z",
+      "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 84
+      "winnabilityScore": 87
+    },
+    {
+      "id": 7120369975,
+      "number": 124,
+      "repoFullName": "Drudley/indexagentica",
+      "title": "[New entry]: Genesis Sovereign x402",
+      "url": "https://github.com/Drudley/indexagentica/issues/124",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-19T11:04:25Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 7119552947,
+      "number": 1596,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY CLAIM] Document how to reach Ollama from the NOFX container (EN and zh-CN)",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1596",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-19T09:42:32Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 7119471226,
+      "number": 1595,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Docs] Japanese (ja) Getting Started guide — proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1595",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-19T09:34:07Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
     },
     {
       "id": 6882034596,
@@ -537,7 +615,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 10.2,
+      "ageDays": 10.5,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
@@ -545,16 +623,21 @@
       "winnabilityScore": 82
     },
     {
-      "id": 6912425810,
-      "number": 386,
-      "repoFullName": "Dione-b/caatinga",
-      "title": "config: no way to declare or create external contracts such as a token's SAC",
-      "url": "https://github.com/Dione-b/caatinga/issues/386",
-      "labels": [],
+      "id": 6956952522,
+      "number": 3069,
+      "repoFullName": "Ndifreke000/stellar-insights",
+      "title": "Frontend: chart accessibility (data tables and keyboard focus)",
+      "url": "https://github.com/Ndifreke000/stellar-insights/issues/3069",
+      "labels": [
+        "Stellar Wave",
+        "frontend",
+        "accessibility",
+        "difficulty: medium"
+      ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 8.9,
-      "createdAt": "2026-12-10T04:48:55Z",
+      "ageDays": 7.5,
+      "createdAt": "2026-12-12T00:19:42Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -569,35 +652,12 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 10.7,
+      "ageDays": 11,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 76
-    },
-    {
-      "id": 6821226181,
-      "number": 3,
-      "repoFullName": "siccfo/sic-escrow",
-      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "url": "https://github.com/siccfo/sic-escrow/issues/3",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 9,
-      "hasAssignee": false,
-      "ageDays": 13,
-      "createdAt": "2026-12-06T02:54:30Z",
-      "reward": {
-        "raw": "5 USDC",
-        "amount": 5,
-        "currency": "USDC",
-        "estimatedUsd": 5
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
     },
     {
       "id": 6388280338,
@@ -608,7 +668,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 34.7,
+      "ageDays": 35.1,
       "createdAt": "2026-11-14T09:43:16Z",
       "reward": null,
       "isHoneypot": false,
@@ -624,7 +684,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 37.9,
+      "ageDays": 38.2,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
@@ -642,7 +702,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 43.6,
+      "ageDays": 43.9,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -665,7 +725,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 43.6,
+      "ageDays": 43.9,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -688,28 +748,12 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 109.6,
+      "ageDays": 110,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 72
-    },
-    {
-      "id": 6299058728,
-      "number": 4,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 39,
-      "createdAt": "2026-11-10T02:36:32Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
     },
     {
       "id": 6679421857,
@@ -720,7 +764,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 19.6,
+      "ageDays": 19.9,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -728,24 +772,28 @@
       "winnabilityScore": 68
     },
     {
-      "id": 6942804133,
-      "number": 16,
-      "repoFullName": "janzeerOrg/janzeer-sdk-python",
-      "title": "[50 JNZ] Telegram bot example",
-      "url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
+      "id": 5949384825,
+      "number": 1,
+      "repoFullName": "jomaaabbe78-spec/bookningsapp",
+      "title": "[TEST BOUNTY] Fix typo in README",
+      "url": "https://github.com/jomaaabbe78-spec/bookningsapp/issues/1",
       "labels": [
-        "enhancement",
-        "help wanted",
+        "good first issue",
         "bounty"
       ],
-      "comments": 6,
+      "comments": 9,
       "hasAssignee": false,
-      "ageDays": 7.7,
-      "createdAt": "2026-12-11T10:49:22Z",
-      "reward": null,
+      "ageDays": 59.6,
+      "createdAt": "2026-10-20T20:46:34Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 58
+      "winnabilityScore": 67
     },
     {
       "id": 5044153162,
@@ -758,7 +806,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 138.3,
+      "ageDays": 138.6,
       "createdAt": "2026-08-02T19:40:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -766,73 +814,30 @@
       "winnabilityScore": 58
     },
     {
-      "id": 4502638273,
-      "number": 395,
-      "repoFullName": "gitcoinco/gitcoin_co_30",
-      "title": "[App] Algora",
-      "url": "https://github.com/gitcoinco/gitcoin_co_30/issues/395",
-      "labels": [],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 210.6,
-      "createdAt": "2026-05-22T12:36:30Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 49
-    },
-    {
-      "id": 841952205,
-      "number": 1815,
-      "repoFullName": "livepeer/go-livepeer",
-      "title": "livepeer_cli: Show estimated tx cost in a confirmation step",
-      "url": "https://github.com/livepeer/go-livepeer/issues/1815",
+      "id": 4697037735,
+      "number": 13,
+      "repoFullName": "cuentaprueba244w-dotcom/TentOfTrials",
+      "title": "[$35 BOUNTY] [Python] Add module-level docstrings to all Python files",
+      "url": "https://github.com/cuentaprueba244w-dotcom/TentOfTrials/issues/13",
       "labels": [
+        "help wanted",
+        "good first issue",
         "bounty",
-        "type: feature",
-        "area: orchestrator QoL",
-        "area: blockchain"
+        "language:python"
       ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 2093.6,
-      "createdAt": "2021-03-26T13:19:21Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 49
-    },
-    {
-      "id": 6299440541,
-      "number": 5,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
-      "labels": [],
-      "comments": 6,
-      "hasAssignee": false,
-      "ageDays": 39,
-      "createdAt": "2026-11-10T03:11:45Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 44
-    },
-    {
-      "id": 5837935773,
-      "number": 885,
-      "repoFullName": "donetick/donetick",
-      "title": "Feat: Gamification & Categorized XP System",
-      "url": "https://github.com/donetick/donetick/issues/885",
-      "labels": [],
       "comments": 10,
       "hasAssignee": false,
-      "ageDays": 66.2,
-      "createdAt": "2026-10-13T21:22:41Z",
-      "reward": null,
+      "ageDays": 183.4,
+      "createdAt": "2026-06-19T01:01:38Z",
+      "reward": {
+        "raw": "$35",
+        "amount": 35,
+        "currency": "USD",
+        "estimatedUsd": 35
+      },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 42
+      "winnabilityScore": 52
     }
   ]
 }

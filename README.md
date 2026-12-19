@@ -27,10 +27,11 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-19T02:55:55.680Z` · Scanned **92** issues, blocked **11** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-19T11:11:01.028Z` · Scanned **93** issues, blocked **7** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
+| 100 | **$50,000** | `ZcashCommunityGrants/zcashcommunitygrants` | [#674 Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-na](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674) | 1 |
 | 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#22 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/22) | 2 |
 | 100 | **$2,000** | `Directcode2/floky-board` | [#113 [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA ex](https://github.com/Directcode2/floky-board/issues/113) | 0 |
 | 100 | **$100** | `Directcode2/floky-board` | [#114 [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpo](https://github.com/Directcode2/floky-board/issues/114) | 1 |
@@ -40,7 +41,6 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 | 100 | **0.05 ZEC** | `panoskokmotos/panoskokmotos` | [#40 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/panoskokmotos/panoskokmotos/issues/40) | 0 |
 | 100 | **0.05 ZEC** | `Adeolu05/zec-bounty-alerts` | [#55 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/Adeolu05/zec-bounty-alerts/issues/55) | 0 |
 | 100 | **0.047 ZEC** | `panoskokmotos/panoskokmotos` | [#36 ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, B](https://github.com/panoskokmotos/panoskokmotos/issues/36) | 0 |
-| 100 | **0.047 ZEC** | `Adeolu05/zec-bounty-alerts` | [#51 ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, B](https://github.com/Adeolu05/zec-bounty-alerts/issues/51) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
