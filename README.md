@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-19T16:11:48.681Z` · Scanned **91** issues, blocked **15** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-19T20:40:39.567Z` · Scanned **89** issues, blocked **26** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
 | 100 | **$50,000** | `ZcashCommunityGrants/zcashcommunitygrants` | [#674 Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-na](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674) | 1 |
-| 100 | **$3,000** | `alfrexo95/bounty-bot` | [#132 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) | 4 |
-| 100 | **$2,000** | `Directcode2/floky-board` | [#113 [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA ex](https://github.com/Directcode2/floky-board/issues/113) | 1 |
-| 100 | **$300** | `bad-antics/lateralus-lang` | [#2089 [bounty] wasm-playground-live](https://github.com/bad-antics/lateralus-lang/issues/2089) | 2 |
-| 100 | **$150** | `bad-antics/lateralus-lang` | [#2073 [bounty] rosetta-20](https://github.com/bad-antics/lateralus-lang/issues/2073) | 1 |
-| 100 | **$100** | `Directcode2/floky-board` | [#114 [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpo](https://github.com/Directcode2/floky-board/issues/114) | 2 |
-| 100 | **$50** | `Directcode2/floky-board` | [#111 [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_dura](https://github.com/Directcode2/floky-board/issues/111) | 2 |
+| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#22 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/22) | 3 |
+| 100 | **$300** | `nick-transition/fitapp` | [#226 [Bounty Proposal] Use existing exercise entry IDs to edit a repeated session b](https://github.com/nick-transition/fitapp/issues/226) | 1 |
+| 100 | **$25** | `liana-banyan/librarian-mcp` | [#57 Code bounty proposal: count literal tokenizer markers without falling back to ](https://github.com/liana-banyan/librarian-mcp/issues/57) | 1 |
 | 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
 | 100 | **0.2 ZEC** | `ZecHub/zechub-wiki` | [#1383 Review request: 30 ZecHub Wiki fixes and one combined bounty](https://github.com/ZecHub/zechub-wiki/issues/1383) | 0 |
 | 100 | **0.05 ZEC** | `panoskokmotos/panoskokmotos` | [#40 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/panoskokmotos/panoskokmotos/issues/40) | 0 |
+| 100 | **0.05 ZEC** | `Adeolu05/zec-bounty-alerts` | [#55 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/Adeolu05/zec-bounty-alerts/issues/55) | 0 |
+| 100 | **0.047 ZEC** | `panoskokmotos/panoskokmotos` | [#36 ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, B](https://github.com/panoskokmotos/panoskokmotos/issues/36) | 0 |
+| 100 | **0.047 ZEC** | `Adeolu05/zec-bounty-alerts` | [#51 ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, B](https://github.com/Adeolu05/zec-bounty-alerts/issues/51) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests

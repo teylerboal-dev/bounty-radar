@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T16:11:48.681Z",
-  "totalScanned": 91,
-  "honeypotsBlocked": 15,
+  "generatedAt": "2026-12-19T20:40:39.567Z",
+  "totalScanned": 89,
+  "honeypotsBlocked": 26,
   "results": [
     {
       "id": 7116118967,
@@ -12,7 +12,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.5,
+      "ageDays": 0.7,
       "createdAt": "2026-12-19T03:40:42Z",
       "reward": {
         "raw": "$50,000",
@@ -25,19 +25,20 @@
       "winnabilityScore": 100
     },
     {
-      "id": 6916373218,
-      "number": 132,
-      "repoFullName": "alfrexo95/bounty-bot",
-      "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "id": 7044266905,
+      "number": 22,
+      "repoFullName": "digitopia376-sketch/bounty-board",
+      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
       "labels": [
         "bounty",
-        "web3"
+        "lang:python",
+        "open"
       ],
-      "comments": 4,
+      "comments": 3,
       "hasAssignee": false,
-      "ageDays": 9.3,
-      "createdAt": "2026-12-10T09:07:51Z",
+      "ageDays": 3.6,
+      "createdAt": "2026-12-16T05:06:42Z",
       "reward": {
         "raw": "$3,000",
         "amount": 3000,
@@ -49,41 +50,18 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7102921540,
-      "number": 113,
-      "repoFullName": "Directcode2/floky-board",
-      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
-      "url": "https://github.com/Directcode2/floky-board/issues/113",
+      "id": 7125044833,
+      "number": 226,
+      "repoFullName": "nick-transition/fitapp",
+      "title": "[Bounty Proposal] Use existing exercise entry IDs to edit a repeated session block precisely",
+      "url": "https://github.com/nick-transition/fitapp/issues/226",
       "labels": [
-        "bounty",
-        "open",
-        "lang:python"
+        "bounty-proposal"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-18T13:26:01Z",
-      "reward": {
-        "raw": "$2,000",
-        "amount": 2000,
-        "currency": "USD",
-        "estimatedUsd": 2000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7064796755,
-      "number": 2089,
-      "repoFullName": "bad-antics/lateralus-lang",
-      "title": "[bounty] wasm-playground-live",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2089",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 2.7,
-      "createdAt": "2026-12-16T22:48:38Z",
+      "ageDays": 0.1,
+      "createdAt": "2026-12-19T17:31:22Z",
       "reward": {
         "raw": "$300",
         "amount": 300,
@@ -95,71 +73,21 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7063126083,
-      "number": 2073,
-      "repoFullName": "bad-antics/lateralus-lang",
-      "title": "[bounty] rosetta-20",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2073",
+      "id": 7125020171,
+      "number": 57,
+      "repoFullName": "liana-banyan/librarian-mcp",
+      "title": "Code bounty proposal: count literal tokenizer markers without falling back to a character estimate",
+      "url": "https://github.com/liana-banyan/librarian-mcp/issues/57",
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 2.8,
-      "createdAt": "2026-12-16T21:12:30Z",
+      "ageDays": 0.1,
+      "createdAt": "2026-12-19T17:29:36Z",
       "reward": {
-        "raw": "$150",
-        "amount": 150,
+        "raw": "$25",
+        "amount": 25,
         "currency": "USD",
-        "estimatedUsd": 150
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7102922064,
-      "number": 114,
-      "repoFullName": "Directcode2/floky-board",
-      "title": "[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi",
-      "url": "https://github.com/Directcode2/floky-board/issues/114",
-      "labels": [
-        "bounty",
-        "open",
-        "lang:python"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-18T13:26:03Z",
-      "reward": {
-        "raw": "$100",
-        "amount": 100,
-        "currency": "USD",
-        "estimatedUsd": 100
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7102920359,
-      "number": 111,
-      "repoFullName": "Directcode2/floky-board",
-      "title": "[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit",
-      "url": "https://github.com/Directcode2/floky-board/issues/111",
-      "labels": [
-        "bounty",
-        "open",
-        "lang:python"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-18T13:25:58Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
+        "estimatedUsd": 25
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -174,7 +102,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.5,
+      "ageDays": 4.7,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -195,7 +123,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.2,
+      "ageDays": 10.4,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -219,7 +147,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.2,
+      "ageDays": 4.4,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -242,7 +170,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5,
+      "ageDays": 5.2,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -266,7 +194,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.7,
+      "ageDays": 11.9,
       "createdAt": "2026-12-07T22:30:59Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -289,13 +217,34 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.8,
+      "ageDays": 12,
       "createdAt": "2026-12-07T20:00:25Z",
       "reward": {
         "raw": "0.047 ZEC",
         "amount": 0.047,
         "currency": "ZEC",
         "estimatedUsd": 2.12
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7124542066,
+      "number": 3111,
+      "repoFullName": "ZecHub/zechub",
+      "title": "[Bounty Proposal 0.0300 ZEC] Japanese translation of Wallets.md",
+      "url": "https://github.com/ZecHub/zechub/issues/3111",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-19T16:52:37Z",
+      "reward": {
+        "raw": "0.03 ZEC",
+        "amount": 0.03,
+        "currency": "ZEC",
+        "estimatedUsd": 1.35
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -313,7 +262,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.1,
+      "ageDays": 5.3,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -336,7 +285,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.2,
+      "ageDays": 5.4,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -360,7 +309,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.7,
+      "ageDays": 11.9,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -383,7 +332,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 12,
+      "ageDays": 12.2,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -396,87 +345,27 @@
       "winnabilityScore": 98
     },
     {
-      "id": 7063126564,
-      "number": 2075,
+      "id": 7124575489,
+      "number": 2465,
       "repoFullName": "bad-antics/lateralus-lang",
-      "title": "[bounty] lsp-hover-signatures",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2075",
-      "labels": [],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 2.8,
-      "createdAt": "2026-12-16T21:12:31Z",
-      "reward": {
-        "raw": "$300",
-        "amount": 300,
-        "currency": "USD",
-        "estimatedUsd": 300
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 96
-    },
-    {
-      "id": 7063126304,
-      "number": 2074,
-      "repoFullName": "bad-antics/lateralus-lang",
-      "title": "[bounty] playground-gallery",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2074",
-      "labels": [],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 2.8,
-      "createdAt": "2026-12-16T21:12:30Z",
-      "reward": {
-        "raw": "$200",
-        "amount": 200,
-        "currency": "USD",
-        "estimatedUsd": 200
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 96
-    },
-    {
-      "id": 6708950539,
-      "number": 44,
-      "repoFullName": "Adeolu05/zec-bounty-alerts",
-      "title": "ZecHub bounty: Write cold-storage guide for Cupcake & Leek Wallet (0.06 ZEC)",
-      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/44",
+      "title": "[bounty] bug-report: `let` immutability is not enforced — reassigning an immutable binding compiles and runs",
+      "url": "https://github.com/bad-antics/lateralus-lang/issues/2465",
       "labels": [
-        "zechub-bounty"
+        "bug"
       ],
-      "comments": 0,
+      "comments": 1,
       "hasAssignee": false,
-      "ageDays": 18.7,
-      "createdAt": "2026-12-01T00:00:21Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-19T16:55:15Z",
       "reward": {
-        "raw": "0.06 ZEC",
-        "amount": 0.06,
-        "currency": "ZEC",
-        "estimatedUsd": 2.7
+        "raw": "$10",
+        "amount": 10,
+        "currency": "USD",
+        "estimatedUsd": 10
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 96
-    },
-    {
-      "id": 7121548735,
-      "number": 6865,
-      "repoFullName": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `files local path task` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6865",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-19T12:51:03Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
+      "winnabilityScore": 97
     },
     {
       "id": 7118008613,
@@ -487,7 +376,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.4,
+      "ageDays": 0.6,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
@@ -505,7 +394,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 44.1,
+      "ageDays": 44.3,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -528,34 +417,13 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 44.1,
+      "ageDays": 44.3,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
         "amount": 600,
         "currency": "USD",
         "estimatedUsd": 600
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 92
-    },
-    {
-      "id": 7079734358,
-      "number": 1578,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[BOUNTY CLAIM] Proposal: weight Go package coverage by statement count",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1578",
-      "labels": [],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 2.1,
-      "createdAt": "2026-12-17T14:12:20Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -573,7 +441,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 26,
+      "ageDays": 26.2,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -597,7 +465,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 25.9,
+      "ageDays": 26.1,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -610,27 +478,6 @@
       "winnabilityScore": 90
     },
     {
-      "id": 7117924998,
-      "number": 2424,
-      "repoFullName": "bad-antics/lateralus-lang",
-      "title": "[bounty] Reflecting a piecewise-linear function changes its trapezoid integral from 0 to 1",
-      "url": "https://github.com/bad-antics/lateralus-lang/issues/2424",
-      "labels": [],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-19T06:53:24Z",
-      "reward": {
-        "raw": "$10",
-        "amount": 10,
-        "currency": "USD",
-        "estimatedUsd": 10
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 89
-    },
-    {
       "id": 6863126172,
       "number": 809,
       "repoFullName": "ZecHub/zec-bounties",
@@ -639,30 +486,12 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.5,
+      "ageDays": 11.7,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 88
-    },
-    {
-      "id": 7102981228,
-      "number": 6861,
-      "repoFullName": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-18T13:29:06Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
     },
     {
       "id": 6882034596,
@@ -673,28 +502,12 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 10.8,
+      "ageDays": 10.9,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
-    },
-    {
-      "id": 7072744031,
-      "number": 1575,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[BOUNTY][Docs] Configuration Guide (EN + zh-CN) + https.md zh-CN translation — proposal",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1575",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 2.3,
-      "createdAt": "2026-12-17T08:02:57Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 81
     },
     {
       "id": 6868000035,
@@ -705,7 +518,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 11.3,
+      "ageDays": 11.4,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -713,23 +526,16 @@
       "winnabilityScore": 76
     },
     {
-      "id": 6408737548,
-      "number": 56,
-      "repoFullName": "hanzoai/engine",
-      "title": "Continuous batching, chunked prefill and latency-aware scheduling",
-      "url": "https://github.com/hanzoai/engine/issues/56",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "perf",
-        "research",
-        "hip-1346"
-      ],
-      "comments": 2,
+      "id": 6388280338,
+      "number": 8,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
+      "labels": [],
+      "comments": 0,
       "hasAssignee": false,
-      "ageDays": 33.8,
-      "createdAt": "2026-11-15T19:55:09Z",
+      "ageDays": 35.5,
+      "createdAt": "2026-11-14T09:43:16Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -744,7 +550,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 38.4,
+      "ageDays": 38.6,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
@@ -762,7 +568,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 44.1,
+      "ageDays": 44.3,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -785,7 +591,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 44.1,
+      "ageDays": 44.3,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -808,12 +614,46 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 110.2,
+      "ageDays": 110.4,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 72
+    },
+    {
+      "id": 6391389730,
+      "number": 470,
+      "repoFullName": "Space-Stories/space-stories-14",
+      "title": "TestExpireIdCardExpiryUsesPauseDuration test failure on main (Content.IntegrationTests.Tests.Access.ExpireIdCardTest.TestExpireIdCardExpiryUsesPauseDuration)",
+      "url": "https://github.com/Space-Stories/space-stories-14/issues/470",
+      "labels": [
+        "autogenerated"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 35.3,
+      "createdAt": "2026-11-14T14:39:07Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
+    },
+    {
+      "id": 6299058728,
+      "number": 4,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 39.8,
+      "createdAt": "2026-11-10T02:36:32Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
     },
     {
       "id": 6679421857,
@@ -824,7 +664,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 20.1,
+      "ageDays": 20.3,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -842,12 +682,83 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 138.9,
+      "ageDays": 139,
       "createdAt": "2026-08-02T19:40:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 58
+    },
+    {
+      "id": 4502638273,
+      "number": 395,
+      "repoFullName": "gitcoinco/gitcoin_co_30",
+      "title": "[App] Algora",
+      "url": "https://github.com/gitcoinco/gitcoin_co_30/issues/395",
+      "labels": [],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 211.3,
+      "createdAt": "2026-05-22T12:36:30Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 49
+    },
+    {
+      "id": 841952205,
+      "number": 1815,
+      "repoFullName": "livepeer/go-livepeer",
+      "title": "livepeer_cli: Show estimated tx cost in a confirmation step",
+      "url": "https://github.com/livepeer/go-livepeer/issues/1815",
+      "labels": [
+        "bounty",
+        "type: feature",
+        "area: orchestrator QoL",
+        "area: blockchain"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 2094.3,
+      "createdAt": "2021-03-26T13:19:21Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 49
+    },
+    {
+      "id": 6299440541,
+      "number": 5,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 39.7,
+      "createdAt": "2026-11-10T03:11:45Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 44
+    },
+    {
+      "id": 5005349859,
+      "number": 348,
+      "repoFullName": "anatolykoptev/go-job",
+      "title": "Most HTML-scraping connectors bypass stealth entirely — standardise on ox-browser POST /fetch",
+      "url": "https://github.com/anatolykoptev/go-job/issues/348",
+      "labels": [
+        "followup"
+      ],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 143.7,
+      "createdAt": "2026-07-29T04:12:56Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 42
     }
   ]
 }
