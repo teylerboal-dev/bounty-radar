@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T16:28:09.544Z",
-  "totalScanned": 92,
-  "honeypotsBlocked": 12,
+  "generatedAt": "2026-12-20T20:52:25.161Z",
+  "totalScanned": 96,
+  "honeypotsBlocked": 15,
   "results": [
     {
       "id": 7116118967,
@@ -12,78 +12,13 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 1.5,
+      "ageDays": 1.7,
       "createdAt": "2026-12-19T03:40:42Z",
       "reward": {
         "raw": "$50,000",
         "amount": 50000,
         "currency": "USD",
         "estimatedUsd": 50000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7125044833,
-      "number": 226,
-      "repoFullName": "nick-transition/fitapp",
-      "title": "[Bounty Proposal] Use existing exercise entry IDs to edit a repeated session block precisely",
-      "url": "https://github.com/nick-transition/fitapp/issues/226",
-      "labels": [
-        "bounty-proposal"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 1,
-      "createdAt": "2026-12-19T17:31:22Z",
-      "reward": {
-        "raw": "$300",
-        "amount": 300,
-        "currency": "USD",
-        "estimatedUsd": 300
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7138295514,
-      "number": 1629,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[BOUNTY CLAIM] Preserve literal dollar signs in translated trader names",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1629",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-20T14:51:55Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7136047379,
-      "number": 1624,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[BOUNTY CLAIM] Proposal: correct the SQLite and PostgreSQL instructions in the EN and zh-CN guides",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1624",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.2,
-      "createdAt": "2026-12-20T11:34:38Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -100,13 +35,36 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0,
+      "ageDays": 0.2,
       "createdAt": "2026-12-20T15:59:07Z",
       "reward": {
         "raw": "$50",
         "amount": 50,
         "currency": "USD",
         "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7142367462,
+      "number": 1518,
+      "repoFullName": "freedom-winds/BountyScout",
+      "title": "🎯 Bounty Alert: 11 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1518",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-20T20:27:16Z",
+      "reward": {
+        "raw": "25 USDC",
+        "amount": 25,
+        "currency": "USDC",
+        "estimatedUsd": 25
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -121,34 +79,13 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.5,
+      "ageDays": 5.7,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
         "amount": 0.3,
         "currency": "ZEC",
         "estimatedUsd": 13.5
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7137643969,
-      "number": 1626,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[Docs bounty proposal] Clarify the status of the Hyperliquid integration brief",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1626",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-20T13:57:35Z",
-      "reward": {
-        "raw": "10 USDC",
-        "amount": 10,
-        "currency": "USDC",
-        "estimatedUsd": 10
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -163,7 +100,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.2,
+      "ageDays": 11.4,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -187,7 +124,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.2,
+      "ageDays": 5.4,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -210,7 +147,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6,
+      "ageDays": 6.2,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -231,7 +168,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1,
+      "ageDays": 1.2,
       "createdAt": "2026-12-19T16:52:37Z",
       "reward": {
         "raw": "0.03 ZEC",
@@ -255,7 +192,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.2,
+      "ageDays": 6.3,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -278,7 +215,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.2,
+      "ageDays": 6.4,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -302,7 +239,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12.7,
+      "ageDays": 12.9,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -325,7 +262,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 13,
+      "ageDays": 13.2,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -338,6 +275,27 @@
       "winnabilityScore": 98
     },
     {
+      "id": 7132283720,
+      "number": 8,
+      "repoFullName": "LBD-Literature-Based-Discovery/conjecture-lab",
+      "title": "[Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd genetically encoded amino acid (T1, CPU)",
+      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/8",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "cpu-only"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.7,
+      "createdAt": "2026-12-20T04:59:36Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
       "id": 7118008613,
       "number": 843,
       "repoFullName": "ZecHub/zec-bounties",
@@ -346,7 +304,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.4,
+      "ageDays": 1.6,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
@@ -364,7 +322,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 45.1,
+      "ageDays": 45.3,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -387,7 +345,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 45.1,
+      "ageDays": 45.3,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -411,7 +369,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 27,
+      "ageDays": 27.2,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -435,7 +393,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 26.9,
+      "ageDays": 27.1,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -456,7 +414,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12.5,
+      "ageDays": 12.7,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
@@ -474,44 +432,8 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-20T12:54:02Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7136704445,
-      "number": 1480,
-      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1390",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1480",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.2,
-      "createdAt": "2026-12-20T12:34:58Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7136914862,
-      "number": 6868,
-      "repoFullName": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `way` — answer 3 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6868",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-20T12:53:55Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -526,12 +448,30 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 11.8,
+      "ageDays": 12,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
+    },
+    {
+      "id": 7136704445,
+      "number": 1480,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1390",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1480",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-20T12:34:58Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 79
     },
     {
       "id": 6868000035,
@@ -542,127 +482,12 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 12.3,
+      "ageDays": 12.5,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 76
-    },
-    {
-      "id": 6414432897,
-      "number": 8,
-      "repoFullName": "zoo-apps/papers",
-      "title": "Open evidence and reasoning verification",
-      "url": "https://github.com/zoo-apps/papers/issues/8",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "research",
-        "thinking-chains",
-        "hip-1352"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 34.5,
-      "createdAt": "2026-11-16T04:51:48Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6414432413,
-      "number": 6,
-      "repoFullName": "zoo-apps/papers",
-      "title": "Quadratic research funding and Sybil-resistance simulator",
-      "url": "https://github.com/zoo-apps/papers/issues/6",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "governance",
-        "p1",
-        "research",
-        "hip-1352"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 34.5,
-      "createdAt": "2026-11-16T04:51:45Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6414433982,
-      "number": 3,
-      "repoFullName": "zoo-apps/gym",
-      "title": "Federated LoRA/QLoRA for Zen across independent workers",
-      "url": "https://github.com/zoo-apps/gym/issues/3",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "research",
-        "training",
-        "hip-1350"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 34.5,
-      "createdAt": "2026-11-16T04:51:55Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6414434249,
-      "number": 4,
-      "repoFullName": "zoo-apps/gym",
-      "title": "Internet-scale low-communication training",
-      "url": "https://github.com/zoo-apps/gym/issues/4",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "research",
-        "training",
-        "hip-1350"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 34.5,
-      "createdAt": "2026-11-16T04:51:56Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6414436565,
-      "number": 16,
-      "repoFullName": "zoo-apps/papers",
-      "title": "Constitutional governance and formal protocol verification",
-      "url": "https://github.com/zoo-apps/papers/issues/16",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "governance",
-        "p1",
-        "research",
-        "hip-1352"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 34.5,
-      "createdAt": "2026-11-16T04:52:10Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
     },
     {
       "id": 6388280338,
@@ -673,8 +498,24 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 36.3,
+      "ageDays": 36.5,
       "createdAt": "2026-11-14T09:43:16Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 74
+    },
+    {
+      "id": 6452623683,
+      "number": 14,
+      "repoFullName": "Ayush441-python/AUREN",
+      "title": "[Bug Bounty] Finite positive weights overflow normalization into zero weights",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/14",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 33.1,
+      "createdAt": "2026-11-17T19:39:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -689,7 +530,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 39.4,
+      "ageDays": 39.6,
       "createdAt": "2026-11-11T05:40:10Z",
       "reward": null,
       "isHoneypot": false,
@@ -705,7 +546,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 39.4,
+      "ageDays": 39.6,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
@@ -723,7 +564,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 111.2,
+      "ageDays": 111.4,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
@@ -741,7 +582,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 45.1,
+      "ageDays": 45.3,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -764,7 +605,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 45.1,
+      "ageDays": 45.3,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -777,6 +618,27 @@
       "winnabilityScore": 71
     },
     {
+      "id": 5794023475,
+      "number": 158,
+      "repoFullName": "Presago-Labs/presago",
+      "title": "Bounty Payment Status Request — 7 Merged PRs ($535) — @penielgold-hub",
+      "url": "https://github.com/Presago-Labs/presago/issues/158",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 71.1,
+      "createdAt": "2026-10-10T18:20:10Z",
+      "reward": {
+        "raw": "$535",
+        "amount": 535,
+        "currency": "USD",
+        "estimatedUsd": 535
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
+    },
+    {
       "id": 6679421857,
       "number": 1339,
       "repoFullName": "ZecHub/zechub-wiki",
@@ -785,7 +647,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 21.1,
+      "ageDays": 21.3,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -808,7 +670,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 33.7,
+      "ageDays": 33.9,
       "createdAt": "2026-11-16T23:35:18Z",
       "reward": null,
       "isHoneypot": false,
@@ -816,29 +678,111 @@
       "winnabilityScore": 66
     },
     {
-      "id": 6408739436,
-      "number": 61,
-      "repoFullName": "hanzoai/engine",
-      "title": "Power-aware inference: DVFS and thermal stability policy",
-      "url": "https://github.com/hanzoai/engine/issues/61",
+      "id": 5044153162,
+      "number": 1923,
+      "repoFullName": "ZecHub/zechub",
+      "title": "🔗 Link health dashboard",
+      "url": "https://github.com/ZecHub/zechub/issues/1923",
       "labels": [
-        "help wanted",
-        "bounty",
-        "mobile",
-        "p2",
-        "perf",
-        "research",
-        "hip-1346",
-        "triaged"
+        "link-health"
       ],
-      "comments": 4,
+      "comments": 5,
       "hasAssignee": false,
-      "ageDays": 34.9,
-      "createdAt": "2026-11-15T19:55:19Z",
+      "ageDays": 140.1,
+      "createdAt": "2026-08-02T19:40:19Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 66
+      "winnabilityScore": 58
+    },
+    {
+      "id": 2339860919,
+      "number": 81,
+      "repoFullName": "zigzagdev/FrontLaravel",
+      "title": "axios-1.5.0.tgz: 52 vulnerabilities (highest severity is: 9.3)",
+      "url": "https://github.com/zigzagdev/FrontLaravel/issues/81",
+      "labels": [
+        "Mend: dependency security vulnerability"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 926.5,
+      "createdAt": "2024-06-07T08:11:09Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 51
+    },
+    {
+      "id": 4502638273,
+      "number": 395,
+      "repoFullName": "gitcoinco/gitcoin_co_30",
+      "title": "[App] Algora",
+      "url": "https://github.com/gitcoinco/gitcoin_co_30/issues/395",
+      "labels": [],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 212.3,
+      "createdAt": "2026-05-22T12:36:30Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 49
+    },
+    {
+      "id": 841952205,
+      "number": 1815,
+      "repoFullName": "livepeer/go-livepeer",
+      "title": "livepeer_cli: Show estimated tx cost in a confirmation step",
+      "url": "https://github.com/livepeer/go-livepeer/issues/1815",
+      "labels": [
+        "bounty",
+        "type: feature",
+        "area: orchestrator QoL",
+        "area: blockchain"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 2095.3,
+      "createdAt": "2021-03-26T13:19:21Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 49
+    },
+    {
+      "id": 6299440541,
+      "number": 5,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 40.7,
+      "createdAt": "2026-11-10T03:11:45Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 44
+    },
+    {
+      "id": 5005349859,
+      "number": 348,
+      "repoFullName": "anatolykoptev/go-job",
+      "title": "Most HTML-scraping connectors bypass stealth entirely — standardise on ox-browser POST /fetch",
+      "url": "https://github.com/anatolykoptev/go-job/issues/348",
+      "labels": [
+        "followup"
+      ],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 144.7,
+      "createdAt": "2026-07-29T04:12:56Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 42
     }
   ]
 }

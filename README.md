@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-20T16:28:09.544Z` · Scanned **92** issues, blocked **12** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-20T20:52:25.161Z` · Scanned **96** issues, blocked **15** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
 | 100 | **$50,000** | `ZcashCommunityGrants/zcashcommunitygrants` | [#674 Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-na](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674) | 2 |
-| 100 | **$300** | `nick-transition/fitapp` | [#226 [Bounty Proposal] Use existing exercise entry IDs to edit a repeated session b](https://github.com/nick-transition/fitapp/issues/226) | 2 |
-| 100 | **$50** | `NoFxAiOS/nofx` | [#1629 [BOUNTY CLAIM] Preserve literal dollar signs in translated trader names](https://github.com/NoFxAiOS/nofx/issues/1629) | 0 |
-| 100 | **$50** | `NoFxAiOS/nofx` | [#1624 [BOUNTY CLAIM] Proposal: correct the SQLite and PostgreSQL instructions in the](https://github.com/NoFxAiOS/nofx/issues/1624) | 1 |
 | 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
+| 100 | **25 USDC** | `freedom-winds/BountyScout` | [#1518 🎯 Bounty Alert: 11 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1518) | 0 |
 | 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
-| 100 | **10 USDC** | `NoFxAiOS/nofx` | [#1626 [Docs bounty proposal] Clarify the status of the Hyperliquid integration brief](https://github.com/NoFxAiOS/nofx/issues/1626) | 0 |
 | 100 | **0.2 ZEC** | `ZecHub/zechub-wiki` | [#1383 Review request: 30 ZecHub Wiki fixes and one combined bounty](https://github.com/ZecHub/zechub-wiki/issues/1383) | 0 |
 | 100 | **0.05 ZEC** | `panoskokmotos/panoskokmotos` | [#40 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/panoskokmotos/panoskokmotos/issues/40) | 0 |
 | 100 | **0.05 ZEC** | `Adeolu05/zec-bounty-alerts` | [#55 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/Adeolu05/zec-bounty-alerts/issues/55) | 0 |
+| 100 | **0.03 ZEC** | `ZecHub/zechub` | [#3111 [Bounty Proposal 0.0300 ZEC] Japanese translation of Wallets.md](https://github.com/ZecHub/zechub/issues/3111) | 0 |
+| 100 | **0.029 ZEC** | `panoskokmotos/panoskokmotos` | [#39 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 48 (0.029](https://github.com/panoskokmotos/panoskokmotos/issues/39) | 0 |
+| 100 | **0.029 ZEC** | `Adeolu05/zec-bounty-alerts` | [#54 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 48 (0.029](https://github.com/Adeolu05/zec-bounty-alerts/issues/54) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
