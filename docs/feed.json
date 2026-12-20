@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T11:19:41.349Z",
-  "totalScanned": 91,
-  "honeypotsBlocked": 9,
+  "generatedAt": "2026-12-20T16:28:09.544Z",
+  "totalScanned": 92,
+  "honeypotsBlocked": 12,
   "results": [
     {
       "id": 7116118967,
@@ -10,9 +10,9 @@
       "title": "Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
       "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674",
       "labels": [],
-      "comments": 1,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 1.3,
+      "ageDays": 1.5,
       "createdAt": "2026-12-19T03:40:42Z",
       "reward": {
         "raw": "$50,000",
@@ -25,21 +25,88 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7134973220,
-      "number": 58,
-      "repoFullName": "bondprobe/bondprobe",
-      "title": "Proposal: compare two x402 quotes before purchase with the OpenAI Agents SDK",
-      "url": "https://github.com/bondprobe/bondprobe/issues/58",
+      "id": 7125044833,
+      "number": 226,
+      "repoFullName": "nick-transition/fitapp",
+      "title": "[Bounty Proposal] Use existing exercise entry IDs to edit a repeated session block precisely",
+      "url": "https://github.com/nick-transition/fitapp/issues/226",
+      "labels": [
+        "bounty-proposal"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 1,
+      "createdAt": "2026-12-19T17:31:22Z",
+      "reward": {
+        "raw": "$300",
+        "amount": 300,
+        "currency": "USD",
+        "estimatedUsd": 300
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7138295514,
+      "number": 1629,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY CLAIM] Preserve literal dollar signs in translated trader names",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1629",
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
       "ageDays": 0.1,
-      "createdAt": "2026-12-20T09:52:38Z",
+      "createdAt": "2026-12-20T14:51:55Z",
       "reward": {
-        "raw": "75 USDC",
-        "amount": 75,
-        "currency": "USDC",
-        "estimatedUsd": 75
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7136047379,
+      "number": 1624,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY CLAIM] Proposal: correct the SQLite and PostgreSQL instructions in the EN and zh-CN guides",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1624",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-20T11:34:38Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7139128382,
+      "number": 1869,
+      "repoFullName": "dev-kp-eloper/BountyScout",
+      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1869",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-20T15:59:07Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -54,13 +121,34 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.3,
+      "ageDays": 5.5,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
         "amount": 0.3,
         "currency": "ZEC",
         "estimatedUsd": 13.5
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7137643969,
+      "number": 1626,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[Docs bounty proposal] Clarify the status of the Hyperliquid integration brief",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1626",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-20T13:57:35Z",
+      "reward": {
+        "raw": "10 USDC",
+        "amount": 10,
+        "currency": "USDC",
+        "estimatedUsd": 10
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -75,7 +163,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11,
+      "ageDays": 11.2,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -99,7 +187,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5,
+      "ageDays": 5.2,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -122,37 +210,13 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.8,
+      "ageDays": 6,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
         "amount": 0.05,
         "currency": "ZEC",
         "estimatedUsd": 2.25
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 6857583362,
-      "number": 36,
-      "repoFullName": "panoskokmotos/panoskokmotos",
-      "title": "ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, Bonsai y Tachyon (0.047 ZEC)",
-      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/36",
-      "labels": [
-        "zechub-bounty",
-        "matches-you"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 12.5,
-      "createdAt": "2026-12-07T22:30:59Z",
-      "reward": {
-        "raw": "0.047 ZEC",
-        "amount": 0.047,
-        "currency": "ZEC",
-        "estimatedUsd": 2.12
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -167,7 +231,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.8,
+      "ageDays": 1,
       "createdAt": "2026-12-19T16:52:37Z",
       "reward": {
         "raw": "0.03 ZEC",
@@ -191,7 +255,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.9,
+      "ageDays": 6.2,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -214,7 +278,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6,
+      "ageDays": 6.2,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -238,7 +302,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12.5,
+      "ageDays": 12.7,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -261,7 +325,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 12.8,
+      "ageDays": 13,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -282,7 +346,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.2,
+      "ageDays": 1.4,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
@@ -300,7 +364,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 44.9,
+      "ageDays": 45.1,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -310,7 +374,7 @@
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 92
+      "winnabilityScore": 90
     },
     {
       "id": 6223737202,
@@ -323,7 +387,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 44.9,
+      "ageDays": 45.1,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -333,7 +397,7 @@
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 92
+      "winnabilityScore": 90
     },
     {
       "id": 6564455710,
@@ -347,7 +411,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 26.8,
+      "ageDays": 27,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -371,7 +435,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 26.7,
+      "ageDays": 26.9,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -392,12 +456,66 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12.3,
+      "ageDays": 12.5,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 88
+    },
+    {
+      "id": 7136916213,
+      "number": 6869,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `available command portable preserves` — answer 2 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6869",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-20T12:54:02Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 7136704445,
+      "number": 1480,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1390",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1480",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-20T12:34:58Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 7136914862,
+      "number": 6868,
+      "repoFullName": "Ikalus1988/MisakaNet",
+      "title": "[Bounty] `way` — answer 3 linked question(s)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6868",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-20T12:53:55Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
     },
     {
       "id": 6882034596,
@@ -406,9 +524,9 @@
       "title": "All our open fixes in one list, as asked in #421",
       "url": "https://github.com/ZecHub/zec-bounties/issues/815",
       "labels": [],
-      "comments": 1,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 11.6,
+      "ageDays": 11.8,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
@@ -424,7 +542,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 12.1,
+      "ageDays": 12.3,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -447,7 +565,7 @@
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 34.3,
+      "ageDays": 34.5,
       "createdAt": "2026-11-16T04:51:48Z",
       "reward": null,
       "isHoneypot": false,
@@ -470,7 +588,7 @@
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 34.3,
+      "ageDays": 34.5,
       "createdAt": "2026-11-16T04:51:45Z",
       "reward": null,
       "isHoneypot": false,
@@ -493,7 +611,7 @@
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 34.3,
+      "ageDays": 34.5,
       "createdAt": "2026-11-16T04:51:55Z",
       "reward": null,
       "isHoneypot": false,
@@ -516,7 +634,7 @@
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 34.3,
+      "ageDays": 34.5,
       "createdAt": "2026-11-16T04:51:56Z",
       "reward": null,
       "isHoneypot": false,
@@ -539,7 +657,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 34.3,
+      "ageDays": 34.5,
       "createdAt": "2026-11-16T04:52:10Z",
       "reward": null,
       "isHoneypot": false,
@@ -547,187 +665,16 @@
       "winnabilityScore": 74
     },
     {
-      "id": 6414435731,
-      "number": 13,
-      "repoFullName": "zoo-apps/papers",
-      "title": "Proof of AI: CPU-verifiable GPU work",
-      "url": "https://github.com/zoo-apps/papers/issues/13",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p0",
-        "proof-of-ai",
-        "research",
-        "hip-1350"
-      ],
-      "comments": 1,
+      "id": 6388280338,
+      "number": 8,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
+      "labels": [],
+      "comments": 0,
       "hasAssignee": false,
-      "ageDays": 34.3,
-      "createdAt": "2026-11-16T04:52:06Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6414432683,
-      "number": 7,
-      "repoFullName": "zoo-apps/papers",
-      "title": "Thinking Chains: proof-carrying research execution (canonical receipt)",
-      "url": "https://github.com/zoo-apps/papers/issues/7",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "flagship",
-        "p0",
-        "research",
-        "thinking-chains",
-        "hip-1352"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 34.3,
-      "createdAt": "2026-11-16T04:51:47Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6433337143,
-      "number": 66,
-      "repoFullName": "hanzoai/vfs",
-      "title": "[Bounty #9] Virtualization-boundary fast IO · visor (RosenBridge)",
-      "url": "https://github.com/hanzoai/vfs/issues/66",
-      "labels": [
-        "help wanted",
-        "perf",
-        "research",
-        "visor",
-        "bounty",
-        "triaged"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 33.5,
-      "createdAt": "2026-11-16T23:43:05Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6432874733,
-      "number": 44,
-      "repoFullName": "hanzoai/vfs",
-      "title": "Audit redundant requests across host, gofer and S3 (CETOFS)",
-      "url": "https://github.com/hanzoai/vfs/issues/44",
-      "labels": [
-        "help wanted",
-        "p2",
-        "perf",
-        "research",
-        "bounty",
-        "hip-1345",
-        "triaged"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 33.5,
-      "createdAt": "2026-11-16T23:11:37Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6414527506,
-      "number": 38,
-      "repoFullName": "hanzoai/vfs",
-      "title": "Decentralized model distribution and provenance",
-      "url": "https://github.com/hanzoai/vfs/issues/38",
-      "labels": [
-        "help wanted",
-        "p0",
-        "research",
-        "bounty",
-        "decentralized",
-        "storage",
-        "hip-1350",
-        "triaged"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 34.3,
-      "createdAt": "2026-11-16T05:00:32Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6408248716,
-      "number": 31,
-      "repoFullName": "hanzoai/vfs",
-      "title": "visor: external FUSE server mount type and checkpoint/restore to object storage",
-      "url": "https://github.com/hanzoai/vfs/issues/31",
-      "labels": [
-        "help wanted",
-        "p2",
-        "research",
-        "visor",
-        "bounty",
-        "hip-1342",
-        "triaged"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 34.7,
-      "createdAt": "2026-11-15T19:11:40Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6641792326,
-      "number": 3,
-      "repoFullName": "hanzoai/chat",
-      "title": "[Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming smoke tests",
-      "url": "https://github.com/hanzoai/chat/issues/3",
-      "labels": [
-        "bounty",
-        "intern",
-        "triaged"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 23.2,
-      "createdAt": "2026-11-27T07:10:53Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6408242529,
-      "number": 13,
-      "repoFullName": "hanzoai/vfs",
-      "title": "FUSE writeback cache and the write acknowledgement contract",
-      "url": "https://github.com/hanzoai/vfs/issues/13",
-      "labels": [
-        "help wanted",
-        "p0",
-        "perf",
-        "research",
-        "bounty",
-        "hip-1342",
-        "triaged"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 34.7,
-      "createdAt": "2026-11-15T19:11:11Z",
+      "ageDays": 36.3,
+      "createdAt": "2026-11-14T09:43:16Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -742,7 +689,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 39.2,
+      "ageDays": 39.4,
       "createdAt": "2026-11-11T05:40:10Z",
       "reward": null,
       "isHoneypot": false,
@@ -758,58 +705,12 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 39.2,
+      "ageDays": 39.4,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 74
-    },
-    {
-      "id": 6223736459,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
-      "title": "[Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (recount_grimm_khm001_frog_king_and_iron_henry_c35)",
-      "url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 6,
-      "hasAssignee": false,
-      "ageDays": 44.9,
-      "createdAt": "2026-11-05T13:04:02Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 73
-    },
-    {
-      "id": 6223737041,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
-      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
-      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 8,
-      "hasAssignee": false,
-      "ageDays": 44.9,
-      "createdAt": "2026-11-05T13:04:04Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 73
     },
     {
       "id": 5299734998,
@@ -822,7 +723,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 111,
+      "ageDays": 111.2,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
@@ -830,20 +731,50 @@
       "winnabilityScore": 72
     },
     {
-      "id": 6299058728,
-      "number": 4,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
-      "labels": [],
-      "comments": 1,
+      "id": 6223736459,
+      "number": 1,
+      "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
+      "title": "[Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (recount_grimm_khm001_frog_king_and_iron_henry_c35)",
+      "url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/1",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 6,
       "hasAssignee": false,
-      "ageDays": 40.4,
-      "createdAt": "2026-11-10T02:36:32Z",
-      "reward": null,
+      "ageDays": 45.1,
+      "createdAt": "2026-11-05T13:04:02Z",
+      "reward": {
+        "raw": "$450",
+        "amount": 450,
+        "currency": "USD",
+        "estimatedUsd": 450
+      },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 68
+      "winnabilityScore": 71
+    },
+    {
+      "id": 6223737041,
+      "number": 1,
+      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
+      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
+      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 8,
+      "hasAssignee": false,
+      "ageDays": 45.1,
+      "createdAt": "2026-11-05T13:04:04Z",
+      "reward": {
+        "raw": "$450",
+        "amount": 450,
+        "currency": "USD",
+        "estimatedUsd": 450
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 71
     },
     {
       "id": 6679421857,
@@ -854,12 +785,60 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 20.9,
+      "ageDays": 21.1,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 68
+    },
+    {
+      "id": 6433223039,
+      "number": 23,
+      "repoFullName": "hanzoai/index",
+      "title": "Visual document retrieval for scientific PDFs, figures and tables (ColPali)",
+      "url": "https://github.com/hanzoai/index/issues/23",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research",
+        "hip-1347",
+        "p2",
+        "triaged"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 33.7,
+      "createdAt": "2026-11-16T23:35:18Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 66
+    },
+    {
+      "id": 6408739436,
+      "number": 61,
+      "repoFullName": "hanzoai/engine",
+      "title": "Power-aware inference: DVFS and thermal stability policy",
+      "url": "https://github.com/hanzoai/engine/issues/61",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "mobile",
+        "p2",
+        "perf",
+        "research",
+        "hip-1346",
+        "triaged"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 34.9,
+      "createdAt": "2026-11-15T19:55:19Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 66
     }
   ]
 }
