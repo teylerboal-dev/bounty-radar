@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T20:40:39.567Z",
-  "totalScanned": 89,
-  "honeypotsBlocked": 26,
+  "generatedAt": "2026-12-20T02:40:47.910Z",
+  "totalScanned": 92,
+  "honeypotsBlocked": 13,
   "results": [
     {
       "id": 7116118967,
@@ -12,7 +12,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.7,
+      "ageDays": 1,
       "createdAt": "2026-12-19T03:40:42Z",
       "reward": {
         "raw": "$50,000",
@@ -25,64 +25,16 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7044266905,
-      "number": 22,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix t",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/22",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 3.6,
-      "createdAt": "2026-12-16T05:06:42Z",
-      "reward": {
-        "raw": "$3,000",
-        "amount": 3000,
-        "currency": "USD",
-        "estimatedUsd": 3000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7125044833,
-      "number": 226,
-      "repoFullName": "nick-transition/fitapp",
-      "title": "[Bounty Proposal] Use existing exercise entry IDs to edit a repeated session block precisely",
-      "url": "https://github.com/nick-transition/fitapp/issues/226",
-      "labels": [
-        "bounty-proposal"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-19T17:31:22Z",
-      "reward": {
-        "raw": "$300",
-        "amount": 300,
-        "currency": "USD",
-        "estimatedUsd": 300
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7125020171,
-      "number": 57,
-      "repoFullName": "liana-banyan/librarian-mcp",
-      "title": "Code bounty proposal: count literal tokenizer markers without falling back to a character estimate",
-      "url": "https://github.com/liana-banyan/librarian-mcp/issues/57",
+      "id": 7128392963,
+      "number": 655,
+      "repoFullName": "Ayush441-python/AUREN",
+      "title": "[API Integration Bounty] AUREN Risk Sentinel — watchlist scoring, exit model, ERC-8021 attestation ($25 USDC)",
+      "url": "https://github.com/Ayush441-python/AUREN/issues/655",
       "labels": [],
-      "comments": 1,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-19T17:29:36Z",
+      "ageDays": 0.2,
+      "createdAt": "2026-12-19T22:15:25Z",
       "reward": {
         "raw": "$25",
         "amount": 25,
@@ -102,7 +54,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.7,
+      "ageDays": 5,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -123,7 +75,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 10.4,
+      "ageDays": 10.6,
       "createdAt": "2026-12-09T12:09:22Z",
       "reward": {
         "raw": "0.2 ZEC",
@@ -147,7 +99,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 4.4,
+      "ageDays": 4.6,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -170,7 +122,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.2,
+      "ageDays": 5.4,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -194,7 +146,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.9,
+      "ageDays": 12.2,
       "createdAt": "2026-12-07T22:30:59Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -217,7 +169,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12,
+      "ageDays": 12.3,
       "createdAt": "2026-12-07T20:00:25Z",
       "reward": {
         "raw": "0.047 ZEC",
@@ -238,7 +190,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.2,
+      "ageDays": 0.4,
       "createdAt": "2026-12-19T16:52:37Z",
       "reward": {
         "raw": "0.03 ZEC",
@@ -262,7 +214,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.3,
+      "ageDays": 5.6,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -285,7 +237,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 5.4,
+      "ageDays": 5.6,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -309,7 +261,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.9,
+      "ageDays": 12.2,
       "createdAt": "2026-12-07T22:31:00Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -332,7 +284,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 12.2,
+      "ageDays": 12.4,
       "createdAt": "2026-12-07T16:00:22Z",
       "reward": {
         "raw": "0.025 ZEC",
@@ -353,9 +305,9 @@
       "labels": [
         "bug"
       ],
-      "comments": 1,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.2,
+      "ageDays": 0.4,
       "createdAt": "2026-12-19T16:55:15Z",
       "reward": {
         "raw": "$10",
@@ -368,6 +320,24 @@
       "winnabilityScore": 97
     },
     {
+      "id": 7129054138,
+      "number": 18,
+      "repoFullName": "rafarfafara/nexus-1",
+      "title": "Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)",
+      "url": "https://github.com/rafarfafara/nexus-1/issues/18",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-19T23:18:11Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
       "id": 7118008613,
       "number": 843,
       "repoFullName": "ZecHub/zec-bounties",
@@ -376,7 +346,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.6,
+      "ageDays": 0.8,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
@@ -394,7 +364,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 44.3,
+      "ageDays": 44.6,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -417,7 +387,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 44.3,
+      "ageDays": 44.6,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -441,7 +411,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 26.2,
+      "ageDays": 26.4,
       "createdAt": "2026-11-23T17:00:20Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -465,7 +435,7 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 26.1,
+      "ageDays": 26.4,
       "createdAt": "2026-11-23T17:49:18Z",
       "reward": {
         "raw": "0.04 ZEC",
@@ -486,7 +456,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 11.7,
+      "ageDays": 11.9,
       "createdAt": "2026-12-08T05:03:51Z",
       "reward": null,
       "isHoneypot": false,
@@ -502,12 +472,30 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 10.9,
+      "ageDays": 11.2,
       "createdAt": "2026-12-08T22:00:07Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
+    },
+    {
+      "id": 7125355555,
+      "number": 224,
+      "repoFullName": "its-not-rocket-science/ananke",
+      "title": "Host round trip resets military strength and reverses island ownership at tick 2",
+      "url": "https://github.com/its-not-rocket-science/ananke/issues/224",
+      "labels": [
+        "bug"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.4,
+      "createdAt": "2026-12-19T17:55:46Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 81
     },
     {
       "id": 6868000035,
@@ -518,7 +506,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 11.4,
+      "ageDays": 11.7,
       "createdAt": "2026-12-08T10:00:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -534,7 +522,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 35.5,
+      "ageDays": 35.7,
       "createdAt": "2026-11-14T09:43:16Z",
       "reward": null,
       "isHoneypot": false,
@@ -550,7 +538,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 38.6,
+      "ageDays": 38.9,
       "createdAt": "2026-11-11T05:40:26Z",
       "reward": null,
       "isHoneypot": false,
@@ -568,7 +556,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 44.3,
+      "ageDays": 44.6,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -591,7 +579,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 44.3,
+      "ageDays": 44.6,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -614,30 +602,12 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 110.4,
+      "ageDays": 110.6,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 72
-    },
-    {
-      "id": 6391389730,
-      "number": 470,
-      "repoFullName": "Space-Stories/space-stories-14",
-      "title": "TestExpireIdCardExpiryUsesPauseDuration test failure on main (Content.IntegrationTests.Tests.Access.ExpireIdCardTest.TestExpireIdCardExpiryUsesPauseDuration)",
-      "url": "https://github.com/Space-Stories/space-stories-14/issues/470",
-      "labels": [
-        "autogenerated"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 35.3,
-      "createdAt": "2026-11-14T14:39:07Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
     },
     {
       "id": 6299058728,
@@ -648,8 +618,29 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 39.8,
+      "ageDays": 40,
       "createdAt": "2026-11-10T02:36:32Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 68
+    },
+    {
+      "id": 6476106296,
+      "number": 164,
+      "repoFullName": "TMHSDigital/Home-Lab-Developer-Tools",
+      "title": "16 tools have no handler test; ssh-api test mocks are copied and have drifted",
+      "url": "https://github.com/TMHSDigital/Home-Lab-Developer-Tools/issues/164",
+      "labels": [
+        "help wanted",
+        "stale",
+        "testing",
+        "severity: low"
+      ],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 31.3,
+      "createdAt": "2026-11-18T20:30:05Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -664,7 +655,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 20.3,
+      "ageDays": 20.5,
       "createdAt": "2026-11-29T13:41:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -682,7 +673,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 139,
+      "ageDays": 139.3,
       "createdAt": "2026-08-02T19:40:19Z",
       "reward": null,
       "isHoneypot": false,
@@ -698,7 +689,7 @@
       "labels": [],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 211.3,
+      "ageDays": 211.6,
       "createdAt": "2026-05-22T12:36:30Z",
       "reward": null,
       "isHoneypot": false,
@@ -719,7 +710,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 2094.3,
+      "ageDays": 2094.6,
       "createdAt": "2021-03-26T13:19:21Z",
       "reward": null,
       "isHoneypot": false,
@@ -735,7 +726,7 @@
       "labels": [],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 39.7,
+      "ageDays": 40,
       "createdAt": "2026-11-10T03:11:45Z",
       "reward": null,
       "isHoneypot": false,
@@ -753,7 +744,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 143.7,
+      "ageDays": 143.9,
       "createdAt": "2026-07-29T04:12:56Z",
       "reward": null,
       "isHoneypot": false,

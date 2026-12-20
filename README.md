@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-19T20:40:39.567Z` · Scanned **89** issues, blocked **26** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-20T02:40:47.910Z` · Scanned **92** issues, blocked **13** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
 | 100 | **$50,000** | `ZcashCommunityGrants/zcashcommunitygrants` | [#674 Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-na](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674) | 1 |
-| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#22 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/22) | 3 |
-| 100 | **$300** | `nick-transition/fitapp` | [#226 [Bounty Proposal] Use existing exercise entry IDs to edit a repeated session b](https://github.com/nick-transition/fitapp/issues/226) | 1 |
-| 100 | **$25** | `liana-banyan/librarian-mcp` | [#57 Code bounty proposal: count literal tokenizer markers without falling back to ](https://github.com/liana-banyan/librarian-mcp/issues/57) | 1 |
+| 100 | **$25** | `Ayush441-python/AUREN` | [#655 [API Integration Bounty] AUREN Risk Sentinel — watchlist scoring, exit model, ](https://github.com/Ayush441-python/AUREN/issues/655) | 2 |
 | 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
 | 100 | **0.2 ZEC** | `ZecHub/zechub-wiki` | [#1383 Review request: 30 ZecHub Wiki fixes and one combined bounty](https://github.com/ZecHub/zechub-wiki/issues/1383) | 0 |
 | 100 | **0.05 ZEC** | `panoskokmotos/panoskokmotos` | [#40 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/panoskokmotos/panoskokmotos/issues/40) | 0 |
 | 100 | **0.05 ZEC** | `Adeolu05/zec-bounty-alerts` | [#55 ZecHub bounty: Descubriendo ZecGlobe – Explora la red de Zcash en un globo int](https://github.com/Adeolu05/zec-bounty-alerts/issues/55) | 0 |
 | 100 | **0.047 ZEC** | `panoskokmotos/panoskokmotos` | [#36 ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, B](https://github.com/panoskokmotos/panoskokmotos/issues/36) | 0 |
 | 100 | **0.047 ZEC** | `Adeolu05/zec-bounty-alerts` | [#51 ZecHub bounty: El plan de Zcash frente a la computación cuántica – Ironwood, B](https://github.com/Adeolu05/zec-bounty-alerts/issues/51) | 0 |
+| 100 | **0.03 ZEC** | `ZecHub/zechub` | [#3111 [Bounty Proposal 0.0300 ZEC] Japanese translation of Wallets.md](https://github.com/ZecHub/zechub/issues/3111) | 0 |
+| 100 | **0.029 ZEC** | `panoskokmotos/panoskokmotos` | [#39 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 48 (0.029](https://github.com/panoskokmotos/panoskokmotos/issues/39) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
