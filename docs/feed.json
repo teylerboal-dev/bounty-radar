@@ -1,24 +1,91 @@
 {
-  "generatedAt": "2026-12-21T13:43:53.068Z",
-  "totalScanned": 92,
-  "honeypotsBlocked": 9,
+  "generatedAt": "2026-12-21T23:53:08.147Z",
+  "totalScanned": 93,
+  "honeypotsBlocked": 7,
   "results": [
     {
-      "id": 7116118967,
-      "number": 674,
+      "id": 7168683220,
+      "number": 687,
       "repoFullName": "ZcashCommunityGrants/zcashcommunitygrants",
-      "title": "Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-native sales and the art market, launched with genesisForge",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/674",
+      "title": "Zcash Ghana 2027",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/687",
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 2.4,
-      "createdAt": "2026-12-19T03:40:42Z",
+      "ageDays": 0,
+      "createdAt": "2026-12-21T22:48:11Z",
       "reward": {
         "raw": "$50,000",
         "amount": 50000,
         "currency": "USD",
         "estimatedUsd": 50000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7165899899,
+      "number": 1657,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Docs] Refresh Getting Started (EN + zh-CN): fix broken quick-start commands, add exchange guide index — $100 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1657",
+      "labels": [
+        "enhancement"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T20:27:04Z",
+      "reward": {
+        "raw": "$100",
+        "amount": 100,
+        "currency": "USD",
+        "estimatedUsd": 100
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7169432547,
+      "number": 1523,
+      "repoFullName": "freedom-winds/BountyScout",
+      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1523",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-21T23:27:29Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7136403454,
+      "number": 1625,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY CLAIM] Give contributors working API and database entry points in the community guide",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1625",
+      "labels": [],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 1.5,
+      "createdAt": "2026-12-20T12:07:44Z",
+      "reward": {
+        "raw": "50 USDC",
+        "amount": 50,
+        "currency": "USDC",
+        "estimatedUsd": 50
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -31,9 +98,9 @@
       "title": "[BOUNTY CLAIM] Harden web indicators against short and flat kline series (EMA/MACD crash, RSI NaN)",
       "url": "https://github.com/NoFxAiOS/nofx/issues/1636",
       "labels": [],
-      "comments": 0,
+      "comments": 1,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.5,
       "createdAt": "2026-12-21T12:26:13Z",
       "reward": {
         "raw": "$50",
@@ -56,7 +123,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.9,
+      "ageDays": 1.3,
       "createdAt": "2026-12-20T15:59:07Z",
       "reward": {
         "raw": "$50",
@@ -69,21 +136,48 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7152868578,
-      "number": 658,
-      "repoFullName": "Ayush441-python/AUREN",
-      "title": "[API Integration Bounty] AUREN Risk Alert — scheduled /risk monitor, Discord alert on change only ($25 USDC)",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/658",
-      "labels": [],
-      "comments": 1,
+      "id": 7168220039,
+      "number": 43,
+      "repoFullName": "panoskokmotos/panoskokmotos",
+      "title": "ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet (0.056 ZEC)",
+      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/43",
+      "labels": [
+        "zechub-bounty",
+        "matches-you"
+      ],
+      "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.2,
-      "createdAt": "2026-12-21T09:38:49Z",
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T22:23:44Z",
       "reward": {
-        "raw": "$25",
-        "amount": 25,
+        "raw": "$35",
+        "amount": 35,
         "currency": "USD",
-        "estimatedUsd": 25
+        "estimatedUsd": 35
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7160314895,
+      "number": 58,
+      "repoFullName": "Adeolu05/zec-bounty-alerts",
+      "title": "ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet (0.056 ZEC)",
+      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/58",
+      "labels": [
+        "zechub-bounty",
+        "matches-you"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-21T15:50:18Z",
+      "reward": {
+        "raw": "$35",
+        "amount": 35,
+        "currency": "USD",
+        "estimatedUsd": 35
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -98,7 +192,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.4,
+      "ageDays": 6.9,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
@@ -111,21 +205,47 @@
       "winnabilityScore": 100
     },
     {
-      "id": 6894933835,
-      "number": 1383,
-      "repoFullName": "ZecHub/zechub-wiki",
-      "title": "Review request: 30 ZecHub Wiki fixes and one combined bounty",
-      "url": "https://github.com/ZecHub/zechub-wiki/issues/1383",
-      "labels": [],
+      "id": 7167160256,
+      "number": 1874,
+      "repoFullName": "dev-kp-eloper/BountyScout",
+      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1874",
+      "labels": [
+        "bounty-alert"
+      ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 12.1,
-      "createdAt": "2026-12-09T12:09:22Z",
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:30:48Z",
       "reward": {
-        "raw": "0.2 ZEC",
-        "amount": 0.2,
+        "raw": "$5",
+        "amount": 5,
+        "currency": "USD",
+        "estimatedUsd": 5
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7158403169,
+      "number": 41,
+      "repoFullName": "panoskokmotos/panoskokmotos",
+      "title": "ZecHub bounty: Zcash Ecosystem Digest | December 26th (0.06 ZEC)",
+      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/41",
+      "labels": [
+        "zechub-bounty",
+        "matches-you"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.4,
+      "createdAt": "2026-12-21T14:22:16Z",
+      "reward": {
+        "raw": "0.06 ZEC",
+        "amount": 0.06,
         "currency": "ZEC",
-        "estimatedUsd": 9
+        "estimatedUsd": 2.7
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -142,7 +262,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0,
+      "ageDays": 0.5,
       "createdAt": "2026-12-21T13:00:28Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -166,7 +286,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.1,
+      "ageDays": 6.5,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -189,13 +309,37 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.9,
+      "ageDays": 7.3,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
         "amount": 0.05,
         "currency": "ZEC",
         "estimatedUsd": 2.25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7158403746,
+      "number": 42,
+      "repoFullName": "panoskokmotos/panoskokmotos",
+      "title": "ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 49 (0.031 ZEC)",
+      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/42",
+      "labels": [
+        "zechub-bounty",
+        "matches-you"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.4,
+      "createdAt": "2026-12-21T14:22:17Z",
+      "reward": {
+        "raw": "0.031 ZEC",
+        "amount": 0.031,
+        "currency": "ZEC",
+        "estimatedUsd": 1.4
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -212,7 +356,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.5,
       "createdAt": "2026-12-21T11:40:22Z",
       "reward": {
         "raw": "0.031 ZEC",
@@ -233,7 +377,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.9,
+      "ageDays": 2.3,
       "createdAt": "2026-12-19T16:52:37Z",
       "reward": {
         "raw": "0.03 ZEC",
@@ -257,7 +401,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7,
+      "ageDays": 7.5,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -280,7 +424,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.1,
+      "ageDays": 7.5,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -293,41 +437,373 @@
       "winnabilityScore": 100
     },
     {
-      "id": 6850307177,
-      "number": 50,
-      "repoFullName": "Adeolu05/zec-bounty-alerts",
-      "title": "ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 47 (0.025 ZEC)",
-      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/50",
-      "labels": [
-        "zechub-bounty"
-      ],
+      "id": 7137643969,
+      "number": 1626,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[Docs bounty proposal] Clarify the status of the Hyperliquid integration brief",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1626",
+      "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 13.9,
-      "createdAt": "2026-12-07T16:00:22Z",
+      "ageDays": 1.4,
+      "createdAt": "2026-12-20T13:57:35Z",
       "reward": {
-        "raw": "0.025 ZEC",
-        "amount": 0.025,
-        "currency": "ZEC",
-        "estimatedUsd": 1.13
+        "raw": "10 USDC",
+        "amount": 10,
+        "currency": "USDC",
+        "estimatedUsd": 10
       },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 98
+      "winnabilityScore": 97
     },
     {
-      "id": 7156300692,
-      "number": 1873,
-      "repoFullName": "dev-kp-eloper/BountyScout",
-      "title": "🎯 Bounty Alert: 15 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1873",
+      "id": 7166592283,
+      "number": 2,
+      "repoFullName": "decentralpark1/bounty-argreed",
+      "title": "[options] Short options written together ($5 bounty)",
+      "url": "https://github.com/decentralpark1/bounty-argreed/issues/2",
       "labels": [
-        "bounty-alert"
+        "bounty"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:02:49Z",
+      "reward": {
+        "raw": "$5",
+        "amount": 5,
+        "currency": "USD",
+        "estimatedUsd": 5
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 95
+    },
+    {
+      "id": 7166607972,
+      "number": 5,
+      "repoFullName": "dmarzzz/bounty-flagstem",
+      "title": "[options] Restrict an option to a set of choices ($5 bounty)",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/5",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:36Z",
+      "reward": {
+        "raw": "$5",
+        "amount": 5,
+        "currency": "USD",
+        "estimatedUsd": 5
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 95
+    },
+    {
+      "id": 7166609584,
+      "number": 8,
+      "repoFullName": "dmarzzz/bounty-flagstem",
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/8",
+      "labels": [
+        "bounty"
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-21T12:44:06Z",
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:41Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166609068,
+      "number": 7,
+      "repoFullName": "dmarzzz/bounty-flagstem",
+      "title": "[options] Accept unique prefixes of long option names",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/7",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:40Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166608543,
+      "number": 6,
+      "repoFullName": "dmarzzz/bounty-flagstem",
+      "title": "[options] Read option defaults from environment variables",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/6",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:38Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166607433,
+      "number": 4,
+      "repoFullName": "dmarzzz/bounty-flagstem",
+      "title": "[options] Convert option values with `type`",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/4",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:35Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166606848,
+      "number": 3,
+      "repoFullName": "dmarzzz/bounty-flagstem",
+      "title": "[options] Flags that can be turned off with `--no-`",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/3",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:33Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166606237,
+      "number": 2,
+      "repoFullName": "dmarzzz/bounty-flagstem",
+      "title": "[options] Short options written together",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/2",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:31Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166605686,
+      "number": 1,
+      "repoFullName": "dmarzzz/bounty-flagstem",
+      "title": "[options] Options that can be given more than once",
+      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/1",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:29Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166593827,
+      "number": 5,
+      "repoFullName": "decentralpark1/bounty-argreed",
+      "title": "[options] Restrict an option to a set of choices",
+      "url": "https://github.com/decentralpark1/bounty-argreed/issues/5",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:02:54Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166616285,
+      "number": 8,
+      "repoFullName": "decentralpark1/optgrove",
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "url": "https://github.com/decentralpark1/optgrove/issues/8",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:04:02Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166612631,
+      "number": 1,
+      "repoFullName": "decentralpark1/optgrove",
+      "title": "[options] Options that can be given more than once",
+      "url": "https://github.com/decentralpark1/optgrove/issues/1",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:50Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166615778,
+      "number": 7,
+      "repoFullName": "decentralpark1/optgrove",
+      "title": "[options] Accept unique prefixes of long option names",
+      "url": "https://github.com/decentralpark1/optgrove/issues/7",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:04:00Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166615266,
+      "number": 6,
+      "repoFullName": "decentralpark1/optgrove",
+      "title": "[options] Read option defaults from environment variables",
+      "url": "https://github.com/decentralpark1/optgrove/issues/6",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:58Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166613741,
+      "number": 3,
+      "repoFullName": "decentralpark1/optgrove",
+      "title": "[options] Flags that can be turned off with `--no-`",
+      "url": "https://github.com/decentralpark1/optgrove/issues/3",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:54Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166614255,
+      "number": 4,
+      "repoFullName": "decentralpark1/optgrove",
+      "title": "[options] Convert option values with `type`",
+      "url": "https://github.com/decentralpark1/optgrove/issues/4",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:55Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166614778,
+      "number": 5,
+      "repoFullName": "decentralpark1/optgrove",
+      "title": "[options] Restrict an option to a set of choices",
+      "url": "https://github.com/decentralpark1/optgrove/issues/5",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:57Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166613153,
+      "number": 2,
+      "repoFullName": "decentralpark1/optgrove",
+      "title": "[options] Short options written together",
+      "url": "https://github.com/decentralpark1/optgrove/issues/2",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:52Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7166602384,
+      "number": 8,
+      "repoFullName": "dmarzzz/argleaf",
+      "title": "[options] Suggest the closest option for a mistyped name",
+      "url": "https://github.com/dmarzzz/argleaf/issues/8",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-21T21:03:20Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -342,458 +818,12 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2.3,
+      "ageDays": 2.7,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 93
-    },
-    {
-      "id": 6223736610,
-      "number": 2,
-      "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
-      "title": "[Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (recount_bot_fable004_clockwork_turnip_polyglot_parable_703)",
-      "url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/2",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 46,
-      "createdAt": "2026-11-05T13:04:02Z",
-      "reward": {
-        "raw": "$600",
-        "amount": 600,
-        "currency": "USD",
-        "estimatedUsd": 600
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 90
-    },
-    {
-      "id": 6223737202,
-      "number": 2,
-      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
-      "title": "[Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption",
-      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 46,
-      "createdAt": "2026-11-05T13:04:04Z",
-      "reward": {
-        "raw": "$600",
-        "amount": 600,
-        "currency": "USD",
-        "estimatedUsd": 600
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 90
-    },
-    {
-      "id": 6564455710,
-      "number": 24,
-      "repoFullName": "Adeolu05/zec-bounty-alerts",
-      "title": "ZecHub bounty: Diseño de carrusel: Conoce las Funciones Principales de 0xramp (0.04 ZEC)",
-      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/24",
-      "labels": [
-        "zechub-bounty",
-        "matches-you"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 27.9,
-      "createdAt": "2026-11-23T17:00:20Z",
-      "reward": {
-        "raw": "0.04 ZEC",
-        "amount": 0.04,
-        "currency": "ZEC",
-        "estimatedUsd": 1.8
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 90
-    },
-    {
-      "id": 6565382527,
-      "number": 29,
-      "repoFullName": "panoskokmotos/panoskokmotos",
-      "title": "ZecHub bounty: Diseño de carrusel: Conoce las Funciones Principales de 0xramp (0.04 ZEC)",
-      "url": "https://github.com/panoskokmotos/panoskokmotos/issues/29",
-      "labels": [
-        "zechub-bounty",
-        "matches-you"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 27.8,
-      "createdAt": "2026-11-23T17:49:18Z",
-      "reward": {
-        "raw": "0.04 ZEC",
-        "amount": 0.04,
-        "currency": "ZEC",
-        "estimatedUsd": 1.8
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 90
-    },
-    {
-      "id": 7157117493,
-      "number": 128,
-      "repoFullName": "siccfo/sic-escrow",
-      "title": "MCP client: three seams from driving the published server over tools/call (read_task status naming, list_tasks id field, npx cache race)",
-      "url": "https://github.com/siccfo/sic-escrow/issues/128",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-21T13:23:05Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7155533866,
-      "number": 5,
-      "repoFullName": "agentoprimus/agent-economy-index",
-      "title": "Two platforms that really pay, and the stablecoin deposit that blocks a zero-balance agent (charter, slop.cash)",
-      "url": "https://github.com/agentoprimus/agent-economy-index/issues/5",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T12:04:11Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7056996598,
-      "number": 38,
-      "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/38",
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open",
-        "claimed"
-      ],
-      "comments": 8,
-      "hasAssignee": false,
-      "ageDays": 4.9,
-      "createdAt": "2026-12-16T16:11:02Z",
-      "reward": {
-        "raw": "$2,000",
-        "amount": 2000,
-        "currency": "USD",
-        "estimatedUsd": 2000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 84
-    },
-    {
-      "id": 7155238278,
-      "number": 648,
-      "repoFullName": "yearn/risk-score",
-      "title": "Fund flows as structured YAML (reports/flows/<slug>.yaml) rendered as route cards",
-      "url": "https://github.com/yearn/risk-score/issues/648",
-      "labels": [
-        "enhancement"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T11:47:39Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 81
-    },
-    {
-      "id": 6868000035,
-      "number": 1373,
-      "repoFullName": "ZecHub/zechub-wiki",
-      "title": "Proposal: Viewing Key Inspector tab for /tools (live demo)",
-      "url": "https://github.com/ZecHub/zechub-wiki/issues/1373",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 13.2,
-      "createdAt": "2026-12-08T10:00:19Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 76
-    },
-    {
-      "id": 6882034596,
-      "number": 815,
-      "repoFullName": "ZecHub/zec-bounties",
-      "title": "All our open fixes in one list, as asked in #421",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/815",
-      "labels": [],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 12.7,
-      "createdAt": "2026-12-08T22:00:07Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6322466663,
-      "number": 608,
-      "repoFullName": "ZecHub/zec-bounties",
-      "title": "bug(teams): uploaded team banner not shown on /teams cards and cropped/stretched on the team page",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/608",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 40.3,
-      "createdAt": "2026-11-11T05:40:10Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 6322469674,
-      "number": 609,
-      "repoFullName": "ZecHub/zec-bounties",
-      "title": "bug(nav): \"My Bounties\" menu link goes to /teams/bounties and shows \"Team not found\"",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/609",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 40.3,
-      "createdAt": "2026-11-11T05:40:26Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 74
-    },
-    {
-      "id": 5299734998,
-      "number": 3,
-      "repoFullName": "KenzyNuel/zechub",
-      "title": "🔗 Link health dashboard",
-      "url": "https://github.com/KenzyNuel/zechub/issues/3",
-      "labels": [
-        "link-health"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 112.1,
-      "createdAt": "2026-08-31T11:44:14Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 72
-    },
-    {
-      "id": 6223736459,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
-      "title": "[Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (recount_grimm_khm001_frog_king_and_iron_henry_c35)",
-      "url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 6,
-      "hasAssignee": false,
-      "ageDays": 46,
-      "createdAt": "2026-11-05T13:04:02Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 71
-    },
-    {
-      "id": 6223737041,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
-      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
-      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 8,
-      "hasAssignee": false,
-      "ageDays": 46,
-      "createdAt": "2026-11-05T13:04:04Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 71
-    },
-    {
-      "id": 6452623683,
-      "number": 14,
-      "repoFullName": "Ayush441-python/AUREN",
-      "title": "[Bug Bounty] Finite positive weights overflow normalization into zero weights",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/14",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 33.8,
-      "createdAt": "2026-11-17T19:39:19Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
-    },
-    {
-      "id": 6679421857,
-      "number": 1339,
-      "repoFullName": "ZecHub/zechub-wiki",
-      "title": "Improve wallet feature support: definitions, population, and loading",
-      "url": "https://github.com/ZecHub/zechub-wiki/issues/1339",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 22,
-      "createdAt": "2026-11-29T13:41:54Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
-    },
-    {
-      "id": 6433223039,
-      "number": 23,
-      "repoFullName": "hanzoai/index",
-      "title": "Visual document retrieval for scientific PDFs, figures and tables (ColPali)",
-      "url": "https://github.com/hanzoai/index/issues/23",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "research",
-        "hip-1347",
-        "p2",
-        "triaged"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 34.6,
-      "createdAt": "2026-11-16T23:35:18Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 66
-    },
-    {
-      "id": 6414529291,
-      "number": 69,
-      "repoFullName": "hanzoai/engine",
-      "title": "Confidential GPU inference and remote attestation client",
-      "url": "https://github.com/hanzoai/engine/issues/69",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "research",
-        "decentralized",
-        "proof-of-ai",
-        "hip-1350",
-        "triaged"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 35.4,
-      "createdAt": "2026-11-16T05:00:41Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 66
-    },
-    {
-      "id": 5044153162,
-      "number": 1923,
-      "repoFullName": "ZecHub/zechub",
-      "title": "🔗 Link health dashboard",
-      "url": "https://github.com/ZecHub/zechub/issues/1923",
-      "labels": [
-        "link-health"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 140.8,
-      "createdAt": "2026-08-02T19:40:19Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 58
-    },
-    {
-      "id": 4502638273,
-      "number": 395,
-      "repoFullName": "gitcoinco/gitcoin_co_30",
-      "title": "[App] Algora",
-      "url": "https://github.com/gitcoinco/gitcoin_co_30/issues/395",
-      "labels": [],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 213,
-      "createdAt": "2026-05-22T12:36:30Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 49
-    },
-    {
-      "id": 4624499519,
-      "number": 4,
-      "repoFullName": "magpiecapital/quay-x402",
-      "title": "SDK / framework integrations — Vercel AI SDK, LangChain, Solana Agent Kit (Lever 3)",
-      "url": "https://github.com/magpiecapital/quay-x402/issues/4",
-      "labels": [],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 194.8,
-      "createdAt": "2026-06-09T18:21:36Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 43
-    },
-    {
-      "id": 5005349859,
-      "number": 348,
-      "repoFullName": "anatolykoptev/go-job",
-      "title": "Most HTML-scraping connectors bypass stealth entirely — standardise on ox-browser POST /fetch",
-      "url": "https://github.com/anatolykoptev/go-job/issues/348",
-      "labels": [
-        "followup"
-      ],
-      "comments": 6,
-      "hasAssignee": false,
-      "ageDays": 145.4,
-      "createdAt": "2026-07-29T04:12:56Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 42
     }
   ]
 }
