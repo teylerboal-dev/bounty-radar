@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-22T13:06:28.284Z` · Scanned **95** issues, blocked **11** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-22T22:35:59.547Z` · Scanned **96** issues, blocked **10** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$150** | `kyegomez/swarms` | [#4578 [BOUNTY][Docs] Traditional Chinese (zh-TW) quickstart vertical — US$150 propos](https://github.com/kyegomez/swarms/issues/4578) | 2 |
-| 100 | **$100** | `firecrawl/firecrawl` | [#6574 [BOUNTY][Docs] Traditional Chinese README (README.zh-TW.md) — US$100 proposal](https://github.com/firecrawl/firecrawl/issues/6574) | 0 |
-| 100 | **$100** | `akash-network/website` | [#1492 [BOUNTY][Docs] Traditional Chinese (zh-TW) deployment getting-started guide — ](https://github.com/akash-network/website/issues/1492) | 0 |
-| 100 | **98 USDC** | `vivirony955/ShopVerse` | [#18 Bounty proposal for shopverse-migrate — keep both variants with current Shopif](https://github.com/vivirony955/ShopVerse/issues/18) | 2 |
-| 100 | **$50** | `D2-Xode/xode-wiki-site` | [#4 [Bounty Proposal] Vietnamese (VI) translation of XODE Wiki Introduction & Netw](https://github.com/D2-Xode/xode-wiki-site/issues/4) | 0 |
-| 100 | **$50** | `NoFxAiOS/nofx` | [#1689 [BOUNTY][Docs] Vietnamese (vi) Prompt Writing & Quickstart Guide ($50)](https://github.com/NoFxAiOS/nofx/issues/1689) | 0 |
+| 100 | **$300** | `digitopia376-sketch/bounty-board` | [#63 [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures](https://github.com/digitopia376-sketch/bounty-board/issues/63) | 1 |
+| 100 | **$300** | `markankamaransheogarat-sys/ping` | [#15 feat(miniapp): execute real Soroban split-escrow and envelope-drop transaction](https://github.com/markankamaransheogarat-sys/ping/issues/15) | 2 |
+| 100 | **$300** | `markankamaransheogarat-sys/ping` | [#17 feat(android): integrate push notifications (FCM) for new messages and incomin](https://github.com/markankamaransheogarat-sys/ping/issues/17) | 3 |
+| 100 | **$150** | `0xramp-labs/0xramp-docs` | [#39 Spanish version of the Buy, Sell, Pay, Privacy and Bank freeze risk pages (fix](https://github.com/0xramp-labs/0xramp-docs/issues/39) | 2 |
 | 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
-| 100 | **$35** | `vivirony955/ShopVerse` | [#24 Bounty proposal: Vietnamese (vi) localization dictionary for storefront & cart](https://github.com/vivirony955/ShopVerse/issues/24) | 0 |
 | 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
 | 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
+| 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
+| 100 | **10 USDC** | `vivirony955/ShopVerse` | [#29 Bounty proposal: Russian (ru-RU) price alerts and fallback tests](https://github.com/vivirony955/ShopVerse/issues/29) | 0 |
+| 100 | **0.06 ZEC** | `panoskokmotos/panoskokmotos` | [#41 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/panoskokmotos/panoskokmotos/issues/41) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
