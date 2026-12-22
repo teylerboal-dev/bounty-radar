@@ -1,65 +1,19 @@
 {
-  "generatedAt": "2026-12-21T23:53:08.147Z",
-  "totalScanned": 93,
-  "honeypotsBlocked": 7,
+  "generatedAt": "2026-12-22T04:41:48.991Z",
+  "totalScanned": 94,
+  "honeypotsBlocked": 9,
   "results": [
     {
-      "id": 7168683220,
-      "number": 687,
-      "repoFullName": "ZcashCommunityGrants/zcashcommunitygrants",
-      "title": "Zcash Ghana 2027",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/687",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-21T22:48:11Z",
-      "reward": {
-        "raw": "$50,000",
-        "amount": 50000,
-        "currency": "USD",
-        "estimatedUsd": 50000
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7165899899,
-      "number": 1657,
+      "id": 7174661623,
+      "number": 1684,
       "repoFullName": "NoFxAiOS/nofx",
-      "title": "[BOUNTY][Docs] Refresh Getting Started (EN + zh-CN): fix broken quick-start commands, add exchange guide index — $100 proposal",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1657",
-      "labels": [
-        "enhancement"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T20:27:04Z",
-      "reward": {
-        "raw": "$100",
-        "amount": 100,
-        "currency": "USD",
-        "estimatedUsd": 100
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7169432547,
-      "number": 1523,
-      "repoFullName": "freedom-winds/BountyScout",
-      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
-      "url": "https://github.com/freedom-winds/BountyScout/issues/1523",
-      "labels": [
-        "bounty-alert"
-      ],
+      "title": "[BOUNTY][Docs] Japanese (ja) Prompt Writing Guide (docs/prompt-guide.ja.md) — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1684",
+      "labels": [],
       "comments": 0,
       "hasAssignee": false,
       "ageDays": 0,
-      "createdAt": "2026-12-21T23:27:29Z",
+      "createdAt": "2026-12-22T04:38:59Z",
       "reward": {
         "raw": "$50",
         "amount": 50,
@@ -71,41 +25,146 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7136403454,
-      "number": 1625,
+      "id": 7174333685,
+      "number": 1683,
       "repoFullName": "NoFxAiOS/nofx",
-      "title": "[BOUNTY CLAIM] Give contributors working API and database entry points in the community guide",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1625",
+      "title": "[BOUNTY][Docs] Grid trading user guide (EN + zh-CN): configure, risk limits, auto-pause — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1683",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-22T04:18:23Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7173697346,
+      "number": 1680,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Docs] Japanese (ja) Troubleshooting guide (docs/guides/TROUBLESHOOTING.ja.md) — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1680",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-22T03:40:12Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7173694643,
+      "number": 1679,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Docs] Japanese (ja) FAQ guide (docs/guides/faq.ja.md) — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1679",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-22T03:40:02Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7173662894,
+      "number": 1678,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Docs] Indonesian (id) Indodax API setup guide (docs/getting-started/indodax-api.id.md) — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1678",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-22T03:38:04Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7173661578,
+      "number": 1677,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Docs] Indonesian (id) Troubleshooting guide (docs/guides/TROUBLESHOOTING.id.md) — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1677",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-22T03:37:59Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7172595015,
+      "number": 1674,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Docs] Indonesian (id) FAQ guide (docs/guides/faq.id.md) — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1674",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-22T02:33:36Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7162437281,
+      "number": 61,
+      "repoFullName": "bondprobe/bondprobe",
+      "title": "Proposal: PydanticAI pre-pay check example with offline fixtures (50 USDC)",
+      "url": "https://github.com/bondprobe/bondprobe/issues/61",
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 1.5,
-      "createdAt": "2026-12-20T12:07:44Z",
+      "ageDays": 0.5,
+      "createdAt": "2026-12-21T17:29:56Z",
       "reward": {
         "raw": "50 USDC",
         "amount": 50,
         "currency": "USDC",
-        "estimatedUsd": 50
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7155959020,
-      "number": 1636,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[BOUNTY CLAIM] Harden web indicators against short and flat kline series (EMA/MACD crash, RSI NaN)",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1636",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.5,
-      "createdAt": "2026-12-21T12:26:13Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
         "estimatedUsd": 50
       },
       "isHoneypot": false,
@@ -123,7 +182,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.3,
+      "ageDays": 1.5,
       "createdAt": "2026-12-20T15:59:07Z",
       "reward": {
         "raw": "$50",
@@ -147,7 +206,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T22:23:44Z",
       "reward": {
         "raw": "$35",
@@ -171,7 +230,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.5,
       "createdAt": "2026-12-21T15:50:18Z",
       "reward": {
         "raw": "$35",
@@ -192,36 +251,13 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.9,
+      "ageDays": 7.1,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
         "amount": 0.3,
         "currency": "ZEC",
         "estimatedUsd": 13.5
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7167160256,
-      "number": 1874,
-      "repoFullName": "dev-kp-eloper/BountyScout",
-      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1874",
-      "labels": [
-        "bounty-alert"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T21:30:48Z",
-      "reward": {
-        "raw": "$5",
-        "amount": 5,
-        "currency": "USD",
-        "estimatedUsd": 5
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -239,7 +275,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.4,
+      "ageDays": 0.6,
       "createdAt": "2026-12-21T14:22:16Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -262,7 +298,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.5,
+      "ageDays": 0.7,
       "createdAt": "2026-12-21T13:00:28Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -286,7 +322,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.5,
+      "ageDays": 6.7,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -309,7 +345,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.3,
+      "ageDays": 7.5,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -333,7 +369,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.4,
+      "ageDays": 0.6,
       "createdAt": "2026-12-21T14:22:17Z",
       "reward": {
         "raw": "0.031 ZEC",
@@ -356,7 +392,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.5,
+      "ageDays": 0.7,
       "createdAt": "2026-12-21T11:40:22Z",
       "reward": {
         "raw": "0.031 ZEC",
@@ -377,7 +413,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2.3,
+      "ageDays": 2.5,
       "createdAt": "2026-12-19T16:52:37Z",
       "reward": {
         "raw": "0.03 ZEC",
@@ -401,7 +437,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.5,
+      "ageDays": 7.7,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -424,7 +460,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.5,
+      "ageDays": 7.7,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -437,27 +473,6 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7137643969,
-      "number": 1626,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[Docs bounty proposal] Clarify the status of the Hyperliquid integration brief",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1626",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1.4,
-      "createdAt": "2026-12-20T13:57:35Z",
-      "reward": {
-        "raw": "10 USDC",
-        "amount": 10,
-        "currency": "USDC",
-        "estimatedUsd": 10
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 97
-    },
-    {
       "id": 7166592283,
       "number": 2,
       "repoFullName": "decentralpark1/bounty-argreed",
@@ -468,7 +483,7 @@
       ],
       "comments": 3,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:02:49Z",
       "reward": {
         "raw": "$5",
@@ -491,7 +506,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:36Z",
       "reward": {
         "raw": "$5",
@@ -514,7 +529,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:41Z",
       "reward": null,
       "isHoneypot": false,
@@ -532,7 +547,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:40Z",
       "reward": null,
       "isHoneypot": false,
@@ -550,7 +565,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:38Z",
       "reward": null,
       "isHoneypot": false,
@@ -568,7 +583,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:35Z",
       "reward": null,
       "isHoneypot": false,
@@ -586,7 +601,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:33Z",
       "reward": null,
       "isHoneypot": false,
@@ -604,7 +619,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:31Z",
       "reward": null,
       "isHoneypot": false,
@@ -622,7 +637,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:29Z",
       "reward": null,
       "isHoneypot": false,
@@ -640,7 +655,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:02:54Z",
       "reward": null,
       "isHoneypot": false,
@@ -658,7 +673,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:04:02Z",
       "reward": null,
       "isHoneypot": false,
@@ -676,7 +691,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:50Z",
       "reward": null,
       "isHoneypot": false,
@@ -694,7 +709,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:04:00Z",
       "reward": null,
       "isHoneypot": false,
@@ -712,98 +727,8 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "createdAt": "2026-12-21T21:03:58Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
-    },
-    {
-      "id": 7166613741,
-      "number": 3,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Flags that can be turned off with `--no-`",
-      "url": "https://github.com/decentralpark1/optgrove/issues/3",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T21:03:54Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
-    },
-    {
-      "id": 7166614255,
-      "number": 4,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/decentralpark1/optgrove/issues/4",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T21:03:55Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
-    },
-    {
-      "id": 7166614778,
-      "number": 5,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Restrict an option to a set of choices",
-      "url": "https://github.com/decentralpark1/optgrove/issues/5",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T21:03:57Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
-    },
-    {
-      "id": 7166613153,
-      "number": 2,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Short options written together",
-      "url": "https://github.com/decentralpark1/optgrove/issues/2",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T21:03:52Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
-    },
-    {
-      "id": 7166602384,
-      "number": 8,
-      "repoFullName": "dmarzzz/argleaf",
-      "title": "[options] Suggest the closest option for a mistyped name",
-      "url": "https://github.com/dmarzzz/argleaf/issues/8",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-21T21:03:20Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -818,12 +743,105 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2.7,
+      "ageDays": 2.9,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 93
+    },
+    {
+      "id": 6223736610,
+      "number": 2,
+      "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
+      "title": "[Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (recount_bot_fable004_clockwork_turnip_polyglot_parable_703)",
+      "url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/2",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 46.7,
+      "createdAt": "2026-11-05T13:04:02Z",
+      "reward": {
+        "raw": "$600",
+        "amount": 600,
+        "currency": "USD",
+        "estimatedUsd": 600
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 90
+    },
+    {
+      "id": 6223737202,
+      "number": 2,
+      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
+      "title": "[Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption",
+      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 46.7,
+      "createdAt": "2026-11-05T13:04:04Z",
+      "reward": {
+        "raw": "$600",
+        "amount": 600,
+        "currency": "USD",
+        "estimatedUsd": 600
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 90
+    },
+    {
+      "id": 6564455710,
+      "number": 24,
+      "repoFullName": "Adeolu05/zec-bounty-alerts",
+      "title": "ZecHub bounty: Diseño de carrusel: Conoce las Funciones Principales de 0xramp (0.04 ZEC)",
+      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/24",
+      "labels": [
+        "zechub-bounty",
+        "matches-you"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 28.5,
+      "createdAt": "2026-11-23T17:00:20Z",
+      "reward": {
+        "raw": "0.04 ZEC",
+        "amount": 0.04,
+        "currency": "ZEC",
+        "estimatedUsd": 1.8
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 90
+    },
+    {
+      "id": 6850307177,
+      "number": 50,
+      "repoFullName": "Adeolu05/zec-bounty-alerts",
+      "title": "ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 47 (0.025 ZEC)",
+      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/50",
+      "labels": [
+        "zechub-bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 14.5,
+      "createdAt": "2026-12-07T16:00:22Z",
+      "reward": {
+        "raw": "0.025 ZEC",
+        "amount": 0.025,
+        "currency": "ZEC",
+        "estimatedUsd": 1.13
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 90
     }
   ]
 }
