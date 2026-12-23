@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-22T22:35:59.547Z` · Scanned **96** issues, blocked **10** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-23T03:53:25.205Z` · Scanned **98** issues, blocked **7** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$300** | `digitopia376-sketch/bounty-board` | [#63 [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures](https://github.com/digitopia376-sketch/bounty-board/issues/63) | 1 |
-| 100 | **$300** | `markankamaransheogarat-sys/ping` | [#15 feat(miniapp): execute real Soroban split-escrow and envelope-drop transaction](https://github.com/markankamaransheogarat-sys/ping/issues/15) | 2 |
-| 100 | **$300** | `markankamaransheogarat-sys/ping` | [#17 feat(android): integrate push notifications (FCM) for new messages and incomin](https://github.com/markankamaransheogarat-sys/ping/issues/17) | 3 |
+| 100 | **$300** | `digitopia376-sketch/bounty-board` | [#62 [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live](https://github.com/digitopia376-sketch/bounty-board/issues/62) | 1 |
 | 100 | **$150** | `0xramp-labs/0xramp-docs` | [#39 Spanish version of the Buy, Sell, Pay, Privacy and Bank freeze risk pages (fix](https://github.com/0xramp-labs/0xramp-docs/issues/39) | 2 |
-| 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
-| 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
-| 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
-| 100 | **0.3 ZEC** | `ZecHub/zec-bounties` | [#828 Bounty proposal: Memo Inspector + Unified Address Builder tabs for zechub.wiki](https://github.com/ZecHub/zec-bounties/issues/828) | 0 |
-| 100 | **10 USDC** | `vivirony955/ShopVerse` | [#29 Bounty proposal: Russian (ru-RU) price alerts and fallback tests](https://github.com/vivirony955/ShopVerse/issues/29) | 0 |
-| 100 | **0.06 ZEC** | `panoskokmotos/panoskokmotos` | [#41 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/panoskokmotos/panoskokmotos/issues/41) | 0 |
+| 100 | **$60** | `chunxiaoxx/nautilus-compass` | [#71 [BOUNTY][Docs] Japanese (ja) README and quickstart for Nautilus Compass — US$6](https://github.com/chunxiaoxx/nautilus-compass/issues/71) | 0 |
+| 100 | **$50** | `mallonepay/pay-per-token-llm-gateway` | [#135 [Bounty proposal] Spanish (es) contributor + quickstart guide — US$50 direct-U](https://github.com/mallonepay/pay-per-token-llm-gateway/issues/135) | 0 |
+| 100 | **$50** | `AI-WorkDeck/aiworkdeck` | [#2519 [BOUNTY][Docs] Spanish (es) README (README.es.md) — US$50 proposal](https://github.com/AI-WorkDeck/aiworkdeck/issues/2519) | 0 |
+| 100 | **$50** | `Roxonn-FutureTech/Roxonn-Platform` | [#126 [Bounty Proposal $50 USDC] Spanish contributor onboarding guide + docs consist](https://github.com/Roxonn-FutureTech/Roxonn-Platform/issues/126) | 0 |
+| 100 | **$50** | `swcstudiospace/PumpDesk` | [#286 [Bounty Proposal] Spanish quickstart translation (docs/i18n/es) for #262 — US$](https://github.com/swcstudiospace/PumpDesk/issues/286) | 2 |
+| 100 | **$50** | `Eskyee/agentbot-opensource` | [#335 [BOUNTY][Docs] Japanese (ja) README and deployment quickstart — US$50 proposal](https://github.com/Eskyee/agentbot-opensource/issues/335) | 0 |
+| 100 | **$50** | `BankrBot/skills` | [#946 [BOUNTY][Docs] Japanese (ja) getting-started guide for Bankr Skills — US$50 pr](https://github.com/BankrBot/skills/issues/946) | 0 |
+| 100 | **$50** | `sybil-solutions/local-ai-registry` | [#776 [Bounty proposal] Spanish (es) contributor guide for the recipe kit — would yo](https://github.com/sybil-solutions/local-ai-registry/issues/776) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests

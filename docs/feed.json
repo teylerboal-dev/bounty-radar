@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T22:35:59.547Z",
-  "totalScanned": 96,
-  "honeypotsBlocked": 10,
+  "generatedAt": "2026-12-23T03:53:25.205Z",
+  "totalScanned": 98,
+  "honeypotsBlocked": 7,
   "results": [
     {
-      "id": 7064815563,
-      "number": 63,
+      "id": 7064814965,
+      "number": 62,
       "repoFullName": "digitopia376-sketch/bounty-board",
-      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures",
-      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/63",
+      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live",
+      "url": "https://github.com/digitopia376-sketch/bounty-board/issues/62",
       "labels": [
         "bounty",
         "lang:python",
@@ -16,62 +16,8 @@
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 6,
-      "createdAt": "2026-12-16T22:49:49Z",
-      "reward": {
-        "raw": "$300",
-        "amount": 300,
-        "currency": "USD",
-        "estimatedUsd": 300
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7181395155,
-      "number": 15,
-      "repoFullName": "markankamaransheogarat-sys/ping",
-      "title": "feat(miniapp): execute real Soroban split-escrow and envelope-drop transactions from chat",
-      "url": "https://github.com/markankamaransheogarat-sys/ping/issues/15",
-      "labels": [
-        "help wanted",
-        "contracts",
-        "miniapp",
-        "bounty: $300",
-        "complexity: hard"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.5,
-      "createdAt": "2026-12-22T10:14:07Z",
-      "reward": {
-        "raw": "$300",
-        "amount": 300,
-        "currency": "USD",
-        "estimatedUsd": 300
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7181396506,
-      "number": 17,
-      "repoFullName": "markankamaransheogarat-sys/ping",
-      "title": "feat(android): integrate push notifications (FCM) for new messages and incoming USDC drops",
-      "url": "https://github.com/markankamaransheogarat-sys/ping/issues/17",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "miniapp",
-        "bounty: $300",
-        "complexity: hard"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 0.5,
-      "createdAt": "2026-12-22T10:14:10Z",
+      "ageDays": 6.2,
+      "createdAt": "2026-12-16T22:49:47Z",
       "reward": {
         "raw": "$300",
         "amount": 300,
@@ -91,13 +37,246 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0.6,
+      "ageDays": 0.9,
       "createdAt": "2026-12-22T07:10:08Z",
       "reward": {
         "raw": "$150",
         "amount": 150,
         "currency": "USD",
         "estimatedUsd": 150
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7203393527,
+      "number": 71,
+      "repoFullName": "chunxiaoxx/nautilus-compass",
+      "title": "[BOUNTY][Docs] Japanese (ja) README and quickstart for Nautilus Compass — US$60 proposal",
+      "url": "https://github.com/chunxiaoxx/nautilus-compass/issues/71",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-23T02:11:13Z",
+      "reward": {
+        "raw": "$60",
+        "amount": 60,
+        "currency": "USD",
+        "estimatedUsd": 60
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7205004473,
+      "number": 135,
+      "repoFullName": "mallonepay/pay-per-token-llm-gateway",
+      "title": "[Bounty proposal] Spanish (es) contributor + quickstart guide — US$50 direct-USDC proposal (Maybe Rewarded)",
+      "url": "https://github.com/mallonepay/pay-per-token-llm-gateway/issues/135",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-23T03:41:31Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7204668745,
+      "number": 2519,
+      "repoFullName": "AI-WorkDeck/aiworkdeck",
+      "title": "[BOUNTY][Docs] Spanish (es) README (README.es.md) — US$50 proposal",
+      "url": "https://github.com/AI-WorkDeck/aiworkdeck/issues/2519",
+      "labels": [
+        "enhancement"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-23T03:22:06Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7204634518,
+      "number": 126,
+      "repoFullName": "Roxonn-FutureTech/Roxonn-Platform",
+      "title": "[Bounty Proposal $50 USDC] Spanish contributor onboarding guide + docs consistency pass",
+      "url": "https://github.com/Roxonn-FutureTech/Roxonn-Platform/issues/126",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-23T03:20:05Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7204693828,
+      "number": 286,
+      "repoFullName": "swcstudiospace/PumpDesk",
+      "title": "[Bounty Proposal] Spanish quickstart translation (docs/i18n/es) for #262 — US$50",
+      "url": "https://github.com/swcstudiospace/PumpDesk/issues/286",
+      "labels": [],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-23T03:23:33Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7203400676,
+      "number": 335,
+      "repoFullName": "Eskyee/agentbot-opensource",
+      "title": "[BOUNTY][Docs] Japanese (ja) README and deployment quickstart — US$50 proposal",
+      "url": "https://github.com/Eskyee/agentbot-opensource/issues/335",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-23T02:11:35Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7203397141,
+      "number": 946,
+      "repoFullName": "BankrBot/skills",
+      "title": "[BOUNTY][Docs] Japanese (ja) getting-started guide for Bankr Skills — US$50 proposal",
+      "url": "https://github.com/BankrBot/skills/issues/946",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-23T02:11:23Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7204277903,
+      "number": 776,
+      "repoFullName": "sybil-solutions/local-ai-registry",
+      "title": "[Bounty proposal] Spanish (es) contributor guide for the recipe kit — would you open a $50 docs bounty?",
+      "url": "https://github.com/sybil-solutions/local-ai-registry/issues/776",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-23T02:59:51Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7203688718,
+      "number": 43,
+      "repoFullName": "Hobie1Kenobi/agentic-crypto-swarm-prototype",
+      "title": "[BOUNTY][Docs] Spanish (es) MCP integration guide — x402/Base USDC quickstart ($50 proposal)",
+      "url": "https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/43",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-23T02:27:13Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7203667049,
+      "number": 35,
+      "repoFullName": "vivirony955/ShopVerse",
+      "title": "Bounty proposal: Brazilian Portuguese (pt-BR) localization dictionary for storefront & cart plugins ($50 USDC)",
+      "url": "https://github.com/vivirony955/ShopVerse/issues/35",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-23T02:25:58Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7203390618,
+      "number": 614,
+      "repoFullName": "prism-explorer/prism",
+      "title": "Bounty proposal: fix getNetworkPulse divide-by-zero on young networks (#426) + tests — $50 USDC",
+      "url": "https://github.com/prism-explorer/prism/issues/614",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.1,
+      "createdAt": "2026-12-23T02:11:04Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -114,7 +293,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2.3,
+      "ageDays": 2.5,
       "createdAt": "2026-12-20T15:59:07Z",
       "reward": {
         "raw": "$50",
@@ -138,7 +317,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1,
+      "ageDays": 1.2,
       "createdAt": "2026-12-21T22:23:44Z",
       "reward": {
         "raw": "$35",
@@ -162,13 +341,34 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.3,
+      "ageDays": 1.5,
       "createdAt": "2026-12-21T15:50:18Z",
       "reward": {
         "raw": "$35",
         "amount": 35,
         "currency": "USD",
         "estimatedUsd": 35
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7204258355,
+      "number": 17,
+      "repoFullName": "imi-blockchain/change-requests",
+      "title": "[Bounty] Update stale Ethereum 2.0 / shard-chain wording in the Ethereum 101 guide ($25 proposal)",
+      "url": "https://github.com/imi-blockchain/change-requests/issues/17",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-23T02:58:43Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -183,34 +383,13 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.8,
+      "ageDays": 8,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.3 ZEC",
         "amount": 0.3,
         "currency": "ZEC",
         "estimatedUsd": 13.5
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7196657579,
-      "number": 29,
-      "repoFullName": "vivirony955/ShopVerse",
-      "title": "Bounty proposal: Russian (ru-RU) price alerts and fallback tests",
-      "url": "https://github.com/vivirony955/ShopVerse/issues/29",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-22T20:39:44Z",
-      "reward": {
-        "raw": "10 USDC",
-        "amount": 10,
-        "currency": "USDC",
-        "estimatedUsd": 10
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -228,7 +407,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.3,
+      "ageDays": 1.6,
       "createdAt": "2026-12-21T14:22:16Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -251,7 +430,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.4,
+      "ageDays": 1.6,
       "createdAt": "2026-12-21T13:00:28Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -275,7 +454,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.4,
+      "ageDays": 7.7,
       "createdAt": "2026-12-15T11:51:25Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -298,7 +477,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.3,
+      "ageDays": 8.5,
       "createdAt": "2026-12-14T16:20:24Z",
       "reward": {
         "raw": "0.05 ZEC",
@@ -322,7 +501,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.3,
+      "ageDays": 1.6,
       "createdAt": "2026-12-21T14:22:17Z",
       "reward": {
         "raw": "0.031 ZEC",
@@ -345,7 +524,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.5,
+      "ageDays": 1.7,
       "createdAt": "2026-12-21T11:40:22Z",
       "reward": {
         "raw": "0.031 ZEC",
@@ -366,7 +545,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.2,
+      "ageDays": 3.5,
       "createdAt": "2026-12-19T16:52:37Z",
       "reward": {
         "raw": "0.03 ZEC",
@@ -390,7 +569,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.4,
+      "ageDays": 8.6,
       "createdAt": "2026-12-14T12:39:59Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -413,7 +592,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.4,
+      "ageDays": 8.7,
       "createdAt": "2026-12-14T12:00:22Z",
       "reward": {
         "raw": "0.029 ZEC",
@@ -436,7 +615,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.5,
       "createdAt": "2026-12-22T15:40:03Z",
       "reward": null,
       "isHoneypot": false,
@@ -452,33 +631,12 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.3,
+      "ageDays": 0.5,
       "createdAt": "2026-12-22T15:36:20Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 93
-    },
-    {
-      "id": 7192805724,
-      "number": 1697,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[BOUNTY][Docs] Simplified Chinese versions of Migration Guide + PnL guide — US$60 proposal",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1697",
-      "labels": [],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 0.2,
-      "createdAt": "2026-12-22T17:54:55Z",
-      "reward": {
-        "raw": "$60",
-        "amount": 60,
-        "currency": "USD",
-        "estimatedUsd": 60
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 92
     },
     {
       "id": 6223736610,
@@ -491,7 +649,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 47.4,
+      "ageDays": 47.6,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -514,7 +672,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 47.4,
+      "ageDays": 47.6,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -535,7 +693,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.6,
+      "ageDays": 3.9,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
@@ -543,289 +701,148 @@
       "winnabilityScore": 88
     },
     {
-      "id": 7166607433,
+      "id": 7199364222,
+      "number": 1483,
+      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1384",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-22T22:41:23Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 7166566349,
       "number": 4,
-      "repoFullName": "dmarzzz/bounty-flagstem",
+      "repoFullName": "dmarzzz/bounty-argvine",
       "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/4",
+      "url": "https://github.com/dmarzzz/bounty-argvine/issues/4",
       "labels": [
         "bounty"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:35Z",
+      "ageDays": 1.3,
+      "createdAt": "2026-12-21T21:01:30Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 7166608543,
+      "id": 7166566993,
+      "number": 5,
+      "repoFullName": "dmarzzz/bounty-argvine",
+      "title": "[options] Restrict an option to a set of choices",
+      "url": "https://github.com/dmarzzz/bounty-argvine/issues/5",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 1.3,
+      "createdAt": "2026-12-21T21:01:32Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 7166567576,
       "number": 6,
-      "repoFullName": "dmarzzz/bounty-flagstem",
+      "repoFullName": "dmarzzz/bounty-argvine",
       "title": "[options] Read option defaults from environment variables",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/6",
+      "url": "https://github.com/dmarzzz/bounty-argvine/issues/6",
       "labels": [
         "bounty"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:38Z",
+      "ageDays": 1.3,
+      "createdAt": "2026-12-21T21:01:34Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 7166609068,
+      "id": 7166568183,
       "number": 7,
-      "repoFullName": "dmarzzz/bounty-flagstem",
+      "repoFullName": "dmarzzz/bounty-argvine",
       "title": "[options] Accept unique prefixes of long option names",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/7",
+      "url": "https://github.com/dmarzzz/bounty-argvine/issues/7",
       "labels": [
         "bounty"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:40Z",
+      "ageDays": 1.3,
+      "createdAt": "2026-12-21T21:01:36Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 7166609584,
+      "id": 7166568798,
       "number": 8,
-      "repoFullName": "dmarzzz/bounty-flagstem",
+      "repoFullName": "dmarzzz/bounty-argvine",
       "title": "[options] Suggest the closest option for a mistyped name",
-      "url": "https://github.com/dmarzzz/bounty-flagstem/issues/8",
+      "url": "https://github.com/dmarzzz/bounty-argvine/issues/8",
       "labels": [
         "bounty"
       ],
-      "comments": 2,
+      "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:41Z",
+      "ageDays": 1.3,
+      "createdAt": "2026-12-21T21:01:37Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 7166614255,
+      "id": 7166586681,
       "number": 4,
-      "repoFullName": "decentralpark1/optgrove",
+      "repoFullName": "decentralpark1/bounty-optfern",
       "title": "[options] Convert option values with `type`",
-      "url": "https://github.com/decentralpark1/optgrove/issues/4",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:55Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7166615266,
-      "number": 6,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Read option defaults from environment variables",
-      "url": "https://github.com/decentralpark1/optgrove/issues/6",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:58Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7166615778,
-      "number": 7,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Accept unique prefixes of long option names",
-      "url": "https://github.com/decentralpark1/optgrove/issues/7",
+      "url": "https://github.com/decentralpark1/bounty-optfern/issues/4",
       "labels": [
         "bounty"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:04:00Z",
+      "ageDays": 1.3,
+      "createdAt": "2026-12-21T21:02:31Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
     },
     {
-      "id": 7166616285,
-      "number": 8,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Suggest the closest option for a mistyped name",
-      "url": "https://github.com/decentralpark1/optgrove/issues/8",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:04:02Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7166612631,
-      "number": 1,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Options that can be given more than once",
-      "url": "https://github.com/decentralpark1/optgrove/issues/1",
+      "id": 7166587336,
+      "number": 5,
+      "repoFullName": "decentralpark1/bounty-optfern",
+      "title": "[options] Restrict an option to a set of choices",
+      "url": "https://github.com/decentralpark1/bounty-optfern/issues/5",
       "labels": [
         "bounty"
       ],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:50Z",
+      "ageDays": 1.3,
+      "createdAt": "2026-12-21T21:02:33Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 87
-    },
-    {
-      "id": 7166613153,
-      "number": 2,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Short options written together",
-      "url": "https://github.com/decentralpark1/optgrove/issues/2",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:52Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7166613741,
-      "number": 3,
-      "repoFullName": "decentralpark1/optgrove",
-      "title": "[options] Flags that can be turned off with `--no-`",
-      "url": "https://github.com/decentralpark1/optgrove/issues/3",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1.1,
-      "createdAt": "2026-12-21T21:03:54Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7187704629,
-      "number": 6900,
-      "repoFullName": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `pdf powershell project way` — answer 2 linked question(s)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6900",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.3,
-      "createdAt": "2026-12-22T14:35:35Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7198639025,
-      "number": 2,
-      "repoFullName": "Arrow-air/dao-gbc",
-      "title": "Grant proposal: Arrow AI-search visibility (GEO) audit + llms.txt and structured-data pack for arrowair.com docs",
-      "url": "https://github.com/Arrow-air/dao-gbc/issues/2",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-22T22:07:29Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7195519947,
-      "number": 1701,
-      "repoFullName": "NoFxAiOS/nofx",
-      "title": "[Bounty proposal] Fix contributor navigation and frontend checks in both CONTRIBUTING guides",
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1701",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-22T19:49:43Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
-    },
-    {
-      "id": 7162413624,
-      "number": 663,
-      "repoFullName": "Ayush441-python/AUREN",
-      "title": "[Bug Bounty] classify_and_register_ticker() caches \"General Equities\" as both sector and group: unrelated unmapped tickers get a phantom \"100% sits in one sector\" penalty and 0% Broad selloff shock",
-      "url": "https://github.com/Ayush441-python/AUREN/issues/663",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 1.2,
-      "createdAt": "2026-12-21T17:28:44Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 81
-    },
-    {
-      "id": 7132283278,
-      "number": 7,
-      "repoFullName": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "title": "[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "micro-task",
-        "cpu-only"
-      ],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 2.7,
-      "createdAt": "2026-12-20T04:59:33Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 81
     }
   ]
 }
