@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-23T22:23:00.549Z` · Scanned **98** issues, blocked **20** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-24T03:56:48.978Z` · Scanned **95** issues, blocked **8** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$3,000** | `digitopia376-sketch/bounty-board` | [#23 [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $30](https://github.com/digitopia376-sketch/bounty-board/issues/23) | 4 |
 | 100 | **$150** | `0xramp-labs/0xramp-docs` | [#39 Spanish version of the Buy, Sell, Pay, Privacy and Bank freeze risk pages (fix](https://github.com/0xramp-labs/0xramp-docs/issues/39) | 2 |
-| 100 | **$100** | `urllib3/urllib3` | [#5486 [Bounty proposal] Simplified Chinese README (README.zh-CN.md) — $100](https://github.com/urllib3/urllib3/issues/5486) | 2 |
-| 100 | **$100** | `Rohank143/BountyScout` | [#223 🎯 Bounty Alert: 18 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/223) | 0 |
-| 100 | **$75** | `digitopia376-sketch/bounty-board` | [#101 [BOUNTY $75] vivirony955/ShopVerse#44 — Bounty proposal: Thailand region pack ](https://github.com/digitopia376-sketch/bounty-board/issues/101) | 0 |
-| 100 | **$75** | `vivirony955/ShopVerse` | [#44 Bounty proposal: Thailand region pack (`shopverse-thailand`) — VAT TaxStrategy](https://github.com/vivirony955/ShopVerse/issues/44) | 0 |
-| 100 | **$50** | `digitopia376-sketch/bounty-board` | [#102 [BOUNTY $50] MiniMax-AI/minimax-code#743 — [BOUNTY][Docs] French README (READM](https://github.com/digitopia376-sketch/bounty-board/issues/102) | 0 |
-| 100 | **$50** | `MiniMax-AI/minimax-code` | [#743 [BOUNTY][Docs] French README (README_FR.md) — $50 proposal](https://github.com/MiniMax-AI/minimax-code/issues/743) | 2 |
-| 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
-| 100 | **0.25 SOL** | `Solizardking/Crust` | [#235 Independent reproduction bounty: Crust × Raydium quote benchmark (0.25 SOL)](https://github.com/Solizardking/Crust/issues/235) | 2 |
+| 100 | **$75** | `vivirony955/ShopVerse` | [#49 Bounty proposal: Philippines region pack (`shopverse-philippines`) — VAT TaxSt](https://github.com/vivirony955/ShopVerse/issues/49) | 0 |
+| 100 | **$75** | `vivirony955/ShopVerse` | [#48 Bounty proposal: Simplified Chinese README (README.zh-CN.md) — $75](https://github.com/vivirony955/ShopVerse/issues/48) | 0 |
+| 100 | **$50** | `Directcode2/floky-board` | [#116 [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/ag](https://github.com/Directcode2/floky-board/issues/116) | 1 |
+| 100 | **$50** | `alfrexo95/bounty-bot` | [#142 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/alfrexo95/bounty-bot/issues/142) | 0 |
+| 100 | **$50** | `Directcode2/floky-board` | [#117 [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondp](https://github.com/Directcode2/floky-board/issues/117) | 1 |
+| 100 | **$50** | `alfrexo95/bounty-bot` | [#141 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/alfrexo95/bounty-bot/issues/141) | 0 |
+| 100 | **$50** | `sybil-solutions/local-ai-registry` | [#788 [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $50](https://github.com/sybil-solutions/local-ai-registry/issues/788) | 2 |
+| 100 | **50 USDC** | `Arrow-air/website` | [#280 [Bounty Proposal][Content] Simplified Chinese (zh-CN) Guides — 50 USDC](https://github.com/Arrow-air/website/issues/280) | 0 |
+| 100 | **$50** | `mallonepay/pay-per-token-llm-gateway` | [#136 [Bounty proposal] Simplified Chinese (zh-CN) quickstart + contributor guide — ](https://github.com/mallonepay/pay-per-token-llm-gateway/issues/136) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
