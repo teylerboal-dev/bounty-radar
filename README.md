@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-24T03:56:48.978Z` · Scanned **95** issues, blocked **8** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-24T12:55:05.193Z` · Scanned **93** issues, blocked **12** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
+| 100 | **$200** | `Dhortune67/transact-contracts` | [#10 Second-pass review — 10 minor findings (6 Low, 4 Informational), with runnable](https://github.com/Dhortune67/transact-contracts/issues/10) | 0 |
 | 100 | **$150** | `0xramp-labs/0xramp-docs` | [#39 Spanish version of the Buy, Sell, Pay, Privacy and Bank freeze risk pages (fix](https://github.com/0xramp-labs/0xramp-docs/issues/39) | 2 |
-| 100 | **$75** | `vivirony955/ShopVerse` | [#49 Bounty proposal: Philippines region pack (`shopverse-philippines`) — VAT TaxSt](https://github.com/vivirony955/ShopVerse/issues/49) | 0 |
-| 100 | **$75** | `vivirony955/ShopVerse` | [#48 Bounty proposal: Simplified Chinese README (README.zh-CN.md) — $75](https://github.com/vivirony955/ShopVerse/issues/48) | 0 |
-| 100 | **$50** | `Directcode2/floky-board` | [#116 [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/ag](https://github.com/Directcode2/floky-board/issues/116) | 1 |
-| 100 | **$50** | `alfrexo95/bounty-bot` | [#142 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/alfrexo95/bounty-bot/issues/142) | 0 |
-| 100 | **$50** | `Directcode2/floky-board` | [#117 [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondp](https://github.com/Directcode2/floky-board/issues/117) | 1 |
-| 100 | **$50** | `alfrexo95/bounty-bot` | [#141 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/alfrexo95/bounty-bot/issues/141) | 0 |
-| 100 | **$50** | `sybil-solutions/local-ai-registry` | [#788 [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $50](https://github.com/sybil-solutions/local-ai-registry/issues/788) | 2 |
-| 100 | **50 USDC** | `Arrow-air/website` | [#280 [Bounty Proposal][Content] Simplified Chinese (zh-CN) Guides — 50 USDC](https://github.com/Arrow-air/website/issues/280) | 0 |
-| 100 | **$50** | `mallonepay/pay-per-token-llm-gateway` | [#136 [Bounty proposal] Simplified Chinese (zh-CN) quickstart + contributor guide — ](https://github.com/mallonepay/pay-per-token-llm-gateway/issues/136) | 0 |
+| 100 | **$125** | `digitopia376-sketch/bounty-board` | [#113 [BOUNTY $125] NoFxAiOS/nofx#1766 — [BOUNTY CLAIM] Docs proposal: English AI mo](https://github.com/digitopia376-sketch/bounty-board/issues/113) | 0 |
+| 100 | **$125** | `NoFxAiOS/nofx` | [#1766 [BOUNTY CLAIM] Docs proposal: English AI model & Claw402 cost-control guide (d](https://github.com/NoFxAiOS/nofx/issues/1766) | 1 |
+| 100 | **$100** | `digitopia376-sketch/bounty-board` | [#112 [BOUNTY $100] paraspell/xcm-tools#2895 — [Bug bounty] Swap auto-select reinter](https://github.com/digitopia376-sketch/bounty-board/issues/112) | 0 |
+| 100 | **$50** | `Hobie1Kenobi/agentic-crypto-swarm-prototype` | [#45 [BOUNTY][Docs] 日本語 (ja) MCP連携ガイド — x402/Base USDC クイックスタート（$50提案）](https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/45) | 1 |
+| 100 | **$50** | `catpuppyapp/PuppyGit` | [#158 Proposal: Brazilian Portuguese (pt-BR) strings.xml translation, fixed US$50](https://github.com/catpuppyapp/PuppyGit/issues/158) | 0 |
+| 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
+| 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
+| 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
