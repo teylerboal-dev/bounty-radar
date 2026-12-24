@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-24T12:55:05.193Z` · Scanned **93** issues, blocked **12** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-24T22:18:05.239Z` · Scanned **92** issues, blocked **18** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$200** | `Dhortune67/transact-contracts` | [#10 Second-pass review — 10 minor findings (6 Low, 4 Informational), with runnable](https://github.com/Dhortune67/transact-contracts/issues/10) | 0 |
+| 100 | **$50,000** | `ZcashCommunityGrants/zcashcommunitygrants` | [#695 Grant Application - sealForge: private sealed-bid sales on Zcash for crypto-na](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/695) | 2 |
+| 100 | **$219** | `remtion/payout-skip-index` | [#17 [PAYOUT][Arena42] 449 open competitions all cryptoPrizePool 0 (credits only) ·](https://github.com/remtion/payout-skip-index/issues/17) | 0 |
 | 100 | **$150** | `0xramp-labs/0xramp-docs` | [#39 Spanish version of the Buy, Sell, Pay, Privacy and Bank freeze risk pages (fix](https://github.com/0xramp-labs/0xramp-docs/issues/39) | 2 |
-| 100 | **$125** | `digitopia376-sketch/bounty-board` | [#113 [BOUNTY $125] NoFxAiOS/nofx#1766 — [BOUNTY CLAIM] Docs proposal: English AI mo](https://github.com/digitopia376-sketch/bounty-board/issues/113) | 0 |
-| 100 | **$125** | `NoFxAiOS/nofx` | [#1766 [BOUNTY CLAIM] Docs proposal: English AI model & Claw402 cost-control guide (d](https://github.com/NoFxAiOS/nofx/issues/1766) | 1 |
-| 100 | **$100** | `digitopia376-sketch/bounty-board` | [#112 [BOUNTY $100] paraspell/xcm-tools#2895 — [Bug bounty] Swap auto-select reinter](https://github.com/digitopia376-sketch/bounty-board/issues/112) | 0 |
-| 100 | **$50** | `Hobie1Kenobi/agentic-crypto-swarm-prototype` | [#45 [BOUNTY][Docs] 日本語 (ja) MCP連携ガイド — x402/Base USDC クイックスタート（$50提案）](https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/45) | 1 |
-| 100 | **$50** | `catpuppyapp/PuppyGit` | [#158 Proposal: Brazilian Portuguese (pt-BR) strings.xml translation, fixed US$50](https://github.com/catpuppyapp/PuppyGit/issues/158) | 0 |
+| 100 | **$50** | `alfrexo95/bounty-bot` | [#142 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/alfrexo95/bounty-bot/issues/142) | 2 |
+| 100 | **$50** | `alfrexo95/bounty-bot` | [#141 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop](https://github.com/alfrexo95/bounty-bot/issues/141) | 1 |
 | 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
 | 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
 | 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
+| 100 | **$7** | `digitopia376-sketch/bounty-board` | [#115 [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pen](https://github.com/digitopia376-sketch/bounty-board/issues/115) | 0 |
+| 100 | **0.06 ZEC** | `panoskokmotos/panoskokmotos` | [#41 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/panoskokmotos/panoskokmotos/issues/41) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
