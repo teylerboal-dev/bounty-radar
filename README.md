@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-26T12:03:25.388Z` · Scanned **97** issues, blocked **16** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-26T21:10:50.464Z` · Scanned **98** issues, blocked **12** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$50,000** | `ZcashCommunityGrants/zcashcommunitygrants` | [#703 Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Ha](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/703) | 1 |
-| 100 | **$2,500** | `ntab-cc/hackmas-bounty-radar` | [#1 Bounty Radar daily report — 2026-12-26](https://github.com/ntab-cc/hackmas-bounty-radar/issues/1) | 0 |
-| 100 | **$200** | `Bx1-dev/bounty-board` | [#142 [BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native ](https://github.com/Bx1-dev/bounty-board/issues/142) | 2 |
-| 100 | **$200** | `Bx1-dev/bounty-board` | [#141 [BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qu](https://github.com/Bx1-dev/bounty-board/issues/141) | 0 |
-| 100 | **$100** | `vivirony955/ShopVerse` | [#54 Bounty proposal: Canada region pack (`shopverse-ca`) — GST/HST/PST/QST TaxStra](https://github.com/vivirony955/ShopVerse/issues/54) | 1 |
-| 100 | **$100** | `CapSoftware/Cap` | [#6423 [Bounty Proposal][UGC/Video] Beginner walkthrough: record, edit & share your f](https://github.com/CapSoftware/Cap/issues/6423) | 2 |
-| 100 | **$75** | `vivirony955/ShopVerse` | [#56 Bounty proposal: India beginner tutorial — 0 to your first ShopVerse store (sh](https://github.com/vivirony955/ShopVerse/issues/56) | 1 |
-| 100 | **$75** | `bondprobe/bondprobe` | [#80 Proposal: smolagents pre-pay check example with offline fixtures ($75 USDC)](https://github.com/bondprobe/bondprobe/issues/80) | 1 |
-| 100 | **$50** | `Bx1-dev/bounty-board` | [#136 [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: ex](https://github.com/Bx1-dev/bounty-board/issues/136) | 0 |
-| 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
+| 100 | **$20,000** | `Bx1-dev/bounty-board` | [#144 [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fic](https://github.com/Bx1-dev/bounty-board/issues/144) | 1 |
+| 100 | **$9,612.28** | `remtion/payout-skip-index` | [#32 [PAYOUT][Taskmarket] 275 USDC transfers out of the Base Diamond = 125.70 USDC ](https://github.com/remtion/payout-skip-index/issues/32) | 0 |
+| 100 | **$250** | `hashgraph/guardian` | [#7728 Proposal: Persian getting-started guide (docs bounty)](https://github.com/hashgraph/guardian/issues/7728) | 0 |
+| 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
+| 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
+| 100 | **$100** | `Bx1-dev/bounty-board` | [#148 [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay ](https://github.com/Bx1-dev/bounty-board/issues/148) | 0 |
+| 100 | **$100** | `Bx1-dev/bounty-board` | [#146 [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md ](https://github.com/Bx1-dev/bounty-board/issues/146) | 2 |
+| 100 | **$100** | `Arrow-air/website` | [#295 Proposal: Persian Overview + Guides bundle](https://github.com/Arrow-air/website/issues/295) | 0 |
+| 100 | **$100** | `urllib3/urllib3` | [#5518 Proposal: Persian README translation](https://github.com/urllib3/urllib3/issues/5518) | 0 |
+| 100 | **$100** | `akash-network/website` | [#1503 Proposal: Persian getting-started guide](https://github.com/akash-network/website/issues/1503) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
