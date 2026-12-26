@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-26T03:40:38.275Z` · Scanned **98** issues, blocked **10** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-26T12:03:25.388Z` · Scanned **97** issues, blocked **16** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$100** | `Bx1-dev/bounty-board` | [#121 [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: ](https://github.com/Bx1-dev/bounty-board/issues/121) | 2 |
-| 100 | **$100** | `Bx1-dev/bounty-board` | [#128 [BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable valid](https://github.com/Bx1-dev/bounty-board/issues/128) | 0 |
-| 100 | **$100** | `firecrawl/firecrawl` | [#6670 [Bounty Proposal $100] JavaScript example: extract grant amount and deadline t](https://github.com/firecrawl/firecrawl/issues/6670) | 0 |
-| 100 | **$75** | `Bx1-dev/bounty-board` | [#119 [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example](https://github.com/Bx1-dev/bounty-board/issues/119) | 2 |
-| 100 | **$50** | `NoFxAiOS/nofx` | [#1804 [BOUNTY][Docs] Backup and restore guide for self-hosted NOFX — $50 proposal](https://github.com/NoFxAiOS/nofx/issues/1804) | 0 |
+| 100 | **$50,000** | `ZcashCommunityGrants/zcashcommunitygrants` | [#703 Grant Application - Zcash Light-Client Metadata and Viewing-Key Safety Test Ha](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/703) | 1 |
+| 100 | **$2,500** | `ntab-cc/hackmas-bounty-radar` | [#1 Bounty Radar daily report — 2026-12-26](https://github.com/ntab-cc/hackmas-bounty-radar/issues/1) | 0 |
+| 100 | **$200** | `Bx1-dev/bounty-board` | [#142 [BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native ](https://github.com/Bx1-dev/bounty-board/issues/142) | 2 |
+| 100 | **$200** | `Bx1-dev/bounty-board` | [#141 [BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qu](https://github.com/Bx1-dev/bounty-board/issues/141) | 0 |
+| 100 | **$100** | `vivirony955/ShopVerse` | [#54 Bounty proposal: Canada region pack (`shopverse-ca`) — GST/HST/PST/QST TaxStra](https://github.com/vivirony955/ShopVerse/issues/54) | 1 |
+| 100 | **$100** | `CapSoftware/Cap` | [#6423 [Bounty Proposal][UGC/Video] Beginner walkthrough: record, edit & share your f](https://github.com/CapSoftware/Cap/issues/6423) | 2 |
+| 100 | **$75** | `vivirony955/ShopVerse` | [#56 Bounty proposal: India beginner tutorial — 0 to your first ShopVerse store (sh](https://github.com/vivirony955/ShopVerse/issues/56) | 1 |
+| 100 | **$75** | `bondprobe/bondprobe` | [#80 Proposal: smolagents pre-pay check example with offline fixtures ($75 USDC)](https://github.com/bondprobe/bondprobe/issues/80) | 1 |
+| 100 | **$50** | `Bx1-dev/bounty-board` | [#136 [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: ex](https://github.com/Bx1-dev/bounty-board/issues/136) | 0 |
 | 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
-| 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
-| 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
-| 100 | **$25** | `Bx1-dev/bounty-board` | [#129 [BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range test — e](https://github.com/Bx1-dev/bounty-board/issues/129) | 0 |
-| 100 | **$25** | `Bx1-dev/bounty-board` | [#124 [BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.ltl tuto](https://github.com/Bx1-dev/bounty-board/issues/124) | 2 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
