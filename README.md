@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-27T03:12:28.183Z` · Scanned **88** issues, blocked **14** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-27T12:16:46.595Z` · Scanned **94** issues, blocked **13** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
+| 100 | **$500** | `chessai/amulet-lines` | [#16 Bounty baseline after the November 30 Modern ban](https://github.com/chessai/amulet-lines/issues/16) | 0 |
 | 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
 | 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
+| 100 | **$90** | `remotion-dev/remotion` | [#14973 [Bounty proposal $90] Example: batch-render vertical product promo videos from](https://github.com/remotion-dev/remotion/issues/14973) | 0 |
+| 100 | **$90** | `CapSoftware/Cap` | [#6502 [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$90](https://github.com/CapSoftware/Cap/issues/6502) | 1 |
 | 100 | **$60** | `ZecHub/zechub` | [#3230 Proposal: wiki external link census with raw dataset and fix PRs (US$60 in shi](https://github.com/ZecHub/zechub/issues/3230) | 1 |
-| 100 | **$50** | `vivirony955/ShopVerse` | [#66 Bounty proposal: Arabic (ar) localization dictionary for storefront & cart plu](https://github.com/vivirony955/ShopVerse/issues/66) | 0 |
 | 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
-| 100 | **40 USDC** | `Arrow-air/website` | [#298 [Bounty Proposal][Content] Thai (th) contributor guide: What are Bounties + Ho](https://github.com/Arrow-air/website/issues/298) | 0 |
 | 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
 | 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
-| 100 | **$25** | `Bx1-dev/bounty-board` | [#155 [BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster co](https://github.com/Bx1-dev/bounty-board/issues/155) | 0 |
-| 100 | **$25** | `josedab/chronicle` | [#132 Proposal: Korean README (README.ko.md) translation ($25)](https://github.com/josedab/chronicle/issues/132) | 1 |
+| 100 | **$25** | `Bx1-dev/bounty-board` | [#165 [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box](https://github.com/Bx1-dev/bounty-board/issues/165) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
