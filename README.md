@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-27T12:16:46.595Z` · Scanned **94** issues, blocked **13** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-27T21:39:30.742Z` · Scanned **93** issues, blocked **15** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$500** | `chessai/amulet-lines` | [#16 Bounty baseline after the November 30 Modern ban](https://github.com/chessai/amulet-lines/issues/16) | 0 |
 | 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
 | 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
-| 100 | **$90** | `remotion-dev/remotion` | [#14973 [Bounty proposal $90] Example: batch-render vertical product promo videos from](https://github.com/remotion-dev/remotion/issues/14973) | 0 |
-| 100 | **$90** | `CapSoftware/Cap` | [#6502 [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$90](https://github.com/CapSoftware/Cap/issues/6502) | 1 |
-| 100 | **$60** | `ZecHub/zechub` | [#3230 Proposal: wiki external link census with raw dataset and fix PRs (US$60 in shi](https://github.com/ZecHub/zechub/issues/3230) | 1 |
+| 100 | **$75** | `sybil-solutions/local-ai-registry` | [#802 [Bounty Proposal $75] Beginner checklist: submit your first recipe + common va](https://github.com/sybil-solutions/local-ai-registry/issues/802) | 1 |
 | 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
 | 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
 | 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
-| 100 | **$25** | `Bx1-dev/bounty-board` | [#165 [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box](https://github.com/Bx1-dev/bounty-board/issues/165) | 0 |
+| 100 | **$25** | `Bx1-dev/bounty-board` | [#172 [BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a](https://github.com/Bx1-dev/bounty-board/issues/172) | 2 |
+| 100 | **0.06 ZEC** | `panoskokmotos/panoskokmotos` | [#41 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/panoskokmotos/panoskokmotos/issues/41) | 0 |
+| 100 | **0.06 ZEC** | `Adeolu05/zec-bounty-alerts` | [#57 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/Adeolu05/zec-bounty-alerts/issues/57) | 0 |
+| 100 | **0.031 ZEC** | `panoskokmotos/panoskokmotos` | [#42 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 49 (0.031](https://github.com/panoskokmotos/panoskokmotos/issues/42) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
