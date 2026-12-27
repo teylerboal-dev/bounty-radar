@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-26T21:10:50.464Z` · Scanned **98** issues, blocked **12** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-27T03:12:28.183Z` · Scanned **88** issues, blocked **14** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$20,000** | `Bx1-dev/bounty-board` | [#144 [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fic](https://github.com/Bx1-dev/bounty-board/issues/144) | 1 |
-| 100 | **$9,612.28** | `remtion/payout-skip-index` | [#32 [PAYOUT][Taskmarket] 275 USDC transfers out of the Base Diamond = 125.70 USDC ](https://github.com/remtion/payout-skip-index/issues/32) | 0 |
-| 100 | **$250** | `hashgraph/guardian` | [#7728 Proposal: Persian getting-started guide (docs bounty)](https://github.com/hashgraph/guardian/issues/7728) | 0 |
 | 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
 | 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
-| 100 | **$100** | `Bx1-dev/bounty-board` | [#148 [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay ](https://github.com/Bx1-dev/bounty-board/issues/148) | 0 |
-| 100 | **$100** | `Bx1-dev/bounty-board` | [#146 [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md ](https://github.com/Bx1-dev/bounty-board/issues/146) | 2 |
-| 100 | **$100** | `Arrow-air/website` | [#295 Proposal: Persian Overview + Guides bundle](https://github.com/Arrow-air/website/issues/295) | 0 |
-| 100 | **$100** | `urllib3/urllib3` | [#5518 Proposal: Persian README translation](https://github.com/urllib3/urllib3/issues/5518) | 0 |
-| 100 | **$100** | `akash-network/website` | [#1503 Proposal: Persian getting-started guide](https://github.com/akash-network/website/issues/1503) | 0 |
+| 100 | **$60** | `ZecHub/zechub` | [#3230 Proposal: wiki external link census with raw dataset and fix PRs (US$60 in shi](https://github.com/ZecHub/zechub/issues/3230) | 1 |
+| 100 | **$50** | `vivirony955/ShopVerse` | [#66 Bounty proposal: Arabic (ar) localization dictionary for storefront & cart plu](https://github.com/vivirony955/ShopVerse/issues/66) | 0 |
+| 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
+| 100 | **40 USDC** | `Arrow-air/website` | [#298 [Bounty Proposal][Content] Thai (th) contributor guide: What are Bounties + Ho](https://github.com/Arrow-air/website/issues/298) | 0 |
+| 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
+| 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
+| 100 | **$25** | `Bx1-dev/bounty-board` | [#155 [BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster co](https://github.com/Bx1-dev/bounty-board/issues/155) | 0 |
+| 100 | **$25** | `josedab/chronicle` | [#132 Proposal: Korean README (README.ko.md) translation ($25)](https://github.com/josedab/chronicle/issues/132) | 1 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
