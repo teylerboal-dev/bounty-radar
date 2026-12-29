@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-29T01:20:31.048Z` · Scanned **91** issues, blocked **9** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-29T14:08:47.316Z` · Scanned **96** issues, blocked **9** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
 | 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
 | 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
-| 100 | **$77.42** | `remtion/payout-skip-index` | [#77 [PAYOUT][DeskCrew] 답변 코퍼스 82건·온체인 79tx 63.82 USDC 일치 · 원장 95건 $77.42 와 차이 13건 ](https://github.com/remtion/payout-skip-index/issues/77) | 1 |
-| 100 | **$75** | `ankithm-113/vigyl` | [#10 [bounty] GitLab CI triage before retrying a pipeline (five read-only runbooks)](https://github.com/ankithm-113/vigyl/issues/10) | 0 |
-| 100 | **$50** | `lastmile-ai/mcp-agent` | [#896 [BOUNTY][Docs] Arabic (ar) README + hello-world example — US$50 USDC proposal](https://github.com/lastmile-ai/mcp-agent/issues/896) | 0 |
+| 100 | **$50** | `obsidianmd/obsidian-skills` | [#185 [Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $50 USDC](https://github.com/obsidianmd/obsidian-skills/issues/185) | 0 |
+| 100 | **$50** | `vivirony955/ShopVerse` | [#82 Bounty proposal: Indonesian plugin tutorial translation (docs/plugins/tutorial](https://github.com/vivirony955/ShopVerse/issues/82) | 0 |
 | 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
-| 100 | **0.25 SOL** | `Solizardking/Crust` | [#1084 [BOUNTY][Docs] Arabic (ar) docs translation: README.ar.md + GETTING_STARTED.ar](https://github.com/Solizardking/Crust/issues/1084) | 0 |
 | 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
 | 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
 | 100 | **0.06 ZEC** | `panoskokmotos/panoskokmotos` | [#41 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/panoskokmotos/panoskokmotos/issues/41) | 0 |
+| 100 | **0.06 ZEC** | `Adeolu05/zec-bounty-alerts` | [#57 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/Adeolu05/zec-bounty-alerts/issues/57) | 0 |
+| 100 | **0.031 ZEC** | `panoskokmotos/panoskokmotos` | [#42 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 49 (0.031](https://github.com/panoskokmotos/panoskokmotos/issues/42) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
