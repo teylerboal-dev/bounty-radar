@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-28T14:59:40.698Z` · Scanned **97** issues, blocked **8** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-29T01:20:31.048Z` · Scanned **91** issues, blocked **9** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
-| 100 | **$250** | `Bx1-dev/bounty-board` | [#181 [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest](https://github.com/Bx1-dev/bounty-board/issues/181) | 2 |
 | 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
 | 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
-| 100 | **$100** | `Bx1-dev/bounty-board` | [#186 [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + ](https://github.com/Bx1-dev/bounty-board/issues/186) | 0 |
-| 100 | **$50** | `browser-use/browser-use` | [#6870 [Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $50 USDC fixed](https://github.com/browser-use/browser-use/issues/6870) | 0 |
-| 100 | **50 USDC** | `Arrow-air/website` | [#334 [Bounty Proposal][Content] Simplified Chinese (zh-CN) remaining Community page](https://github.com/Arrow-air/website/issues/334) | 0 |
+| 100 | **$77.42** | `remtion/payout-skip-index` | [#77 [PAYOUT][DeskCrew] 답변 코퍼스 82건·온체인 79tx 63.82 USDC 일치 · 원장 95건 $77.42 와 차이 13건 ](https://github.com/remtion/payout-skip-index/issues/77) | 1 |
+| 100 | **$75** | `ankithm-113/vigyl` | [#10 [bounty] GitLab CI triage before retrying a pipeline (five read-only runbooks)](https://github.com/ankithm-113/vigyl/issues/10) | 0 |
+| 100 | **$50** | `lastmile-ai/mcp-agent` | [#896 [BOUNTY][Docs] Arabic (ar) README + hello-world example — US$50 USDC proposal](https://github.com/lastmile-ai/mcp-agent/issues/896) | 0 |
 | 100 | **$50** | `dev-kp-eloper/BountyScout` | [#1869 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1869) | 0 |
+| 100 | **0.25 SOL** | `Solizardking/Crust` | [#1084 [BOUNTY][Docs] Arabic (ar) docs translation: README.ar.md + GETTING_STARTED.ar](https://github.com/Solizardking/Crust/issues/1084) | 0 |
 | 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
 | 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
-| 100 | **$25** | `Bx1-dev/bounty-board` | [#190 [BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect re](https://github.com/Bx1-dev/bounty-board/issues/190) | 0 |
+| 100 | **0.06 ZEC** | `panoskokmotos/panoskokmotos` | [#41 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/panoskokmotos/panoskokmotos/issues/41) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
