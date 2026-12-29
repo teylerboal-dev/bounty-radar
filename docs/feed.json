@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T14:08:47.316Z",
-  "totalScanned": 96,
-  "honeypotsBlocked": 9,
+  "generatedAt": "2026-12-29T22:55:12.210Z",
+  "totalScanned": 98,
+  "honeypotsBlocked": 7,
   "results": [
     {
       "id": 7297581989,
@@ -14,7 +14,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2.7,
+      "ageDays": 3.1,
       "createdAt": "2026-12-26T20:40:08Z",
       "reward": {
         "raw": "$200",
@@ -37,7 +37,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 2.7,
+      "ageDays": 3.1,
       "createdAt": "2026-12-26T20:38:38Z",
       "reward": {
         "raw": "$200",
@@ -50,65 +50,136 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7359933579,
-      "number": 185,
-      "repoFullName": "obsidianmd/obsidian-skills",
-      "title": "[Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $50 USDC",
-      "url": "https://github.com/obsidianmd/obsidian-skills/issues/185",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-29T13:40:38Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7354506073,
-      "number": 82,
-      "repoFullName": "vivirony955/ShopVerse",
-      "title": "Bounty proposal: Indonesian plugin tutorial translation (docs/plugins/tutorial.id.md) — $50 USDC",
-      "url": "https://github.com/vivirony955/ShopVerse/issues/82",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.2,
-      "createdAt": "2026-12-29T08:59:43Z",
-      "reward": {
-        "raw": "$50",
-        "amount": 50,
-        "currency": "USD",
-        "estimatedUsd": 50
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7139128382,
-      "number": 1869,
-      "repoFullName": "dev-kp-eloper/BountyScout",
-      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
-      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1869",
+      "id": 7371180516,
+      "number": 248,
+      "repoFullName": "Rohank143/BountyScout",
+      "title": "🎯 Bounty Alert: 12 New Opportunityies found",
+      "url": "https://github.com/Rohank143/BountyScout/issues/248",
       "labels": [
         "bounty-alert"
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.9,
-      "createdAt": "2026-12-20T15:59:07Z",
+      "ageDays": 0,
+      "createdAt": "2026-12-29T22:37:25Z",
+      "reward": {
+        "raw": "$90",
+        "amount": 90,
+        "currency": "USD",
+        "estimatedUsd": 90
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7370617252,
+      "number": 18,
+      "repoFullName": "gundarev/BountyScout",
+      "title": "🎯 Bounty Alert: 11 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/18",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-29T22:06:04Z",
       "reward": {
         "raw": "$50",
         "amount": 50,
         "currency": "USD",
         "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7370169546,
+      "number": 1558,
+      "repoFullName": "freedom-winds/BountyScout",
+      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1558",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-29T21:44:00Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7350729125,
+      "number": 1852,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Small Feature] .env safety pre-flight checker (scripts/check_env_safety.py) — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1852",
+      "labels": [],
+      "comments": 2,
+      "hasAssignee": false,
+      "ageDays": 0.7,
+      "createdAt": "2026-12-29T05:14:18Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7361317403,
+      "number": 1557,
+      "repoFullName": "freedom-winds/BountyScout",
+      "title": "🎯 Bounty Alert: 13 New Opportunityies found",
+      "url": "https://github.com/freedom-winds/BountyScout/issues/1557",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-29T14:44:36Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7365826967,
+      "number": 12,
+      "repoFullName": "gundarev/BountyScout",
+      "title": "🎯 Bounty Alert: 17 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/12",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.2,
+      "createdAt": "2026-12-29T18:08:16Z",
+      "reward": {
+        "raw": "0.25 SOL",
+        "amount": 0.25,
+        "currency": "SOL",
+        "estimatedUsd": 45
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -126,7 +197,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.7,
+      "ageDays": 8,
       "createdAt": "2026-12-21T22:23:44Z",
       "reward": {
         "raw": "$35",
@@ -150,13 +221,100 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.9,
+      "ageDays": 8.3,
       "createdAt": "2026-12-21T15:50:18Z",
       "reward": {
         "raw": "$35",
         "amount": 35,
         "currency": "USD",
         "estimatedUsd": 35
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7351664174,
+      "number": 8693,
+      "repoFullName": "hummingbot/hummingbot",
+      "title": "[Bounty Proposal][Docs] Japanese (ja) README (README.ja.md) — $30 USDC fixed",
+      "url": "https://github.com/hummingbot/hummingbot/issues/8693",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.7,
+      "createdAt": "2026-12-29T06:16:06Z",
+      "reward": {
+        "raw": "$30",
+        "amount": 30,
+        "currency": "USD",
+        "estimatedUsd": 30
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7323401533,
+      "number": 8687,
+      "repoFullName": "hummingbot/hummingbot",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $25 USDC fixed",
+      "url": "https://github.com/hummingbot/hummingbot/issues/8687",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 1.8,
+      "createdAt": "2026-12-28T04:13:57Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7326606746,
+      "number": 55973,
+      "repoFullName": "supabase/supabase",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) DEVELOPERS guide (DEVELOPERS.zh-CN.md) — $25 USDC fixed",
+      "url": "https://github.com/supabase/supabase/issues/55973",
+      "labels": [
+        "external-issue",
+        "to-triage"
+      ],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 1.6,
+      "createdAt": "2026-12-28T07:38:46Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 100
+    },
+    {
+      "id": 7323402151,
+      "number": 63,
+      "repoFullName": "TechBeme/open-higgsfield",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $25 USDC fixed",
+      "url": "https://github.com/TechBeme/open-higgsfield/issues/63",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 1.8,
+      "createdAt": "2026-12-28T04:13:59Z",
+      "reward": {
+        "raw": "$25",
+        "amount": 25,
+        "currency": "USD",
+        "estimatedUsd": 25
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -174,7 +332,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8,
+      "ageDays": 8.4,
       "createdAt": "2026-12-21T14:22:16Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -197,7 +355,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8,
+      "ageDays": 8.4,
       "createdAt": "2026-12-21T13:00:28Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -221,7 +379,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8,
+      "ageDays": 8.4,
       "createdAt": "2026-12-21T14:22:17Z",
       "reward": {
         "raw": "0.031 ZEC",
@@ -244,7 +402,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.1,
+      "ageDays": 8.5,
       "createdAt": "2026-12-21T11:40:22Z",
       "reward": {
         "raw": "0.031 ZEC",
@@ -265,7 +423,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 7.3,
+      "ageDays": 7.7,
       "createdAt": "2026-12-22T07:10:08Z",
       "reward": {
         "raw": "$150",
@@ -278,25 +436,64 @@
       "winnabilityScore": 99
     },
     {
-      "id": 7360187415,
-      "number": 23,
-      "repoFullName": "nobosslab/quietbill",
-      "title": "Shop",
-      "url": "https://github.com/nobosslab/quietbill/issues/23",
+      "id": 7319141003,
+      "number": 433,
+      "repoFullName": "kyegomez/zeta",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — $20 USDC fixed",
+      "url": "https://github.com/kyegomez/zeta/issues/433",
       "labels": [],
-      "comments": 1,
+      "comments": 2,
       "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-29T13:52:34Z",
+      "ageDays": 2,
+      "createdAt": "2026-12-27T23:13:30Z",
       "reward": {
-        "raw": "10 USDT",
-        "amount": 10,
-        "currency": "USDT",
-        "estimatedUsd": 10
+        "raw": "$20",
+        "amount": 20,
+        "currency": "USD",
+        "estimatedUsd": 20
       },
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 97
+    },
+    {
+      "id": 7326607172,
+      "number": 6858,
+      "repoFullName": "browser-use/browser-use",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) CLOUD guide (CLOUD.zh-CN.md) — $20 USDC fixed",
+      "url": "https://github.com/browser-use/browser-use/issues/6858",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 1.6,
+      "createdAt": "2026-12-28T07:38:48Z",
+      "reward": {
+        "raw": "$20",
+        "amount": 20,
+        "currency": "USD",
+        "estimatedUsd": 20
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 97
+    },
+    {
+      "id": 7371157847,
+      "number": 1906,
+      "repoFullName": "dev-kp-eloper/BountyScout",
+      "title": "🎯 Bounty Alert: 12 New Opportunityies found",
+      "url": "https://github.com/dev-kp-eloper/BountyScout/issues/1906",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0,
+      "createdAt": "2026-12-29T22:36:06Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
     },
     {
       "id": 7339307198,
@@ -307,7 +504,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.8,
+      "ageDays": 1.2,
       "createdAt": "2026-12-28T18:13:06Z",
       "reward": null,
       "isHoneypot": false,
@@ -315,20 +512,91 @@
       "winnabilityScore": 93
     },
     {
-      "id": 7297354467,
-      "number": 3234,
-      "repoFullName": "ZecHub/zechub",
-      "title": "Proposal: Bahasa Indonesia translation of Using_Zcash/Wallets.md (last non-archive ID gap, 258/262)",
-      "url": "https://github.com/ZecHub/zechub/issues/3234",
+      "id": 7314544620,
+      "number": 683,
+      "repoFullName": "sendaifun/solana-agent-kit",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README and first-agent guide — $60 USDC",
+      "url": "https://github.com/sendaifun/solana-agent-kit/issues/683",
       "labels": [],
-      "comments": 0,
+      "comments": 3,
       "hasAssignee": false,
-      "ageDays": 2.7,
-      "createdAt": "2026-12-26T20:24:16Z",
-      "reward": null,
+      "ageDays": 2.2,
+      "createdAt": "2026-12-27T17:59:08Z",
+      "reward": {
+        "raw": "$60",
+        "amount": 60,
+        "currency": "USD",
+        "estimatedUsd": 60
+      },
       "isHoneypot": false,
       "honeypotReason": null,
-      "winnabilityScore": 93
+      "winnabilityScore": 92
+    },
+    {
+      "id": 7332718377,
+      "number": 17344,
+      "repoFullName": "langflow-ai/langflow",
+      "title": "[Bounty Proposal][Docs] Simplified Chinese README (README.zh-CN.md) — US$50",
+      "url": "https://github.com/langflow-ai/langflow/issues/17344",
+      "labels": [
+        "enhancement",
+        "docs"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 1.4,
+      "createdAt": "2026-12-28T13:05:11Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 92
+    },
+    {
+      "id": 7345208108,
+      "number": 31457,
+      "repoFullName": "BasedHardware/omi",
+      "title": "[Bounty Proposal][Docs] Urdu (ur) CONTRIBUTING guide — US$50",
+      "url": "https://github.com/BasedHardware/omi/issues/31457",
+      "labels": [],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 1,
+      "createdAt": "2026-12-28T23:16:38Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 92
+    },
+    {
+      "id": 7346498794,
+      "number": 896,
+      "repoFullName": "lastmile-ai/mcp-agent",
+      "title": "[BOUNTY][Docs] Arabic (ar) README + hello-world example — US$50 USDC proposal",
+      "url": "https://github.com/lastmile-ai/mcp-agent/issues/896",
+      "labels": [],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 0.9,
+      "createdAt": "2026-12-29T00:36:14Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 92
     },
     {
       "id": 6223737202,
@@ -341,7 +609,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 54,
+      "ageDays": 54.4,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -364,7 +632,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 54,
+      "ageDays": 54.4,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -385,7 +653,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 14.4,
+      "ageDays": 14.8,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.07 ZEC",
@@ -398,6 +666,22 @@
       "winnabilityScore": 90
     },
     {
+      "id": 7297354467,
+      "number": 3234,
+      "repoFullName": "ZecHub/zechub",
+      "title": "Proposal: Bahasa Indonesia translation of Using_Zcash/Wallets.md (last non-archive ID gap, 258/262)",
+      "url": "https://github.com/ZecHub/zechub/issues/3234",
+      "labels": [],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 3.1,
+      "createdAt": "2026-12-26T20:24:16Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 88
+    },
+    {
       "id": 7210653654,
       "number": 221,
       "repoFullName": "Rohank143/BountyScout",
@@ -408,7 +692,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.2,
+      "ageDays": 6.6,
       "createdAt": "2026-12-23T08:40:53Z",
       "reward": null,
       "isHoneypot": false,
@@ -426,7 +710,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.9,
+      "ageDays": 7.3,
       "createdAt": "2026-12-22T15:40:03Z",
       "reward": null,
       "isHoneypot": false,
@@ -442,12 +726,49 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 6.9,
+      "ageDays": 7.3,
       "createdAt": "2026-12-22T15:36:20Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 88
+    },
+    {
+      "id": 7215893686,
+      "number": 1732,
+      "repoFullName": "NoFxAiOS/nofx",
+      "title": "[BOUNTY][Docs] Bring the Chinese half of SECURITY.md to parity with the English half — $50 proposal",
+      "url": "https://github.com/NoFxAiOS/nofx/issues/1732",
+      "labels": [],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 6.4,
+      "createdAt": "2026-12-23T12:34:15Z",
+      "reward": {
+        "raw": "$50",
+        "amount": 50,
+        "currency": "USD",
+        "estimatedUsd": 50
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
+    },
+    {
+      "id": 7360654636,
+      "number": 3287,
+      "repoFullName": "ZecHub/zechub",
+      "title": "Proposal: Bahasa Indonesia translation of ZecWeekly 99 newsletter",
+      "url": "https://github.com/ZecHub/zechub/issues/3287",
+      "labels": [],
+      "comments": 1,
+      "hasAssignee": false,
+      "ageDays": 0.4,
+      "createdAt": "2026-12-29T14:13:57Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 87
     },
     {
       "id": 7350103359,
@@ -458,7 +779,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.4,
+      "ageDays": 0.8,
       "createdAt": "2026-12-29T04:32:41Z",
       "reward": null,
       "isHoneypot": false,
@@ -474,7 +795,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 3.1,
+      "ageDays": 3.5,
       "createdAt": "2026-12-26T10:50:25Z",
       "reward": null,
       "isHoneypot": false,
@@ -490,7 +811,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 10.3,
+      "ageDays": 10.7,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
@@ -506,316 +827,12 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 6.2,
+      "ageDays": 6.6,
       "createdAt": "2026-12-23T09:27:37Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
-    },
-    {
-      "id": 7339293420,
-      "number": 992,
-      "repoFullName": "Solizardking/Crust",
-      "title": "[Bounty Proposal] Indonesian (id) FIRST-PROGRAM translation: docs/i18n/FIRST-PROGRAM.id.md — 0.25 SOL",
-      "url": "https://github.com/Solizardking/Crust/issues/992",
-      "labels": [],
-      "comments": 6,
-      "hasAssignee": false,
-      "ageDays": 0.8,
-      "createdAt": "2026-12-28T18:12:24Z",
-      "reward": {
-        "raw": "0.25 SOL",
-        "amount": 0.25,
-        "currency": "SOL",
-        "estimatedUsd": 45
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 76
-    },
-    {
-      "id": 7132283278,
-      "number": 7,
-      "repoFullName": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "title": "[Micro-Task · 0.8× Replication] Independently verify #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "micro-task",
-        "cpu-only",
-        "replication"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 9.4,
-      "createdAt": "2026-12-20T04:59:33Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 76
-    },
-    {
-      "id": 7132282880,
-      "number": 6,
-      "repoFullName": "LBD-Literature-Based-Discovery/conjecture-lab",
-      "title": "[Micro-Task · 0.8× Replication] Independently verify #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)",
-      "url": "https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "micro-task",
-        "cpu-only",
-        "replication"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 9.4,
-      "createdAt": "2026-12-20T04:59:30Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 76
-    },
-    {
-      "id": 6388280338,
-      "number": 8,
-      "repoFullName": "ilhamraduanbis-source/toyol-digital",
-      "title": "Toyol Mission Engine — persistent mission queue and heartbeat",
-      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/8",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 45.2,
-      "createdAt": "2026-11-14T09:43:16Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 72
-    },
-    {
-      "id": 5299734998,
-      "number": 3,
-      "repoFullName": "KenzyNuel/zechub",
-      "title": "🔗 Link health dashboard",
-      "url": "https://github.com/KenzyNuel/zechub/issues/3",
-      "labels": [
-        "link-health"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 120.1,
-      "createdAt": "2026-08-31T11:44:14Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 72
-    },
-    {
-      "id": 6322466663,
-      "number": 608,
-      "repoFullName": "ZecHub/zec-bounties",
-      "title": "bug(teams): uploaded team banner not shown on /teams cards and cropped/stretched on the team page",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/608",
-      "labels": [],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 48.4,
-      "createdAt": "2026-11-11T05:40:10Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 72
-    },
-    {
-      "id": 6223736459,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/protocol-conformance-relay",
-      "title": "[Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (recount_grimm_khm001_frog_king_and_iron_henry_c35)",
-      "url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 6,
-      "hasAssignee": false,
-      "ageDays": 54,
-      "createdAt": "2026-11-05T13:04:02Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 71
-    },
-    {
-      "id": 6223737041,
-      "number": 1,
-      "repoFullName": "WholeTroutMedia/agent-conformance-quarantine",
-      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
-      "url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 8,
-      "hasAssignee": false,
-      "ageDays": 54,
-      "createdAt": "2026-11-05T13:04:04Z",
-      "reward": {
-        "raw": "$450",
-        "amount": 450,
-        "currency": "USD",
-        "estimatedUsd": 450
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 71
-    },
-    {
-      "id": 7252538139,
-      "number": 17,
-      "repoFullName": "muniworld/muni",
-      "title": "Translate the README into your language",
-      "url": "https://github.com/muniworld/muni/issues/17",
-      "labels": [
-        "documentation",
-        "good first issue"
-      ],
-      "comments": 3,
-      "hasAssignee": false,
-      "ageDays": 4.8,
-      "createdAt": "2026-12-24T17:51:26Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 68
-    },
-    {
-      "id": 6414432683,
-      "number": 7,
-      "repoFullName": "zoo-apps/papers",
-      "title": "Thinking Chains: proof-carrying research execution (canonical receipt)",
-      "url": "https://github.com/zoo-apps/papers/issues/7",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "flagship",
-        "p0",
-        "research",
-        "thinking-chains",
-        "hip-1352"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 43.4,
-      "createdAt": "2026-11-16T04:51:47Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 66
-    },
-    {
-      "id": 6408737548,
-      "number": 56,
-      "repoFullName": "hanzoai/engine",
-      "title": "Continuous batching, chunked prefill and latency-aware scheduling",
-      "url": "https://github.com/hanzoai/engine/issues/56",
-      "labels": [
-        "help wanted",
-        "bounty",
-        "p1",
-        "perf",
-        "research",
-        "hip-1346",
-        "triaged"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 43.8,
-      "createdAt": "2026-11-15T19:55:09Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 66
-    },
-    {
-      "id": 6882034596,
-      "number": 815,
-      "repoFullName": "ZecHub/zec-bounties",
-      "title": "All our open fixes in one list, as asked in #421",
-      "url": "https://github.com/ZecHub/zec-bounties/issues/815",
-      "labels": [],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 20.7,
-      "createdAt": "2026-12-08T22:00:07Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 66
-    },
-    {
-      "id": 5518390476,
-      "number": 2047,
-      "repoFullName": "ditto-assistant/ditto-subnet",
-      "title": "Publish the DittoBench build-bounty board and GitHub contributor guide",
-      "url": "https://github.com/ditto-assistant/ditto-subnet/issues/2047",
-      "labels": [
-        "documentation",
-        "good first issue",
-        "help wanted",
-        "bounty"
-      ],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 100,
-      "createdAt": "2026-09-20T14:22:57Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 64
-    },
-    {
-      "id": 6433333699,
-      "number": 61,
-      "repoFullName": "hanzoai/vfs",
-      "title": "[Bounty #4] Similarity-clustered immutable images · visor / vfs (RubikFS)",
-      "url": "https://github.com/hanzoai/vfs/issues/61",
-      "labels": [
-        "help wanted",
-        "perf",
-        "research",
-        "visor",
-        "bounty",
-        "triaged"
-      ],
-      "comments": 8,
-      "hasAssignee": false,
-      "ageDays": 42.6,
-      "createdAt": "2026-11-16T23:42:50Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 50
-    },
-    {
-      "id": 4502638273,
-      "number": 395,
-      "repoFullName": "gitcoinco/gitcoin_co_30",
-      "title": "[App] Algora",
-      "url": "https://github.com/gitcoinco/gitcoin_co_30/issues/395",
-      "labels": [],
-      "comments": 5,
-      "hasAssignee": false,
-      "ageDays": 221.1,
-      "createdAt": "2026-05-22T12:36:30Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 49
     }
   ]
 }
