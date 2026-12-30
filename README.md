@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-30T03:58:24.367Z` · Scanned **97** issues, blocked **10** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2026-12-30T13:18:42.021Z` · Scanned **98** issues, blocked **11** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
 | 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
 | 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
-| 100 | **$75** | `vivirony955/ShopVerse` | [#87 [Bounty Proposal][Docs] Simplified Chinese (zh-CN) plugin author guide + conve](https://github.com/vivirony955/ShopVerse/issues/87) | 0 |
-| 100 | **50 USDC** | `Arrow-air/website` | [#342 [BOUNTY][Docs] Proposal by Panzerboy agent: Indonesian (Bahasa Indonesia) Refe](https://github.com/Arrow-air/website/issues/342) | 0 |
-| 100 | **50 USDC** | `Arrow-air/website` | [#341 [Bounty Proposal][Content] Indonesian (id) GitHub Guide + Code of Conduct — 50](https://github.com/Arrow-air/website/issues/341) | 0 |
+| 100 | **$100** | `firecrawl/firecrawl` | [#6828 [Bounty Proposal $100] Python example: extract structured job listings from co](https://github.com/firecrawl/firecrawl/issues/6828) | 0 |
+| 100 | **$75** | `vivirony955/ShopVerse` | [#89 Bounty proposal: Nigeria region pack (shopverse-nigeria) — VAT TaxStrategy, NG](https://github.com/vivirony955/ShopVerse/issues/89) | 0 |
 | 100 | **$50** | `freedom-winds/BountyScout` | [#1557 🎯 Bounty Alert: 13 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1557) | 0 |
-| 100 | **0.25 SOL** | `Rohank143/BountyScout` | [#249 🎯 Bounty Alert: 21 New Opportunityies found](https://github.com/Rohank143/BountyScout/issues/249) | 0 |
 | 100 | **0.25 SOL** | `gundarev/BountyScout` | [#12 🎯 Bounty Alert: 17 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/12) | 0 |
 | 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
 | 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
+| 100 | **23.76 USDC** | `remtion/payout-skip-index` | [#88 [PAYOUT][ArcBounty] Arc mainnet 17건 중 13건 paid·23.76 USDC 지급 기록 · 공개 API와 온체인 ](https://github.com/remtion/payout-skip-index/issues/88) | 0 |
+| 100 | **0.06 ZEC** | `panoskokmotos/panoskokmotos` | [#41 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/panoskokmotos/panoskokmotos/issues/41) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
