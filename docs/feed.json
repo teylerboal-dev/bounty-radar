@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T13:18:42.021Z",
-  "totalScanned": 98,
-  "honeypotsBlocked": 11,
+  "generatedAt": "2026-12-30T23:02:52.579Z",
+  "totalScanned": 96,
+  "honeypotsBlocked": 9,
   "results": [
     {
       "id": 7297581989,
@@ -14,7 +14,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.7,
+      "ageDays": 4.1,
       "createdAt": "2026-12-26T20:40:08Z",
       "reward": {
         "raw": "$200",
@@ -37,55 +37,13 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.7,
+      "ageDays": 4.1,
       "createdAt": "2026-12-26T20:38:38Z",
       "reward": {
         "raw": "$200",
         "amount": 200,
         "currency": "USD",
         "estimatedUsd": 200
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7384620126,
-      "number": 6828,
-      "repoFullName": "firecrawl/firecrawl",
-      "title": "[Bounty Proposal $100] Python example: extract structured job listings from company career pages to CSV/JSON",
-      "url": "https://github.com/firecrawl/firecrawl/issues/6828",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-30T12:00:26Z",
-      "reward": {
-        "raw": "$100",
-        "amount": 100,
-        "currency": "USD",
-        "estimatedUsd": 100
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7384608791,
-      "number": 89,
-      "repoFullName": "vivirony955/ShopVerse",
-      "title": "Bounty proposal: Nigeria region pack (shopverse-nigeria) — VAT TaxStrategy, NGN/en-NG, address/postal guidance, tests ($75 USDC)",
-      "url": "https://github.com/vivirony955/ShopVerse/issues/89",
-      "labels": [],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-30T11:59:50Z",
-      "reward": {
-        "raw": "$75",
-        "amount": 75,
-        "currency": "USD",
-        "estimatedUsd": 75
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -102,7 +60,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.9,
+      "ageDays": 1.3,
       "createdAt": "2026-12-29T14:44:36Z",
       "reward": {
         "raw": "$50",
@@ -125,7 +83,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 0.8,
+      "ageDays": 1.2,
       "createdAt": "2026-12-29T18:08:16Z",
       "reward": {
         "raw": "0.25 SOL",
@@ -149,7 +107,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.6,
+      "ageDays": 9,
       "createdAt": "2026-12-21T22:23:44Z",
       "reward": {
         "raw": "$35",
@@ -173,36 +131,13 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 8.9,
+      "ageDays": 9.3,
       "createdAt": "2026-12-21T15:50:18Z",
       "reward": {
         "raw": "$35",
         "amount": 35,
         "currency": "USD",
         "estimatedUsd": 35
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7386114043,
-      "number": 88,
-      "repoFullName": "remtion/payout-skip-index",
-      "title": "[PAYOUT][ArcBounty] Arc mainnet 17건 중 13건 paid·23.76 USDC 지급 기록 · 공개 API와 온체인 읽기 일치 (2026-12-30)",
-      "url": "https://github.com/remtion/payout-skip-index/issues/88",
-      "labels": [
-        "evidence-submission"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-30T13:17:22Z",
-      "reward": {
-        "raw": "23.76 USDC",
-        "amount": 23.76,
-        "currency": "USDC",
-        "estimatedUsd": 23.76
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -220,7 +155,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9,
+      "ageDays": 9.4,
       "createdAt": "2026-12-21T14:22:16Z",
       "reward": {
         "raw": "0.06 ZEC",
@@ -233,23 +168,24 @@
       "winnabilityScore": 100
     },
     {
-      "id": 7156634403,
-      "number": 57,
+      "id": 7387842954,
+      "number": 63,
       "repoFullName": "Adeolu05/zec-bounty-alerts",
-      "title": "ZecHub bounty: Zcash Ecosystem Digest | December 26th (0.06 ZEC)",
-      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/57",
+      "title": "ZecHub bounty: Create a Bilingual Sapling Migration Educational Carousel (0.05 ZEC)",
+      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/63",
       "labels": [
-        "zechub-bounty"
+        "zechub-bounty",
+        "matches-you"
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9,
-      "createdAt": "2026-12-21T13:00:28Z",
+      "ageDays": 0.3,
+      "createdAt": "2026-12-30T14:40:23Z",
       "reward": {
-        "raw": "0.06 ZEC",
-        "amount": 0.06,
+        "raw": "0.05 ZEC",
+        "amount": 0.05,
         "currency": "ZEC",
-        "estimatedUsd": 2.7
+        "estimatedUsd": 2.25
       },
       "isHoneypot": false,
       "honeypotReason": null,
@@ -267,31 +203,8 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 9,
+      "ageDays": 9.4,
       "createdAt": "2026-12-21T14:22:17Z",
-      "reward": {
-        "raw": "0.031 ZEC",
-        "amount": 0.031,
-        "currency": "ZEC",
-        "estimatedUsd": 1.4
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 100
-    },
-    {
-      "id": 7155106535,
-      "number": 56,
-      "repoFullName": "Adeolu05/zec-bounty-alerts",
-      "title": "ZecHub bounty: Traducción de Inglés a Español | Zcash Shielded News 49 (0.031 ZEC)",
-      "url": "https://github.com/Adeolu05/zec-bounty-alerts/issues/56",
-      "labels": [
-        "zechub-bounty"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 9.1,
-      "createdAt": "2026-12-21T11:40:22Z",
       "reward": {
         "raw": "0.031 ZEC",
         "amount": 0.031,
@@ -311,7 +224,7 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 8.3,
+      "ageDays": 8.7,
       "createdAt": "2026-12-22T07:10:08Z",
       "reward": {
         "raw": "$150",
@@ -324,42 +237,6 @@
       "winnabilityScore": 99
     },
     {
-      "id": 7384796973,
-      "number": 35,
-      "repoFullName": "gundarev/BountyScout",
-      "title": "🎯 Bounty Alert: 9 New Opportunityies found",
-      "url": "https://github.com/gundarev/BountyScout/issues/35",
-      "labels": [
-        "bounty-alert"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0,
-      "createdAt": "2026-12-30T12:09:40Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
-    },
-    {
-      "id": 7384216401,
-      "number": 250,
-      "repoFullName": "Rohank143/BountyScout",
-      "title": "🎯 Bounty Alert: 21 New Opportunityies found",
-      "url": "https://github.com/Rohank143/BountyScout/issues/250",
-      "labels": [
-        "bounty-alert"
-      ],
-      "comments": 0,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-30T11:39:17Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 93
-    },
-    {
       "id": 7339307198,
       "number": 23,
       "repoFullName": "agenticgigs/skills",
@@ -368,8 +245,26 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.8,
+      "ageDays": 2.2,
       "createdAt": "2026-12-28T18:13:06Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 93
+    },
+    {
+      "id": 7388424258,
+      "number": 38,
+      "repoFullName": "gundarev/BountyScout",
+      "title": "🎯 Bounty Alert: 16 New Opportunityies found",
+      "url": "https://github.com/gundarev/BountyScout/issues/38",
+      "labels": [
+        "bounty-alert"
+      ],
+      "comments": 0,
+      "hasAssignee": false,
+      "ageDays": 0.3,
+      "createdAt": "2026-12-30T15:06:49Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -386,7 +281,7 @@
       ],
       "comments": 5,
       "hasAssignee": false,
-      "ageDays": 55,
+      "ageDays": 55.4,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$600",
@@ -409,7 +304,7 @@
       ],
       "comments": 4,
       "hasAssignee": false,
-      "ageDays": 55,
+      "ageDays": 55.4,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$600",
@@ -430,7 +325,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 15.4,
+      "ageDays": 15.8,
       "createdAt": "2026-12-15T03:23:27Z",
       "reward": {
         "raw": "0.07 ZEC",
@@ -451,7 +346,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 3.7,
+      "ageDays": 4.1,
       "createdAt": "2026-12-26T20:24:16Z",
       "reward": null,
       "isHoneypot": false,
@@ -469,7 +364,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.2,
+      "ageDays": 7.6,
       "createdAt": "2026-12-23T08:40:53Z",
       "reward": null,
       "isHoneypot": false,
@@ -487,7 +382,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.9,
+      "ageDays": 8.3,
       "createdAt": "2026-12-22T15:40:03Z",
       "reward": null,
       "isHoneypot": false,
@@ -503,33 +398,12 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 7.9,
+      "ageDays": 8.3,
       "createdAt": "2026-12-22T15:36:20Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 88
-    },
-    {
-      "id": 7375731231,
-      "number": 4,
-      "repoFullName": "zen8labs/Credenza",
-      "title": "[Bounty $0] List GameCube .dol homebrew in the library",
-      "url": "https://github.com/zen8labs/Credenza/issues/4",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "games",
-        "bounty"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.4,
-      "createdAt": "2026-12-30T03:13:28Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 87
     },
     {
       "id": 7360654636,
@@ -540,7 +414,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 1,
+      "ageDays": 1.4,
       "createdAt": "2026-12-29T14:13:57Z",
       "reward": null,
       "isHoneypot": false,
@@ -556,7 +430,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 1.4,
+      "ageDays": 1.8,
       "createdAt": "2026-12-29T04:32:41Z",
       "reward": null,
       "isHoneypot": false,
@@ -572,7 +446,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 4.1,
+      "ageDays": 4.5,
       "createdAt": "2026-12-26T10:50:25Z",
       "reward": null,
       "isHoneypot": false,
@@ -588,7 +462,7 @@
       "labels": [],
       "comments": 1,
       "hasAssignee": false,
-      "ageDays": 11.3,
+      "ageDays": 11.7,
       "createdAt": "2026-12-19T07:02:27Z",
       "reward": null,
       "isHoneypot": false,
@@ -604,89 +478,12 @@
       "labels": [],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 7.2,
+      "ageDays": 7.6,
       "createdAt": "2026-12-23T09:27:37Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 82
-    },
-    {
-      "id": 7382229736,
-      "number": 1,
-      "repoFullName": "RV-vaidya/tippy-test-",
-      "title": "bounty hunt",
-      "url": "https://github.com/RV-vaidya/tippy-test-/issues/1",
-      "labels": [],
-      "comments": 1,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-30T09:53:17Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 81
-    },
-    {
-      "id": 7383359593,
-      "number": 180,
-      "repoFullName": "alessio/SecureToken",
-      "title": "[Plan] Plan 0005: Solana mainnet roadmap for the TwoFactorToken protocol",
-      "url": "https://github.com/alessio/SecureToken/issues/180",
-      "labels": [
-        "type:plan",
-        "role:adviser",
-        "status:blocked"
-      ],
-      "comments": 2,
-      "hasAssignee": false,
-      "ageDays": 0.1,
-      "createdAt": "2026-12-30T10:53:53Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 81
-    },
-    {
-      "id": 7331270472,
-      "number": 1492,
-      "repoFullName": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1383",
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 4,
-      "hasAssignee": false,
-      "ageDays": 2.1,
-      "createdAt": "2026-12-28T11:50:01Z",
-      "reward": null,
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 79
-    },
-    {
-      "id": 7235226394,
-      "number": 7,
-      "repoFullName": "Solizardking/crust-svm",
-      "title": "[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)",
-      "url": "https://github.com/Solizardking/crust-svm/issues/7",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 10,
-      "hasAssignee": false,
-      "ageDays": 6.4,
-      "createdAt": "2026-12-24T03:06:46Z",
-      "reward": {
-        "raw": "0.25 SOL",
-        "amount": 0.25,
-        "currency": "SOL",
-        "estimatedUsd": 45
-      },
-      "isHoneypot": false,
-      "honeypotReason": null,
-      "winnabilityScore": 77
     },
     {
       "id": 7132283278,
@@ -703,7 +500,7 @@
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 10.3,
+      "ageDays": 10.8,
       "createdAt": "2026-12-20T04:59:33Z",
       "reward": null,
       "isHoneypot": false,
@@ -711,23 +508,23 @@
       "winnabilityScore": 76
     },
     {
-      "id": 6414433736,
-      "number": 11,
+      "id": 6414435503,
+      "number": 12,
       "repoFullName": "zoo-apps/papers",
-      "title": "Scientific contribution attribution and reputation",
-      "url": "https://github.com/zoo-apps/papers/issues/11",
+      "title": "Open decentralized inference network",
+      "url": "https://github.com/zoo-apps/papers/issues/12",
       "labels": [
         "help wanted",
         "bounty",
-        "governance",
-        "p1",
+        "inference",
+        "p0",
         "research",
-        "hip-1352"
+        "hip-1350"
       ],
       "comments": 2,
       "hasAssignee": false,
-      "ageDays": 44.4,
-      "createdAt": "2026-11-16T04:51:53Z",
+      "ageDays": 44.8,
+      "createdAt": "2026-11-16T04:52:04Z",
       "reward": null,
       "isHoneypot": false,
       "honeypotReason": null,
@@ -742,7 +539,7 @@
       "labels": [],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 46.1,
+      "ageDays": 46.6,
       "createdAt": "2026-11-14T09:43:16Z",
       "reward": null,
       "isHoneypot": false,
@@ -760,7 +557,7 @@
       ],
       "comments": 0,
       "hasAssignee": false,
-      "ageDays": 121.1,
+      "ageDays": 121.5,
       "createdAt": "2026-08-31T11:44:14Z",
       "reward": null,
       "isHoneypot": false,
@@ -778,7 +575,7 @@
       ],
       "comments": 6,
       "hasAssignee": false,
-      "ageDays": 55,
+      "ageDays": 55.4,
       "createdAt": "2026-11-05T13:04:02Z",
       "reward": {
         "raw": "$450",
@@ -801,7 +598,7 @@
       ],
       "comments": 8,
       "hasAssignee": false,
-      "ageDays": 55,
+      "ageDays": 55.4,
       "createdAt": "2026-11-05T13:04:04Z",
       "reward": {
         "raw": "$450",
@@ -812,6 +609,217 @@
       "isHoneypot": false,
       "honeypotReason": null,
       "winnabilityScore": 71
+    },
+    {
+      "id": 6414528417,
+      "number": 66,
+      "repoFullName": "hanzoai/engine",
+      "title": "Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side)",
+      "url": "https://github.com/hanzoai/engine/issues/66",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "p0",
+        "research",
+        "decentralized",
+        "proof-of-ai",
+        "hip-1350",
+        "triaged"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 44.8,
+      "createdAt": "2026-11-16T05:00:36Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 66
+    },
+    {
+      "id": 6433336421,
+      "number": 65,
+      "repoFullName": "hanzoai/vfs",
+      "title": "[Bounty #8] Transparent FUSE daemon recovery · visor (Ananke)",
+      "url": "https://github.com/hanzoai/vfs/issues/65",
+      "labels": [
+        "help wanted",
+        "research",
+        "visor",
+        "bounty",
+        "triaged"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 44,
+      "createdAt": "2026-11-16T23:43:02Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 66
+    },
+    {
+      "id": 6414433736,
+      "number": 11,
+      "repoFullName": "zoo-apps/papers",
+      "title": "Scientific contribution attribution and reputation",
+      "url": "https://github.com/zoo-apps/papers/issues/11",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "governance",
+        "p1",
+        "research",
+        "hip-1352"
+      ],
+      "comments": 3,
+      "hasAssignee": false,
+      "ageDays": 44.8,
+      "createdAt": "2026-11-16T04:51:53Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 66
+    },
+    {
+      "id": 6408736123,
+      "number": 52,
+      "repoFullName": "hanzoai/engine",
+      "title": "Long-context cache selection: retrieval heads vs streaming heads",
+      "url": "https://github.com/hanzoai/engine/issues/52",
+      "labels": [
+        "help wanted",
+        "bounty",
+        "p1",
+        "perf",
+        "research",
+        "hip-1346",
+        "triaged"
+      ],
+      "comments": 4,
+      "hasAssignee": false,
+      "ageDays": 45.1,
+      "createdAt": "2026-11-15T19:55:01Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 64
+    },
+    {
+      "id": 5518390476,
+      "number": 2047,
+      "repoFullName": "ditto-assistant/ditto-subnet",
+      "title": "Publish the DittoBench build-bounty board and GitHub contributor guide",
+      "url": "https://github.com/ditto-assistant/ditto-subnet/issues/2047",
+      "labels": [
+        "documentation",
+        "good first issue",
+        "help wanted",
+        "bounty"
+      ],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 101.4,
+      "createdAt": "2026-09-20T14:22:57Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 64
+    },
+    {
+      "id": 2877927195,
+      "number": 72,
+      "repoFullName": "Spectral-Finance/lux",
+      "title": "YouTube Analytics and Growth Engine $2,000",
+      "url": "https://github.com/Spectral-Finance/lux/issues/72",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 10,
+      "hasAssignee": false,
+      "ageDays": 673.5,
+      "createdAt": "2025-02-25T10:30:37Z",
+      "reward": {
+        "raw": "$2,000",
+        "amount": 2000,
+        "currency": "USD",
+        "estimatedUsd": 2000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 59
+    },
+    {
+      "id": 2877926030,
+      "number": 70,
+      "repoFullName": "Spectral-Finance/lux",
+      "title": "YouTube Community Management and Engagement $2,000",
+      "url": "https://github.com/Spectral-Finance/lux/issues/70",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 7,
+      "hasAssignee": false,
+      "ageDays": 673.5,
+      "createdAt": "2025-02-25T10:30:08Z",
+      "reward": {
+        "raw": "$2,000",
+        "amount": 2000,
+        "currency": "USD",
+        "estimatedUsd": 2000
+      },
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 59
+    },
+    {
+      "id": 4502638273,
+      "number": 395,
+      "repoFullName": "gitcoinco/gitcoin_co_30",
+      "title": "[App] Algora",
+      "url": "https://github.com/gitcoinco/gitcoin_co_30/issues/395",
+      "labels": [],
+      "comments": 5,
+      "hasAssignee": false,
+      "ageDays": 222.4,
+      "createdAt": "2026-05-22T12:36:30Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 49
+    },
+    {
+      "id": 6299440541,
+      "number": 5,
+      "repoFullName": "ilhamraduanbis-source/toyol-digital",
+      "title": "🔐 Toyol Pocket — Tindakan pemilik sebelum bayaran sebenar",
+      "url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/5",
+      "labels": [],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 50.8,
+      "createdAt": "2026-11-10T03:11:45Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 42
+    },
+    {
+      "id": 5005349859,
+      "number": 348,
+      "repoFullName": "anatolykoptev/go-job",
+      "title": "Most HTML-scraping connectors bypass stealth entirely — standardise on ox-browser POST /fetch",
+      "url": "https://github.com/anatolykoptev/go-job/issues/348",
+      "labels": [
+        "followup"
+      ],
+      "comments": 6,
+      "hasAssignee": false,
+      "ageDays": 154.8,
+      "createdAt": "2026-07-29T04:12:56Z",
+      "reward": null,
+      "isHoneypot": false,
+      "honeypotReason": null,
+      "winnabilityScore": 42
     }
   ]
 }
