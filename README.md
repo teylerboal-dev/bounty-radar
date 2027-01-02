@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2027-01-02T03:55:12.254Z` · Scanned **99** issues, blocked **14** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2027-01-02T12:45:04.614Z` · Scanned **95** issues, blocked **11** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
 | 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
 | 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
-| 100 | **$75** | `bitpay/wallet` | [#12203 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75](https://github.com/bitpay/wallet/issues/12203) | 2 |
-| 100 | **$75** | `langchain4j/langchain4j` | [#7955 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75](https://github.com/langchain4j/langchain4j/issues/7955) | 2 |
-| 100 | **$75** | `tinacms/tinacms` | [#8285 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75](https://github.com/tinacms/tinacms/issues/8285) | 2 |
-| 100 | **$50** | `steel-dev/steel-browser` | [#512 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50](https://github.com/steel-dev/steel-browser/issues/512) | 2 |
-| 100 | **50 USDC** | `bondprobe/bondprobe` | [#124 [Bounty Proposal][Example] smolagents pre-pay check example with offline tests](https://github.com/bondprobe/bondprobe/issues/124) | 1 |
-| 100 | **$50** | `mifi/lossless-cut` | [#3452 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50](https://github.com/mifi/lossless-cut/issues/3452) | 2 |
-| 100 | **$50** | `illbnm/homelab-stack` | [#897 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50](https://github.com/illbnm/homelab-stack/issues/897) | 2 |
-| 100 | **50 USDC** | `gundarev/BountyScout` | [#98 🎯 Bounty Alert: 12 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/98) | 0 |
+| 100 | **$75** | `grafana/grafana` | [#141468 [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation — US$75](https://github.com/grafana/grafana/issues/141468) | 2 |
+| 100 | **$75** | `PostHog/posthog` | [#150626 [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation — US$75](https://github.com/PostHog/posthog/issues/150626) | 1 |
+| 100 | **$75** | `CapSoftware/Cap` | [#6806 [Bounty Proposal] Tamil README (README.ta.md) — $75](https://github.com/CapSoftware/Cap/issues/6806) | 1 |
+| 100 | **$60** | `plausible/analytics` | [#7085 [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation — US$60](https://github.com/plausible/analytics/issues/7085) | 1 |
+| 100 | **50 USDC** | `bondprobe/bondprobe` | [#125 [Bounty Proposal][Example] Google ADK pre-pay check example with offline tests](https://github.com/bondprobe/bondprobe/issues/125) | 0 |
+| 100 | **$50** | `denoland/deno` | [#37510 [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation — US$50](https://github.com/denoland/deno/issues/37510) | 1 |
+| 100 | **$50** | `tailwindlabs/tailwindcss` | [#20935 [Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation — US$50](https://github.com/tailwindlabs/tailwindcss/issues/20935) | 1 |
+| 100 | **$50** | `freedom-winds/BountyScout` | [#1557 🎯 Bounty Alert: 13 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1557) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
