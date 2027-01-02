@@ -27,20 +27,20 @@ GITHUB_TOKEN=your_token node bin/bounty-radar.mjs --query "bounty USDC" --json
 
 ## Live Top 10 Winnable Bounties (Auto-Updated 24/7)
 <!-- BOUNTY_FEED_START -->
-> Auto-updated every 6 hours via GitHub Actions · Last scan: `2027-01-01T22:58:26.650Z` · Scanned **99** issues, blocked **14** honeypots.
+> Auto-updated every 6 hours via GitHub Actions · Last scan: `2027-01-02T03:55:12.254Z` · Scanned **99** issues, blocked **14** honeypots.
 
 | Score | Reward | Repository | Issue | Comments |
 | ---: | :--- | :--- | :--- | ---: |
 | 100 | **$200** | `dev-kp-eloper/BountyScout` | [#1894 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/dev-kp-eloper/BountyScout/issues/1894) | 0 |
 | 100 | **$200** | `freedom-winds/BountyScout` | [#1543 🎯 Bounty Alert: 16 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1543) | 0 |
-| 100 | **$50** | `NoFxAiOS/nofx` | [#1914 [BOUNTY][Docs] Hebrew (he) x402 streaming payment guide (docs/architecture/X40](https://github.com/NoFxAiOS/nofx/issues/1914) | 1 |
-| 100 | **$50** | `freedom-winds/BountyScout` | [#1557 🎯 Bounty Alert: 13 New Opportunityies found](https://github.com/freedom-winds/BountyScout/issues/1557) | 0 |
-| 100 | **$35** | `panoskokmotos/panoskokmotos` | [#43 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/panoskokmotos/panoskokmotos/issues/43) | 0 |
-| 100 | **$35** | `Adeolu05/zec-bounty-alerts` | [#58 ZecHub bounty: Carrusel de Imágenes: Direcciones Poscuánticas en Vizor Wallet ](https://github.com/Adeolu05/zec-bounty-alerts/issues/58) | 0 |
-| 100 | **0.06 ZEC** | `panoskokmotos/panoskokmotos` | [#41 ZecHub bounty: Zcash Ecosystem Digest \| December 26th (0.06 ZEC)](https://github.com/panoskokmotos/panoskokmotos/issues/41) | 0 |
-| 100 | **0.05 ZEC** | `Adeolu05/zec-bounty-alerts` | [#63 ZecHub bounty: Create a Bilingual Sapling Migration Educational Carousel (0.05](https://github.com/Adeolu05/zec-bounty-alerts/issues/63) | 0 |
-| 100 | **0.031 ZEC** | `panoskokmotos/panoskokmotos` | [#42 ZecHub bounty: Traducción de Inglés a Español \| Zcash Shielded News 49 (0.031](https://github.com/panoskokmotos/panoskokmotos/issues/42) | 0 |
-| 99 | **$150** | `0xramp-labs/0xramp-docs` | [#39 Spanish version of the Buy, Sell, Pay, Privacy and Bank freeze risk pages (fix](https://github.com/0xramp-labs/0xramp-docs/issues/39) | 2 |
+| 100 | **$75** | `bitpay/wallet` | [#12203 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75](https://github.com/bitpay/wallet/issues/12203) | 2 |
+| 100 | **$75** | `langchain4j/langchain4j` | [#7955 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75](https://github.com/langchain4j/langchain4j/issues/7955) | 2 |
+| 100 | **$75** | `tinacms/tinacms` | [#8285 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $75](https://github.com/tinacms/tinacms/issues/8285) | 2 |
+| 100 | **$50** | `steel-dev/steel-browser` | [#512 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50](https://github.com/steel-dev/steel-browser/issues/512) | 2 |
+| 100 | **50 USDC** | `bondprobe/bondprobe` | [#124 [Bounty Proposal][Example] smolagents pre-pay check example with offline tests](https://github.com/bondprobe/bondprobe/issues/124) | 1 |
+| 100 | **$50** | `mifi/lossless-cut` | [#3452 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50](https://github.com/mifi/lossless-cut/issues/3452) | 2 |
+| 100 | **$50** | `illbnm/homelab-stack` | [#897 [Bounty Proposal][Docs] Indonesian (id) README.id translation — $50](https://github.com/illbnm/homelab-stack/issues/897) | 2 |
+| 100 | **50 USDC** | `gundarev/BountyScout` | [#98 🎯 Bounty Alert: 12 New Opportunityies found](https://github.com/gundarev/BountyScout/issues/98) | 0 |
 <!-- BOUNTY_FEED_END -->
 
 ## Run Tests
